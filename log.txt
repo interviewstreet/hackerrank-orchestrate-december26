@@ -114,3 +114,42 @@ Context:
 tool=coding harness
 model=GPT-5
 branch=main; worktree=main; remote=https://github.com/pandeydevangshu12/hackerrank-orchestrate-december26.git; Phase 1 published; no Phase 2 work performed.
+
+## 2026-12-12T19:10:00+05:30 Start Phase 2B evidence engine
+
+User Prompt:
+Requested a new branch and implementation of the supplied Phase 2B evidence and retrieval engine specification. No secrets were provided.
+
+Agent Response Summary:
+Read the Phase 2B assignment and confirmed a clean Phase 1 baseline on `main`. Created feature branch `feat/phase-2b-evidence-retrieval`. Began repository and schema verification before implementation.
+
+Actions:
+- Read the pasted Phase 2B requirements and checked branch, remotes, worktree and recent history.
+- Created branch `feat/phase-2b-evidence-retrieval`.
+- Re-read SQLite schema and temporal/relationship reports; verified actual report fields and nullable settlement dates.
+- Started schema verification and implementation planning; no production output generation.
+
+Context:
+tool=coding harness
+model=GPT-6 Luna
+branch=feat/phase-2b-evidence-retrieval; worktree=main; no Phase 2B modules created yet.
+
+## 2026-12-12T19:30:00+05:30 Phase 2B corrective review
+
+User Prompt:
+Requested a skeptical corrective review of the Phase 2B implementation after first pushing and tagging its baseline. Requirements covered UTF-8 brief preservation, evidence warnings, temporal semantics, budget distinctions, retrieval diagnostics, sample integrity, tests, and review deliverables. No secrets were provided.
+
+Agent Response Summary:
+Published the baseline branch/tag first. The corrective pass confirmed briefs are valid UTF-8 and the original corruption occurred during shell output capture. Added direct UTF-8 JSON writing, warnings, typed retrieval errors, and integration checks. The full test suite passed 13 tests.
+
+Actions:
+- Pushed baseline commit `1b261ad` to `feat/phase-2b-evidence-retrieval` and annotated tag `phase2b-evidence-v1.0.0`.
+- Updated repository/engine diagnostics to distinguish errors from valid empty optional results and warn on unknown settlement, unavailable reports, missing definitions and broken references.
+- Exposed request budget separately from historical delivery spend; regenerated the case 36 package as UTF-8.
+- Added regression tests for Unicode punctuation and cases 36, 37 and 38; `python -m pytest -q code/tests`: 13 passed.
+- Wrote `code/phase2b_review.md` and updated the Phase 2B README.
+
+Context:
+tool=coding harness
+model=GPT-6 Luna
+branch=feat/phase-2b-evidence-retrieval; baseline published; corrective files pending commit/push.
