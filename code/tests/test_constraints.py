@@ -39,6 +39,41 @@ class TestConstraints(unittest.TestCase):
         errs = validate_case_output(self.ret, req, bad_row)
         self.assertTrue(len(errs) >= 2)
 
+    def test_validator_catches_zero_allocation_and_inconsistent_test_budget(self):
+        req = {
+            "case_id": "case_07",
+            "campaign_id": "campaign_06",
+            "as_of": "2026-03-11",
+            "budget_usd": "200.0",
+        }
+        bad_row = {
+            "case_id": "case_07",
+            "allocations_json": json.dumps([
+                {"ad_variant_id": "ad_30", "scope": {"scope_id": "scope_92"}, "allocation_usd": 0}
+            ]),
+            "unallocated_budget_usd": 200,
+            "decision_metrics_json": "[]",
+            "creative_recommendations_json": "[]",
+            "comparisons_json": json.dumps([
+                {
+                    "status": "proposed",
+                    "comparison_id": None,
+                    "arms": ["A", "B"],
+                    "varied": ["copy"],
+                    "held_fixed": ["audience"],
+                    "estimated_cost_usd": 300,
+                    "available_for_test_usd": 150,
+                    "fits_budget": True,
+                }
+            ]),
+            "evidence_refs_json": "[]",
+            "rationale": "Test bad zero alloc and test budget.",
+        }
+        errs = validate_case_output(self.ret, req, bad_row)
+        self.assertTrue(any("non-positive allocation" in e for e in errs))
+        self.assertTrue(any("available_for_test_usd" in e for e in errs))
+        self.assertTrue(any("exceeds unallocated_budget_usd" in e for e in errs))
+
 
 if __name__ == "__main__":
     unittest.main()

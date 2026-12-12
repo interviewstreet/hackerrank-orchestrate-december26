@@ -1,5 +1,7 @@
 import hashlib
 import json
+import random
+import re
 import threading
 import time
 from pathlib import Path
@@ -85,6 +87,8 @@ class GeminiLLMClient:
         ).read_text(encoding="utf-8")
         self._cache: Dict[str, Dict[str, Any]] = {}
         self._cache_lock = threading.Lock()
+        self._primary_consecutive_failures = 0
+        self._primary_cooldown_remaining = 0
         self._load_cache()
         self._client = None
 
@@ -125,15 +129,28 @@ class GeminiLLMClient:
         )
         return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
+    def _extract_http_code(self, exc: Exception) -> str:
+        s = str(exc)
+        m = re.search(r"\b(429|500|502|503|504|400|401|403|404)\b", s)
+        return m.group(1) if m else "unknown"
+
+    def _extract_retry_after(self, exc: Exception) -> Optional[float]:
+        s = str(exc)
+        m = re.search(r"retry[- ]?(?:in|after)[:\s]+(\d+(?:\.\d+)?)\s*s", s, re.I)
+        return float(m.group(1)) if m else None
+
+    def _is_retryable_capacity_error(self, exc: Exception) -> bool:
+        s = str(exc).lower()
+        return any(k in s for k in ("429", "503", "504", "unavailable", "deadline", "resource_exhausted", "quota"))
+
     def _call_with_retry(self, model_name: str, contents: Any, gen_config: Any) -> Tuple[Any, str]:
         client = self._get_client()
         last_err = None
-        if err_str := "":
-            pass
-        # Fast failover on primary 503/504 after 1 retry
-        effective_retries = 2 if model_name == self.model else self.max_retries
+        # Primary model: 1 attempt (fast failover on 503/504); Fallback model: up to 5 attempts with 429 backoff
+        effective_retries = 1 if model_name == self.model else max(5, self.max_retries)
         for attempt in range(effective_retries):
             try:
+                time.sleep(0.25)
                 resp = client.models.generate_content(
                     model=model_name, contents=contents, config=gen_config
                 )
@@ -147,24 +164,52 @@ class GeminiLLMClient:
                 last_err = exc
                 if self.usage_tracker:
                     self.usage_tracker.record_llm_call(model_name, 0, 0, success=False)
-                if attempt + 1 < self.max_retries:
+                if attempt + 1 < effective_retries and self._is_retryable_capacity_error(exc):
                     if self.usage_tracker:
                         self.usage_tracker.record_retry()
-                    err_str = str(exc).lower()
-                    delay = (2 ** attempt) * (2.0 if ("429" in err_str or "503" in err_str or "504" in err_str) else 1.0)
-                    time.sleep(min(delay, 8.0))
+                    retry_after = self._extract_retry_after(exc)
+                    if retry_after is not None:
+                        delay = min(retry_after + random.uniform(0.5, 1.5), 35.0)
+                    else:
+                        base = 3.0 if "429" in str(exc) else 1.5
+                        delay = min((base * (2 ** attempt)) * random.uniform(0.75, 1.25), 30.0)
+                    time.sleep(delay)
+                elif attempt + 1 >= effective_retries:
+                    break
         raise last_err
 
     def _call_with_model_fallback(
-        self, contents: Any, gen_config: Any, active_model: Optional[str] = None
+        self, contents: Any, gen_config: Any, active_model: Optional[str] = None, trajectory: Optional[List[Dict[str, Any]]] = None
     ) -> Tuple[Any, str]:
         target = active_model or self.model
+        if target == self.model and self._primary_cooldown_remaining > 0 and self.fallback_model:
+            self._primary_cooldown_remaining -= 1
+            if trajectory is not None:
+                trajectory.append({
+                    "turn": "model_fallback",
+                    "from_model": self.model,
+                    "to_model": self.fallback_model,
+                    "reason": "primary_capacity_cooldown",
+                })
+            return self._call_with_retry(self.fallback_model, contents, gen_config)
         try:
-            return self._call_with_retry(target, contents, gen_config)
+            res = self._call_with_retry(target, contents, gen_config)
+            if target == self.model:
+                self._primary_consecutive_failures = 0
+            return res
         except Exception as primary_exc:
             if target == self.model and self.fallback_model and self.fallback_model != self.model:
-                err_str = str(primary_exc).lower()
-                if any(code in err_s for code in ("503", "504", "429", "unavailable", "deadline") for err_s in [err_str]):
+                if self._is_retryable_capacity_error(primary_exc):
+                    self._primary_consecutive_failures += 1
+                    if self._primary_consecutive_failures >= 3:
+                        self._primary_cooldown_remaining = 10
+                    if trajectory is not None:
+                        trajectory.append({
+                            "turn": "model_fallback",
+                            "from_model": self.model,
+                            "to_model": self.fallback_model,
+                            "reason": f"{type(primary_exc).__name__}:{self._extract_http_code(primary_exc)}",
+                        })
                     return self._call_with_retry(self.fallback_model, contents, gen_config)
             raise primary_exc
 
@@ -211,7 +256,7 @@ class GeminiLLMClient:
 
         try:
             for turn in range(1, max_tool_turns + 1):
-                resp, model_used = self._call_with_model_fallback(contents, tool_config, active_model=model_used)
+                resp, model_used = self._call_with_model_fallback(contents, tool_config, active_model=model_used, trajectory=trajectory)
                 fcs = getattr(resp, "function_calls", None) or []
                 if not fcs:
                     if resp.candidates:
@@ -256,33 +301,37 @@ class GeminiLLMClient:
                 response_mime_type="application/json",
                 response_schema=AgentDecisionOutput,
             )
-            final_resp, model_used = self._call_with_model_fallback(contents, json_cfg, active_model=model_used)
+            final_resp, model_used = self._call_with_model_fallback(contents, json_cfg, active_model=model_used, trajectory=trajectory)
             decision = json.loads(final_resp.text)
 
-            # Hard-constraint validation & 1-turn correction opportunity
+            # Hard-constraint validation & up to 2 correction turns
             if validator_fn is not None:
-                errs = validator_fn(decision)
-                if errs:
-                    trajectory.append({"turn": "validation_reject", "errors": errs})
+                for corr_idx in range(2):
+                    errs = validator_fn(decision)
+                    if not errs:
+                        break
+                    trajectory.append({"turn": f"validation_reject_{corr_idx + 1}", "errors": errs})
                     contents.append(types.Content(role="model", parts=[types.Part.from_text(text=final_resp.text)]))
                     contents.append(types.Content(
                         role="user",
                         parts=[types.Part.from_text(
                             text="Your decision violated hard constraints: "
                             + "; ".join(errs)
-                            + ". Fix these violations and return valid AgentDecisionOutput JSON."
+                            + ". Fix ALL violations (do not exceed any scope max_spend_usd or ad_limit) and return valid AgentDecisionOutput JSON."
                         )],
                     ))
-                    corr_resp, model_used = self._call_with_model_fallback(contents, json_cfg, active_model=model_used)
-                    decision = json.loads(corr_resp.text)
-                    errs2 = validator_fn(decision)
-                    if errs2:
-                        trajectory.append({"turn": "correction_failed", "errors": errs2})
-                        return None, trajectory, f"constraint_fallback:{';'.join(errs2[:2])}", model_used
+                    final_resp, model_used = self._call_with_model_fallback(contents, json_cfg, active_model=model_used, trajectory=trajectory)
+                    decision = json.loads(final_resp.text)
+                else:
+                    errs_final = validator_fn(decision)
+                    if errs_final:
+                        trajectory.append({"turn": "correction_failed", "errors": errs_final})
+                        return None, trajectory, f"constraint_fallback:{';'.join(errs_final[:2])}", model_used
 
             self._cache[cache_key] = {"decision": decision, "trajectory": trajectory, "model_used": model_used}
             self._save_cache_entry(cache_key, self._cache[cache_key])
             return decision, trajectory, "llm_ok", model_used
 
         except Exception as exc:
-            return None, trajectory, f"llm_error:{type(exc).__name__}", model_used
+            code = self._extract_http_code(exc)
+            return None, trajectory, f"llm_error:{type(exc).__name__}:{code}:{str(exc)[:120]}", model_used

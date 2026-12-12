@@ -64,8 +64,8 @@ def validate_case_output(
         amt = float(a.get("allocation_usd") or 0.0)
         total_alloc += amt
 
-        if amt < 0:
-            errors.append(f"negative allocation for {aid} in {sid}: {amt}")
+        if amt <= 0:
+            errors.append(f"non-positive allocation for {aid} in {sid}: {amt}")
         if aid not in campaign_ad_ids:
             errors.append(f"allocated ad {aid} not in campaign {campaign_id} or is peer")
         scope = scopes_by_id.get(sid)
@@ -90,6 +90,15 @@ def validate_case_output(
 
     if abs((total_alloc + unalloc) - budget) > 0.01:
         errors.append(f"budget mismatch: alloc={total_alloc} + unalloc={unalloc} != budget={budget}")
+
+    for comp in parsed["comparisons_json"]:
+        if comp.get("status") == "proposed":
+            est_cost = comp.get("estimated_cost_usd")
+            avail_test = comp.get("available_for_test_usd")
+            if avail_test is not None and abs(float(avail_test) - unalloc) > 0.01:
+                errors.append(f"available_for_test_usd ({avail_test}) does not match unallocated_budget_usd ({unalloc})")
+            if est_cost is not None and float(est_cost) > unalloc + 0.01 and comp.get("fits_budget") is True:
+                errors.append(f"proposed test cost ({est_cost}) exceeds unallocated_budget_usd ({unalloc}) while claiming fits_budget=true")
 
     if not str(row.get("rationale") or "").strip():
         errors.append("empty rationale")

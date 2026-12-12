@@ -452,7 +452,18 @@ def evaluate_case_independently(
         if ("media/" in ref_txt or ".jpg" in ref_txt or ".mp4" in ref_txt) and not any(mp in ref_txt for mp in valid_media):
             failures.append(f"Fabricated media path in creative recommendation: {ref_txt}")
         if re.search(r"\d{2}:\d{2}", ref_txt):
-            if not valid_ts or not any(ts in ref_txt or ref_txt in ts for ts in valid_ts):
+            # Accept exact segment range string OR any MM:SS(.d) timestamp within an actual segment [start_ms, end_ms]
+            ts_matches = re.findall(r"(\d{2}):(\d{2}(?:\.\d+)?)", ref_txt)
+            ts_ok = bool(valid_ts) and any(ts in ref_txt or ref_txt in ts for ts in valid_ts)
+            if not ts_ok and seg_rows and ts_matches:
+                all_in_bounds = True
+                for mm_s, ss_s in ts_matches:
+                    t_ms = (int(mm_s) * 60 + float(ss_s)) * 1000.0
+                    if not any(int(sr["segment_start_ms"]) <= t_ms <= int(sr["segment_end_ms"]) for sr in seg_rows):
+                        all_in_bounds = False
+                        break
+                ts_ok = all_in_bounds
+            if not ts_ok:
                 failures.append(f"Nonexistent video timestamp in creative recommendation: {ref_txt}")
         # Contradiction check: text-only ad described as video
         if aid in ads and not ads[aid].get("media_path") and "video" in prop_txt.lower() and "add video" not in prop_txt.lower():

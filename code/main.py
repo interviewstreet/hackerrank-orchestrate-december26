@@ -28,7 +28,7 @@ def run_pipeline(
     use_llm: Optional[bool] = None,
     limit: Optional[int] = None,
     model_name: str = "gemini-3.5-flash",
-    workers: int = 4,
+    workers: int = 1,
 ) -> dict:
     brief_ret = BriefRetriever()
     ev_ret = EvidenceRetriever()
@@ -37,7 +37,7 @@ def run_pipeline(
     enable_llm = (config.LLM_ENABLED and bool(config.GEMINI_API_KEY)) if use_llm is None else use_llm
     reasoner = None
     if enable_llm:
-        client = GeminiLLMClient(model=model_name, timeout_seconds=15.0, usage_tracker=tracker)
+        client = GeminiLLMClient(model=model_name, timeout_seconds=30.0, usage_tracker=tracker)
         mm_inspector = MultimodalCreativeInspector(model=model_name, usage_tracker=tracker)
         reasoner = LLMReasoner(client, multimodal_inspector=mm_inspector)
 
@@ -110,7 +110,7 @@ def main() -> None:
     parser.add_argument("--no-llm", action="store_true", help="Disable Gemini LLM and use deterministic fallback only")
     parser.add_argument("--limit", type=int, default=None, help="Limit number of requests processed")
     parser.add_argument("--model", type=str, default="gemini-3.5-flash", help="Primary Gemini model name")
-    parser.add_argument("--workers", type=int, default=4, help="Concurrent workers for LLM requests")
+    parser.add_argument("--workers", type=int, default=1, help="Concurrent workers for LLM requests (default 1)")
     args = parser.parse_args()
 
     in_path = config.SAMPLE_MARKETING_REQUESTS_CSV if args.sample else args.input

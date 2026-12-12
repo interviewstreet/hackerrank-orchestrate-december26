@@ -105,7 +105,9 @@ class CampaignOrchestrator:
             final_refs = build_evidence_refs(
                 self.retriever, request, scopes, metrics_list, allocations, creative_refs + comp_refs
             )
-            final_rationale = build_rationale(
+            final_rationale = "[LLM_FALLBACK:" + llm_status + "] " + build_rationale(
+                request, allocations, unallocated_usd, metrics_list, rejection_notes, final_comps
+            ) if self.llm_reasoner is not None else build_rationale(
                 request, allocations, unallocated_usd, metrics_list, rejection_notes, final_comps
             )
 
