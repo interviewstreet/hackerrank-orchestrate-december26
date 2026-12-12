@@ -1,0 +1,741 @@
+{
+  "specifications": [
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_03",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Segment CTA clicks do not establish a settled qualifying outcome or an aligned comparison window.",
+        "dimensions": [
+          "segment boundaries",
+          "delivery",
+          "reported_on"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "diagnostic_source": "video_segment_metrics.cta_clicks",
+      "eligible_evidence_sources": [],
+      "execution_readiness": "blocked",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "is_objective": false,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "not_applicable",
+        "required": false
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "starbucks_video_segment_cta_clicks",
+      "metric_role": "diagnostic",
+      "metric_spec_id": "ms-diagnostic-692e24c914f7c9bfe6eaf3de0b0025724ffd82b0bc6b9184a047626bd0242701",
+      "metric_type": "funnel_engagement",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": null,
+      "optimization_direction": "none",
+      "population_classification": "diagnostic_only",
+      "promotion_reference": null,
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": null,
+        "completion_rule": null,
+        "null_behavior": "not_applicable",
+        "required": false
+      },
+      "source_references": [
+        {
+          "database_path": "dataset/video_segment_metrics.sqlite",
+          "record_key": [
+            {
+              "field": "segment_report_id",
+              "value": "video-segment_01"
+            }
+          ],
+          "report_id": null,
+          "source_kind": "sqlite_record",
+          "table": "video_segment_metrics"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": null,
+      "unit": "clicks",
+      "unresolved_questions": [
+        "No metric-specific completion or comparison contract is available for this diagnostic."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": "experiment_arm",
+      "aggregation_method": "cost_over_outcome",
+      "approval_references": [],
+      "arm_id": "arm_01",
+      "assignment_method": "assignment_method field in the cited A/B record",
+      "attribution_requirements": null,
+      "campaign_id": "campaign_04",
+      "changed_elements": [
+        "changed_element field in the cited A/B record"
+      ],
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": null,
+        "dimensions": []
+      },
+      "comparison_id": "ab-test_41",
+      "constraints": [],
+      "deduplication_key": null,
+      "delivery_id": "delivery_543",
+      "denominator_definition": "Confirmed eligible free-gift claims for the same areas and dates.",
+      "eligible_evidence_sources": [],
+      "endpoint_metric_spec_id": "ms-primary-0af2deed1318e8da5f71231e6ffd85609aa53bcdd5353db59bd9225d6f35515a",
+      "execution_readiness": "requires_source_linkage",
+      "financial_adjustments": [],
+      "formula_expression": "paid ad spend / confirmed free-gift claims",
+      "formula_provenance": "source_explicit",
+      "formula_reference": null,
+      "held_fixed": [
+        "held_fixed field in the cited A/B record"
+      ],
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "not_applicable",
+        "required": false
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "cadbury_ab_test_41_arm_01_cost_per_claim_endpoint",
+      "metric_role": "experiment_endpoint",
+      "metric_spec_id": "ms-experiment_endpoint-da745ee75211246c83c15fccef94d5bece37940ed4e1596b980697d1cc849d49",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": "Paid ad spend in the assigned poster areas and reporting dates.",
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "source_explicit",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "Linked endpoint outcome must settle by as_of.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "database_path": "dataset/ab_tests.sqlite",
+          "record_key": [
+            {
+              "field": "comparison_id",
+              "value": "ab-test_41"
+            },
+            {
+              "field": "arm_id",
+              "value": "arm_01"
+            },
+            {
+              "field": "delivery_id",
+              "value": "delivery_543"
+            }
+          ],
+          "report_id": null,
+          "source_kind": "sqlite_record",
+          "table": "ab_tests"
+        },
+        {
+          "path": "dataset/campaign_briefs/cadbury.md",
+          "quote": "Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "confirmed_eligible_gift_claim",
+      "unit": "USD/confirmed_claim",
+      "unresolved_questions": [
+        "The design row is not evidence that the linked endpoint has completed or settled."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "no_aggregation",
+      "amount": "140",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_23",
+      "case_id": "case_642",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": null,
+        "dimensions": []
+      },
+      "constraints": [],
+      "currency": "USD",
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "effective_from": null,
+      "effective_to": null,
+      "eligible_evidence_sources": [],
+      "excluded_components": [],
+      "execution_readiness": "blocked",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": null,
+      "formula_reference": null,
+      "included_components": [],
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "not_applicable",
+        "required": false
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "not_applicable",
+        "start_anchor": null
+      },
+      "metric_definition_key": "request_budget_case_642",
+      "metric_role": "financial_parameter",
+      "metric_spec_id": "ms-financial_parameter-59aea7d192084bcc352abd558fa61aa64d04f4822d1433be188f46f30d712de5",
+      "metric_type": "financial_parameter",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": null,
+      "optimization_direction": "none",
+      "parameter_id": "request_budget_case_642",
+      "parameter_kind": "request_budget",
+      "parameter_scope": "request",
+      "population_classification": "not_applicable",
+      "registry_version": "1.0.0",
+      "reported_on": null,
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": null,
+        "completion_rule": null,
+        "null_behavior": "not_applicable",
+        "required": false
+      },
+      "source_references": [
+        {
+          "expected_value": "140",
+          "field_name": "budget_usd",
+          "path": "dataset/marketing_requests.csv",
+          "row_key": "case_642",
+          "row_key_field": "case_id",
+          "source_kind": "csv_field"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": null,
+      "target": "case_642 request budget",
+      "unit": null,
+      "unit_basis": "USD/request",
+      "unresolved_questions": [
+        "This request budget parameter constrains future allocation and is not a metric result."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": "assigned_poster_area_and_reporting_dates",
+      "aggregation_method": "cost_over_outcome",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_04",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": null,
+        "dimensions": []
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": "Confirmed eligible free-gift claims for the same areas and dates.",
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "campaign_04 eligible scope",
+            "delivery_date <= as_of"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=confirmed_eligible_gift_claim",
+            "stage=outcome"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_source_linkage",
+      "financial_adjustments": [],
+      "formula_expression": "paid ad spend / confirmed free-gift claims",
+      "formula_provenance": "source_explicit",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "cadbury_cost_per_confirmed_free_gift_claim",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-primary-0af2deed1318e8da5f71231e6ffd85609aa53bcdd5353db59bd9225d6f35515a",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": "Paid ad spend in the assigned poster areas and reporting dates.",
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "source_explicit",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "Settlement date must be present and at or before as_of.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "record_key": [
+            {
+              "field": "report_id",
+              "value": "outcome-report_130"
+            }
+          ],
+          "report_id": "outcome-report_130",
+          "source_kind": "sqlite_record",
+          "table": "outcome_reports"
+        },
+        {
+          "path": "dataset/campaign_briefs/cadbury.md",
+          "quote": "Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "confirmed_eligible_gift_claim",
+      "unit": "USD/confirmed_claim",
+      "unresolved_questions": [
+        "Outcome source linkage, measurement definitions, and settlement are incomplete."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_11",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": null,
+        "dimensions": []
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [],
+      "execution_readiness": "blocked",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "not_applicable",
+        "required": false
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "barnes_noble_net_contribution_fulfilled_playset_orders",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-primary-7b5a74732065e56a2d9d2acbffdafb9b77ae56478841434708b59ff1de77a22a",
+      "metric_type": "net_contribution",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "net_value",
+      "optimization_direction": "unresolved",
+      "population_classification": "unresolved",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": null,
+        "completion_rule": null,
+        "null_behavior": "not_applicable",
+        "required": false
+      },
+      "source_references": [
+        {
+          "path": "dataset/campaign_briefs/barnes-and-noble.md",
+          "quote": null,
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Family-specific exceptions",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "retained_eligible_playset_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Signed contribution terms, adjustment inclusions, and effective basis are not defined."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_18",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": null,
+        "dimensions": []
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "not_applicable",
+        "required": false
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "amazon_cost_per_fulfilled_first_grocery_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-primary-a596751fa29c224c142282cb89a1a88da483aedc57c62b14b0f378eb1530754e",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": null,
+        "completion_rule": null,
+        "null_behavior": "not_applicable",
+        "required": false
+      },
+      "source_references": [
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "record_key": [
+            {
+              "field": "report_id",
+              "value": "outcome-report_1318"
+            }
+          ],
+          "report_id": "outcome-report_1318",
+          "source_kind": "sqlite_record",
+          "table": "outcome_reports"
+        },
+        {
+          "path": "dataset/campaign_briefs/amazon.md",
+          "quote": "Cost per fulfilled first grocery order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "fulfilled_eligible_first_grocery_order",
+      "unit": "USD/order",
+      "unresolved_questions": [
+        "Spend pooling, exact qualifying reports, deduplication, and settlement rules need an approved derivation."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": "campaign_ad_audit_window",
+      "aggregation_method": "ratio_of_sums",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_04",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": null,
+        "dimensions": []
+      },
+      "constraints": [
+        {
+          "limit": "85",
+          "name": "case_380_request_minimum",
+          "operator": ">=",
+          "source_references": [
+            {
+              "case_id": "case_380",
+              "field_name": "question",
+              "path": "dataset/marketing_requests.csv",
+              "quote": "Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+              "source_kind": "request_question",
+              "span_end": 520,
+              "span_start": 344
+            },
+            {
+              "expected_value": "85",
+              "field_name": "secondary_limit_pct",
+              "path": "dataset/marketing_requests.csv",
+              "row_key": "case_380",
+              "row_key_field": "case_id",
+              "source_kind": "csv_field"
+            },
+            {
+              "expected_value": ">=",
+              "field_name": "secondary_operator",
+              "path": "dataset/marketing_requests.csv",
+              "row_key": "case_380",
+              "row_key_field": "case_id",
+              "source_kind": "csv_field"
+            }
+          ],
+          "unit": "percent"
+        }
+      ],
+      "deduplication_key": null,
+      "denominator_definition": "All audited QR sessions attributed to the ad, including sessions with no claim.",
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/secondary_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "metric",
+            "numerator",
+            "denominator",
+            "window_days",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "metric=approved_poster_share_of_qr_entries"
+          ],
+          "table": "secondary_reports"
+        }
+      ],
+      "execution_readiness": "requires_source_linkage",
+      "financial_adjustments": [],
+      "formula_expression": "audited sessions initiated at signed Greater London campaign posters / all audited QR sessions attributed to the ad",
+      "formula_provenance": "source_explicit",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "case_380_approved_poster_share_of_qr_entries",
+      "metric_role": "secondary_constraint",
+      "metric_spec_id": "ms-secondary_constraint-c83df2e3151aab6c9b40bf270c2a3389dae52a4c62cfb92f9e46a05d6a38c0ee",
+      "metric_type": "ratio",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": "Audited QR sessions initiated at signed Greater London campaign posters.",
+      "objective": null,
+      "optimization_direction": "constraint_only",
+      "population_classification": "source_explicit",
+      "registry_version": "1.0.0",
+      "secondary_metric": "approved_poster_share_of_qr_entries",
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "Settlement date must be present and at or before as_of; window_days alone does not establish completion.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "case_id": "case_380",
+          "field_name": "question",
+          "path": "dataset/marketing_requests.csv",
+          "quote": "Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+          "source_kind": "request_question",
+          "span_end": 520,
+          "span_start": 344
+        },
+        {
+          "database_path": "dataset/secondary_reports.sqlite",
+          "record_key": [
+            {
+              "field": "report_id",
+              "value": "secondary-report_2511"
+            }
+          ],
+          "report_id": "secondary-report_2511",
+          "source_kind": "sqlite_record",
+          "table": "secondary_reports"
+        },
+        {
+          "expected_value": "85",
+          "field_name": "secondary_limit_pct",
+          "path": "dataset/marketing_requests.csv",
+          "row_key": "case_380",
+          "row_key_field": "case_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "expected_value": ">=",
+          "field_name": "secondary_operator",
+          "path": "dataset/marketing_requests.csv",
+          "row_key": "case_380",
+          "row_key_field": "case_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "expected_value": "approved_poster_share_of_qr_entries",
+          "field_name": "secondary_metric",
+          "path": "dataset/marketing_requests.csv",
+          "row_key": "case_380",
+          "row_key_field": "case_id",
+          "source_kind": "csv_field"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": null,
+      "unit": "percent",
+      "unresolved_questions": [
+        "The audit window, evidence population and settlement linkage remain unresolved."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    }
+  ],
+  "version": {
+    "registry_version": "1.0.0",
+    "released": false,
+    "schema_version": "1.0.0"
+  }
+}

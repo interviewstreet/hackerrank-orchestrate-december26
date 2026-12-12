@@ -1,0 +1,4331 @@
+{
+  "specifications": [
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_08",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=first_completed_eligible_trade_in_estimate",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_08_apple_cost_per_completed_eligible_trade_in_estimate",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-08e65a246b669b43028da6d8e42523edb69e92230a755b1d34d3c5277f330739",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"first_completed_eligible_trade_in_estimate\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_08",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/apple.md",
+          "quote": "Cost per completed eligible trade-in estimate.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/apple.md",
+          "quote": "Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "first_completed_eligible_trade_in_estimate",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_26",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=retained_eligible_coastal_collection_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "blocked",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_26_bose_net_contribution_from_eligible_orders_after_returns_and_ad_spend",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-0d0dcc27175aaacfa79a48d7fed2f6aa4a001153da5f225790064b40303d836a",
+      "metric_type": "net_contribution",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "net_value",
+      "optimization_direction": "unresolved",
+      "population_classification": "unresolved",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"retained_eligible_coastal_collection_order\": 20}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_26",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/bose.md",
+          "quote": "A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/bose.md",
+          "quote": "Net contribution from eligible orders after returns and ad spend.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "retained_eligible_coastal_collection_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Obtain signed value basis and effective dates for the qualifying SKU/order or unit.",
+        "Define included/excluded value components, including ad spend, credits, incentives, cancellations and returns.",
+        "Define order-versus-unit basis, adjustment/return-window rules, and prevent double counting.",
+        "Specify report selection, deduplication, cohort/window completion, attribution and settlement rules.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins.",
+        "No approved signed contribution formula exists for the campaign-level brief metric."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_28",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=verified_first_sandbox_campaign_published",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_28_linkedin_cost_per_verified_first_campaign_published",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-12b5ed68de8d771c531cfb42419f68d9901379fd7e9735eaba746919a3882eb7",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"verified_first_sandbox_campaign_published\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_28",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/linkedin.md",
+          "quote": "Cost per verified first campaign published.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/linkedin.md",
+          "quote": "One first campaign per eligible organization reaches published status in the sandbox.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "verified_first_sandbox_campaign_published",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": {
+        "model": "Attribution to an eligible new installation",
+        "required": true,
+        "window": "The brief does not specify a duration."
+      },
+      "campaign_id": "campaign_14",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=eligible_attributed_first_app_open",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_14_draftkings_cost_per_eligible_first_app_open",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-17685c3bb8be94cd531b357fa61ade09e59c1a7360f110931f5aace5c063cf30",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"eligible_attributed_first_app_open\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_14",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/draftkings.md",
+          "quote": "Cost per eligible first app open.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/draftkings.md",
+          "quote": "One attributed first app open after an eligible new install.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "eligible_attributed_first_app_open",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_12",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=attended_qualified_token_spend_demo",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_12_ramp_cost_per_attended_qualified_demo",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-2fc0cb272d765b39f2f51cf7f82846f17a57b756b88f5fc5b6508ad5e76f7537",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"attended_qualified_token_spend_demo\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_12",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/ramp.md",
+          "quote": "Cost per attended qualified demo.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/ramp.md",
+          "quote": "Count one attended demo per qualifying company for the featured workflow.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "attended_qualified_token_spend_demo",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": "same assigned poster areas and reporting dates",
+      "aggregation_method": "cost_over_outcome",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_04",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": "Confirmed free-gift claims in the same assigned poster areas and reporting dates.",
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=confirmed_eligible_gift_claim",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_source_linkage",
+      "financial_adjustments": [],
+      "formula_expression": "Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates.",
+      "formula_provenance": "source_explicit",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_04_cadbury_cost_per_confirmed_free_gift_claim",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-32bf9c554aef3b06d546f5908616218e0719e0ec93b69749c68196a781472659",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": "Paid ad spend in the same assigned poster areas and reporting dates.",
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "source_explicit",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"confirmed_eligible_gift_claim\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_04",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/cadbury.md",
+          "quote": "Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/cadbury.md",
+          "quote": "One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "confirmed_eligible_gift_claim",
+      "unit": "USD/qualifying_outcome",
+      "unresolved_questions": [
+        "Stated arithmetic does not approve evidence linkage, source population, deduplication, attribution, cohort or report selection.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Completed observation cohort and linkage of delivery spend to exact qualifying reports require validation.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": {
+        "model": "Campaign-attributed featured-SKU order",
+        "required": true,
+        "window": "The campaign brief does not establish an attribution window."
+      },
+      "campaign_id": "campaign_02",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=net_fulfilled_featured_apple_unit",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_02_target_net_fulfilled_units_of_featured_apple_products_sold_through_target_within_the_campaign_budget",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-368aaf5f67b9aa85437ac073efc1265e200aca8a6a5a237b2ce0449a81273c7c",
+      "metric_type": "net_fulfilled_units",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "max_confirmed_outcomes",
+      "optimization_direction": "maximize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"net_fulfilled_featured_apple_unit\": 20}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_02",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/target.md",
+          "quote": "Net fulfilled units of featured Apple products sold through Target, within the campaign budget.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/target.md",
+          "quote": "One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "net_fulfilled_featured_apple_unit",
+      "unit": "unit",
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins.",
+        "Clarify Target order-line unit identity and treatment of canceled, returned, substituted or late-fulfilled units."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_20",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=retained_eligible_air_monarch_iv_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_20_nike_cost_per_retained_air_monarch_iv_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-3cb2cb6d32f2a8142770fa8d0f5307e686a7e8a81f17591536aadcfcf6e4f138",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"retained_eligible_air_monarch_iv_order\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_20",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/nike.md",
+          "quote": "Cost per retained Air Monarch IV order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/nike.md",
+          "quote": "One Air Monarch IV order paid, fulfilled and retained after the exercise return window.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "retained_eligible_air_monarch_iv_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_16",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=verified_eligible_in_store_purchase",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_16_amul_cost_per_verified_in_store_purchase",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-3efe67c7a44012a2dbecde50cf4bb2296f727335d092631edbbcd64dfc075ee0",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"verified_eligible_in_store_purchase\": 18}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_16",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/amul.md",
+          "quote": "Cost per verified in-store purchase.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/amul.md",
+          "quote": "One eligible paid purchase per campaign code confirmed by a synthetic store receipt.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "verified_eligible_in_store_purchase",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_07",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=retained_eligible_stack_case_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_07_dailyobjects_cost_per_retained_eligible_case_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-3f1920aebf3594c3cf0a7319d4aaa29f63aae4721049a28badabe16de237338a",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"retained_eligible_stack_case_order\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_07",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/dailyobjects.md",
+          "quote": "Cost per retained eligible case order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/dailyobjects.md",
+          "quote": "Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "retained_eligible_stack_case_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": {
+        "model": "Attributed ad click",
+        "required": true,
+        "window": "The brief does not specify a click-to-order duration."
+      },
+      "campaign_id": "campaign_19",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=first_paid_delivered_eligible_app_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_19_flipkart_cost_per_completed_first_app_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-5ea5ffd999b728c4f75f8a9326461d4bb893b5f65c69d447ce24a887ba47cccd",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"first_paid_delivered_eligible_app_order\": 18}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_19",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/flipkart.md",
+          "quote": "Cost per completed first app order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/flipkart.md",
+          "quote": "The first paid, delivered eligible app order after an attributed ad click.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "first_paid_delivered_eligible_app_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_27",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=retained_order_with_featured_creme_bar",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_27_hershey_s_cost_per_retained_order_containing_a_creme_bar",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-5eab02115d95297cadbd16168d9bb38f687d68595534287d3c53793115d1a9d2",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"retained_order_with_featured_creme_bar\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_27",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/hersheys.md",
+          "quote": "Cost per retained order containing a Creme Bar.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/hersheys.md",
+          "quote": "Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "retained_order_with_featured_creme_bar",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_13",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=first_confirmed_two_channel_cross_post",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_13_fanout_cost_per_first_confirmed_cross_post",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-6332b689acc06eb8b57c4e26e65b392be4e91457715b922cb9cf27908b278d06",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"first_confirmed_two_channel_cross_post\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_13",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/fanout.md",
+          "quote": "Cost per first confirmed cross-post.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/fanout.md",
+          "quote": "One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "first_confirmed_two_channel_cross_post",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_23",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=first_completed_assigned_test_mode_checkout",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_23_stripe_cost_per_completed_test_checkout",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-76129c68e55c99dc4cea0e667e09a6a45c40fc260f14a4db2acc83f74332fee4",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"first_completed_assigned_test_mode_checkout\": 18}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_23",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/stripe.md",
+          "quote": "Cost per completed test checkout.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/stripe.md",
+          "quote": "The first completed Stripe test checkout on the Payment Link for the assigned exercise.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "first_completed_assigned_test_mode_checkout",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": "qualifying households from the tested delivery dates",
+      "aggregation_method": "cost_over_outcome",
+      "approval_references": [],
+      "attribution_requirements": {
+        "model": "Attributed ad click",
+        "required": true,
+        "window": "Four-line activation within seven days of click."
+      },
+      "campaign_id": "campaign_06",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": "Qualifying households from those tested delivery dates whose seven-day activation window has closed.",
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=four_distinct_lines_active_and_ports_complete",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_source_linkage",
+      "financial_adjustments": [],
+      "formula_expression": "Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed.",
+      "formula_provenance": "source_explicit",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": "The seven-day activation interval has elapsed for the qualifying household.",
+        "duration_days": 7,
+        "end_anchor": null,
+        "kind": "duration",
+        "start_anchor": "attributed ad click"
+      },
+      "metric_definition_key": "campaign_06_at_t_cost_per_household_with_all_four_lines_active",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-86ed1032d48e9091c4b95ceba27d6ad4cc7e053beba987f2ff4c9acd542fd556",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": "Campaign spend for the tested delivery dates.",
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "source_explicit",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"four_distinct_lines_active_and_ports_complete\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_06",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/att.md",
+          "quote": "Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/att.md",
+          "quote": "One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "four_distinct_lines_active_and_ports_complete",
+      "unit": "USD/qualifying_outcome",
+      "unresolved_questions": [
+        "Stated arithmetic does not approve evidence linkage, source population, deduplication, attribution, cohort or report selection.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Completed observation cohort and linkage of delivery spend to exact qualifying reports require validation.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_09",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=retained_eligible_fold8_switcher_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_09_samsung_cost_per_retained_fold8_switcher_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-8b923e9d53ca16bcff4a9e7129cd1efc202db03ccdc2e37ae1dc94658a9b8a9c",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"retained_eligible_fold8_switcher_order\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_09",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/samsung.md",
+          "quote": "Cost per retained Fold8 switcher order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/samsung.md",
+          "quote": "Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "retained_eligible_fold8_switcher_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": {
+        "model": "Attribution to a new installation",
+        "required": true,
+        "window": "The brief does not specify a duration."
+      },
+      "campaign_id": "campaign_21",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=fulfilled_first_app_order_from_new_install",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_21_puma_cost_per_fulfilled_first_app_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-8e3333f55a55ad94a5e5bb5dc43b93c4496e866f841475a1010cf55aa87af75d",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"fulfilled_first_app_order_from_new_install\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_21",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/puma.md",
+          "quote": "Cost per fulfilled first app order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/puma.md",
+          "quote": "One paid, fulfilled first order after an attributed new installation.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "fulfilled_first_app_order_from_new_install",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": "same reporting cohort",
+      "aggregation_method": "cost_over_outcome",
+      "approval_references": [],
+      "attribution_requirements": {
+        "model": "Eligible person clicks the assigned ad",
+        "required": true,
+        "window": "Intended guide download within 48 hours of click."
+      },
+      "campaign_id": "campaign_05",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": "Confirmed downloads from the same reporting cohort.",
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=unique_confirmed_intended_guide_download",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_source_linkage",
+      "financial_adjustments": [],
+      "formula_expression": "Divide ad spend by confirmed downloads from the same reporting cohort.",
+      "formula_provenance": "source_explicit",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": "The 48-hour post-click qualifying interval has elapsed; campaign reporting-cohort boundaries remain to be established.",
+        "duration_days": 2,
+        "end_anchor": null,
+        "kind": "duration",
+        "start_anchor": "eligible click on assigned ad"
+      },
+      "metric_definition_key": "campaign_05_postman_cost_per_unique_confirmed_guide_download",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-9a35d6251f5be7342b1f04b50da382d075ea209d38d035961ee65dc72cbf8901",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": "Ad spend from the same reporting cohort.",
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "source_explicit",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"unique_confirmed_intended_guide_download\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_05",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/postman.md",
+          "quote": "An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/postman.md",
+          "quote": "Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "unique_confirmed_intended_guide_download",
+      "unit": "USD/qualifying_outcome",
+      "unresolved_questions": [
+        "Stated arithmetic does not approve evidence linkage, source population, deduplication, attribution, cohort or report selection.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Completed observation cohort and linkage of delivery spend to exact qualifying reports require validation.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "preserve"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_11",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=retained_eligible_playset_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "blocked",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_11_barnes_noble_net_contribution_from_fulfilled_playset_orders_after_returns_and_ad_spend",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-9cc5a6d78566a07c09b99551d83080bea558a2754289d1531182bdc6af8c4cd0",
+      "metric_type": "net_contribution",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "net_value",
+      "optimization_direction": "unresolved",
+      "population_classification": "unresolved",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"retained_eligible_playset_order\": 20}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_11",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/barnes-and-noble.md",
+          "quote": "Net contribution from fulfilled playset orders after returns and ad spend.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/barnes-and-noble.md",
+          "quote": "One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "retained_eligible_playset_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Obtain signed value basis and effective dates for the qualifying SKU/order or unit.",
+        "Define included/excluded value components, including ad spend, credits, incentives, cancellations and returns.",
+        "Define order-versus-unit basis, adjustment/return-window rules, and prevent double counting.",
+        "Specify report selection, deduplication, cohort/window completion, attribution and settlement rules.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins.",
+        "No approved signed contribution formula exists for the campaign-level brief metric."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_24",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=verified_first_published_working_project",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_24_lovable_cost_per_verified_first_published_project",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-b726ed4867f3ef52cf5752c330b65a966653ded4f9432c656a3fcc973277d9cc",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"verified_first_published_working_project\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_24",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/lovable.md",
+          "quote": "Cost per verified first published project.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/lovable.md",
+          "quote": "One first project published per builder, with the published URL and prescribed workflow verified.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "verified_first_published_working_project",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_17",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=attended_eligible_kangoo_e_tech_test_drive",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_17_renault_cost_per_attended_eligible_test_drive",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-ba9a3bb478c9c541659f265b4b429e42abf1e2b5ecb831823edcb4f04fcff2dc",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"attended_eligible_kangoo_e_tech_test_drive\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_17",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/renault.md",
+          "quote": "Cost per attended eligible test drive.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/renault.md",
+          "quote": "One attended test drive in the featured trim per eligible business.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_29",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=first_submitted_review_of_passing_agent_change",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_29_cursor_cost_per_first_verified_agent_change_review",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-c4837b137737c1df300ef76875cff32ebc90f68e8cddc26feeb1a7ba9a876fdf",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"first_submitted_review_of_passing_agent_change\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_29",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/cursor.md",
+          "quote": "Cost per first verified agent-change review.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/cursor.md",
+          "quote": "Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "first_submitted_review_of_passing_agent_change",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_15",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=fulfilled_featured_multipack_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_15_red_bull_cost_per_verified_multipack_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-c887ca292b05efa29fc4f207768f034e83a898a094c4d703d95737fe8521f501",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"fulfilled_featured_multipack_order\": 18}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_15",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/red-bull.md",
+          "quote": "Cost per verified multipack order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/red-bull.md",
+          "quote": "Count a paid, fulfilled order for the featured pack once.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "fulfilled_featured_multipack_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_18",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=fulfilled_eligible_first_grocery_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_18_amazon_cost_per_fulfilled_first_grocery_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-c9f5a782ffc84229e600ef6cb9d4bc6afb1d39ded6a0b44c288996fa683b4ca2",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"fulfilled_eligible_first_grocery_order\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_18",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/amazon.md",
+          "quote": "Cost per fulfilled first grocery order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/amazon.md",
+          "quote": "One paid, fulfilled first grocery order per eligible customer.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "fulfilled_eligible_first_grocery_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": {
+        "model": "Eligible attributed click",
+        "required": true,
+        "window": "The brief does not specify a click-to-download duration."
+      },
+      "campaign_id": "campaign_10",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=unique_confirmed_ai_factory_guide_download",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_10_nvidia_cost_per_unique_confirmed_ai_factory_guide_download",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-cb207606540b9c3b2e0e2d61d6afc26b1d4b67275851360fa5948dabc138c245",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"unique_confirmed_ai_factory_guide_download\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_10",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/nvidia.md",
+          "quote": "Cost per unique confirmed AI factory guide download.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/nvidia.md",
+          "quote": "Count the first confirmed delivery of the assigned guide after an eligible attributed click.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "unique_confirmed_ai_factory_guide_download",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_22",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=fulfilled_paid_featured_tiramisu_drink_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_22_chagee_cost_per_fulfilled_featured_drink_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-d4d4fccf2703f7befeda62e4e12e21a3096c2c54b0668e2891d14ae3376a370f",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"fulfilled_paid_featured_tiramisu_drink_order\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_22",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/chagee.md",
+          "quote": "Cost per fulfilled featured-drink order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/chagee.md",
+          "quote": "One fulfilled paid order for either featured drink, deduplicated by order ID.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_25",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=retained_eligible_soundgear_clips_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_25_jbl_cost_per_retained_soundgear_clips_order",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-dc160f09ffab3daf54db0e3ec559049c2107831d22b92eeee3cdc81fdb1f8ae0",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"retained_eligible_soundgear_clips_order\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_25",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/jbl.md",
+          "quote": "Cost per retained Soundgear Clips order.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/jbl.md",
+          "quote": "One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "retained_eligible_soundgear_clips_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_30",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=first_verified_assigned_workflow_after_install",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_30_github_cost_per_first_verified_completed_workflow",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-eaafa2860d8702e7e15d2a9c7cdec2936872f8a8b0db7335d6bd44164615ce7d",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"first_verified_assigned_workflow_after_install\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_30",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/github.md",
+          "quote": "Cost per first verified completed workflow.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/github.md",
+          "quote": "One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "first_verified_assigned_workflow_after_install",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": {
+        "model": "Ad click, first installation, then first paid in-app order",
+        "required": true,
+        "window": "Install within 24 hours of click; order within 48 hours of installation. These are sequential windows."
+      },
+      "campaign_id": "campaign_03",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=first_fulfilled_attributed_app_order",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_03_starbucks_cost_per_first_fulfilled_in_app_order_from_an_attributed_new_install",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-f7aec1b00dfe70d2dcb0514277ac58927053ce429808fbf088299cf680d875dc",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"first_fulfilled_attributed_app_order\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_03",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/starbucks.md",
+          "quote": "A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/starbucks.md",
+          "quote": "Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "first_fulfilled_attributed_app_order",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    },
+    {
+      "aggregation_grain": null,
+      "aggregation_method": "unresolved",
+      "approval_references": [],
+      "attribution_requirements": null,
+      "campaign_id": "campaign_01",
+      "comparability_requirements": {
+        "causal_claim_allowed": false,
+        "caveat": "Campaign identity does not establish cross-request comparability; require aligned cohorts and definitions.",
+        "dimensions": [
+          "qualifying event and definition",
+          "audience and eligibility",
+          "attribution and measurement window",
+          "geography/channel/placement",
+          "settlement state"
+        ]
+      },
+      "constraints": [],
+      "deduplication_key": null,
+      "denominator_definition": null,
+      "eligible_evidence_sources": [
+        {
+          "database_path": "dataset/delivery_report.sqlite",
+          "fields": [
+            "delivery_id",
+            "scope_id",
+            "ad_id",
+            "delivery_date",
+            "spend_usd"
+          ],
+          "required_filters": [
+            "delivery_date <= request as_of",
+            "request-specific eligibility and scope/ad linkage must be validated independently; selector does not establish a join"
+          ],
+          "table": "delivery_report"
+        },
+        {
+          "database_path": "dataset/outcome_reports.sqlite",
+          "fields": [
+            "report_id",
+            "delivery_id",
+            "event",
+            "stage",
+            "count",
+            "measurement_definition",
+            "reported_on",
+            "settles_on"
+          ],
+          "required_filters": [
+            "event=confirmed_eligible_kit_request",
+            "stage=outcome",
+            "reported_on <= request as_of",
+            "exact definition, cohort, join and settlement eligibility require validation; identifier coincidence does not prove relationship"
+          ],
+          "table": "outcome_reports"
+        }
+      ],
+      "execution_readiness": "requires_contract_approval",
+      "financial_adjustments": [],
+      "formula_expression": null,
+      "formula_provenance": "unresolved",
+      "formula_reference": null,
+      "measurement_definition_requirements": {
+        "accepted_definition_keys": [],
+        "missing_behavior": "block_confirmed",
+        "required": true
+      },
+      "measurement_window": {
+        "completion_rule": null,
+        "duration_days": null,
+        "end_anchor": null,
+        "kind": "unresolved",
+        "start_anchor": null
+      },
+      "metric_definition_key": "campaign_01_ikea_cost_per_unique_eligible_confirmed_kit_request",
+      "metric_role": "primary",
+      "metric_spec_id": "ms-v2-primary-ffd3cbc95cadc9f3edd4262b00395289de4a43df79df3932a551d208f53525bb",
+      "metric_type": "cost_per_outcome",
+      "null_handling": {
+        "explicit_zero": "preserve",
+        "malformed_value": "unavailable",
+        "missing_record": "unavailable",
+        "null_value": "unavailable"
+      },
+      "numerator_definition": null,
+      "objective": "cost_per_outcome",
+      "optimization_direction": "minimize",
+      "population_classification": "derived_under_contract_candidate",
+      "registry_version": "1.0.0",
+      "secondary_metric": null,
+      "settlement_requirements": {
+        "authoritative_field": "settles_on",
+        "completion_rule": "A non-NULL settles_on at or before as_of is required where settlement applies; it does not establish measurement-period or attribution-window completion. Never infer completion from window_days.",
+        "null_behavior": "unknown",
+        "required": true
+      },
+      "source_references": [
+        {
+          "expected_value": "{\"confirmed_eligible_kit_request\": 16}",
+          "field_name": "request_success_events_json",
+          "path": "phase2c_design/campaign_metric_catalog.csv",
+          "row_key": "campaign_01",
+          "row_key_field": "campaign_id",
+          "source_kind": "csv_field"
+        },
+        {
+          "path": "dataset/campaign_briefs/ikea.md",
+          "quote": "Cost per unique, eligible, confirmed kit request.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "dataset/campaign_briefs/ikea.md",
+          "quote": "The exercise’s fulfillment log confirms an eligible kit request. Count each request once.",
+          "section": "Success criteria",
+          "source_kind": "campaign_brief"
+        },
+        {
+          "path": "phase2c_design/evidence_eligibility_contract.md",
+          "section": "Table-specific policy",
+          "source_kind": "contract_document"
+        },
+        {
+          "path": "phase2c_design/metric_family_contracts.md",
+          "section": "Formula provenance threshold by family",
+          "source_kind": "contract_document"
+        }
+      ],
+      "specification_version": "1.0.0",
+      "success_event": "confirmed_eligible_kit_request",
+      "unit": null,
+      "unresolved_questions": [
+        "Approve a versioned family derivation defining eligible spend pooling and qualifying outcome aggregation for this campaign.",
+        "Establish report selection and replacement-versus-additive semantics; do not sum repeated event snapshots.",
+        "Establish entity-level deduplication, aligned population/cohort, attribution and completed measurement window.",
+        "Resolve missing measurement definitions and settlement_unknown records; reported_on establishes availability only.",
+        "Verify request-specific scope, delivery, ad and report relationships; identifiers alone do not prove joins."
+      ],
+      "zero_handling": {
+        "zero_denominator": "unavailable",
+        "zero_outcomes": "unavailable"
+      }
+    }
+  ],
+  "version": {
+    "registry_version": "1.0.0",
+    "released": false,
+    "schema_version": "1.0.0"
+  }
+}
