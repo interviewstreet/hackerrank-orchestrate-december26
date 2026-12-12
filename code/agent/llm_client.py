@@ -1,5 +1,6 @@
 import hashlib
 import json
+import threading
 import time
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Tuple
@@ -83,6 +84,7 @@ class GeminiLLMClient:
             Path(__file__).resolve().parent / "prompts" / "campaign_reasoning.txt"
         ).read_text(encoding="utf-8")
         self._cache: Dict[str, Dict[str, Any]] = {}
+        self._cache_lock = threading.Lock()
         self._load_cache()
         self._client = None
 
@@ -110,9 +112,10 @@ class GeminiLLMClient:
                 continue
 
     def _save_cache_entry(self, key: str, payload: Dict[str, Any]) -> None:
-        self.cache_file.parent.mkdir(parents=True, exist_ok=True)
-        with open(self.cache_file, "a", encoding="utf-8", newline="\n") as f:
-            f.write(json.dumps({"key": key, "payload": payload}, ensure_ascii=False) + "\n")
+        with self._cache_lock:
+            self.cache_file.parent.mkdir(parents=True, exist_ok=True)
+            with open(self.cache_file, "a", encoding="utf-8", newline="\n") as f:
+                f.write(json.dumps({"key": key, "payload": payload}, ensure_ascii=False) + "\n")
 
     def _make_cache_key(self, request_summary: Dict[str, Any]) -> str:
         payload = json.dumps(
@@ -125,7 +128,11 @@ class GeminiLLMClient:
     def _call_with_retry(self, model_name: str, contents: Any, gen_config: Any) -> Tuple[Any, str]:
         client = self._get_client()
         last_err = None
-        for attempt in range(self.max_retries):
+        if err_str := "":
+            pass
+        # Fast failover on primary 503/504 after 1 retry
+        effective_retries = 2 if model_name == self.model else self.max_retries
+        for attempt in range(effective_retries):
             try:
                 resp = client.models.generate_content(
                     model=model_name, contents=contents, config=gen_config

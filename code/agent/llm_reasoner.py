@@ -114,6 +114,11 @@ class LLMReasoner:
                     mp in ref_txt for mp in allowed_media_paths
                 ):
                     errs.append(f"Fabricated media reference: {ref_txt}")
+                # Require inspect_creative_media before citing a media/ path or making visual element claims
+                elem_low = str(cr.get("element") or "").lower()
+                if aid and aid not in tools.inspected_media:
+                    if "media/" in ref_txt or any(w in elem_low for w in ("image", "visual", "photo", "still", "scene", "cup")):
+                        errs.append(f"Media/visual reference for {aid} requires calling inspect_creative_media('{aid}') first")
                 # Reject fabricated timestamps when video timestamps exist or media wasn't inspected
                 inspected_ts = set(allowed_timestamps)
                 if aid and aid in tools.inspected_media:

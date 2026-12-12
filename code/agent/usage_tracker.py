@@ -1,4 +1,5 @@
 from collections import defaultdict
+import threading
 from typing import Dict
 
 
@@ -38,6 +39,7 @@ class UsageTracker:
         self.multimodal_latency_ms = 0.0
         self.multimodal_cost_usd = 0.0
 
+        self._lock = threading.Lock()
         self.per_model: Dict[str, Dict] = defaultdict(lambda: {
             "calls": 0, "success": 0, "failed": 0, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0.0
         })
@@ -47,22 +49,23 @@ class UsageTracker:
         return (in_tokens / 1_000_000.0) * in_rate + (out_tokens / 1_000_000.0) * out_rate
 
     def record_llm_call(self, model_name: str, in_tokens: int, out_tokens: int, success: bool = True) -> None:
-        self.model_calls += 1
-        pm = self.per_model[model_name]
-        pm["calls"] += 1
-        if success:
-            self.successful_calls += 1
-            pm["success"] += 1
-            self.input_tokens += in_tokens
-            self.output_tokens += out_tokens
-            pm["input_tokens"] += in_tokens
-            pm["output_tokens"] += out_tokens
-            cost = self._compute_cost(model_name, in_tokens, out_tokens)
-            self.estimated_cost_usd += cost
-            pm["cost_usd"] += cost
-        else:
-            self.failed_calls += 1
-            pm["failed"] += 1
+        with self._lock:
+            self.model_calls += 1
+            pm = self.per_model[model_name]
+            pm["calls"] += 1
+            if success:
+                self.successful_calls += 1
+                pm["success"] += 1
+                self.input_tokens += in_tokens
+                self.output_tokens += out_tokens
+                pm["input_tokens"] += in_tokens
+                pm["output_tokens"] += out_tokens
+                cost = self._compute_cost(model_name, in_tokens, out_tokens)
+                self.estimated_cost_usd += cost
+                pm["cost_usd"] += cost
+            else:
+                self.failed_calls += 1
+                pm["failed"] += 1
 
     def record_multimodal_call(
         self, model_name: str, in_tokens: int, out_tokens: int, latency_ms: float, success: bool = True
