@@ -1,0 +1,156 @@
+{
+  "sample_case_count": 37,
+  "worked_allocation_count": 59,
+  "worked_allocated_case_count": 35,
+  "worked_zero_allocation_case_ids": [
+    "case_13",
+    "case_34"
+  ],
+  "worked_creative_recommendation_count": 7,
+  "worked_comparison_count": 9,
+  "worked_analyzed_comparisons": 2,
+  "worked_proposed_comparisons": 7,
+  "worked_metric_decision_count": 270,
+  "allocation_lineage_class_counts": {
+    "supported_with_explicit_caveats": 1,
+    "inferred_but_unverified": 58
+  },
+  "allocation_limit_states": {
+    "positive_known_capacity": 1,
+    "no_applicable_limit": 53,
+    "unknown_capacity": 5
+  },
+  "confirmed_primary_claims_without_settled_reports": 270,
+  "confirmed_secondary_claims_without_settled_reports": 206,
+  "capacity_fields_found": [
+    "ad_limits.ad_limits.max_spend_usd",
+    "ad_limits.ad_limits.remaining_capacity",
+    "case_scopes.case_scopes.max_spend_usd"
+  ],
+  "ad_limit_aggregate": {
+    "rows": 792,
+    "null_remaining_capacity": 774,
+    "zero_remaining_capacity": 17,
+    "positive_remaining_capacity": 1,
+    "repeated_scope_ad_pairs": 194,
+    "max_records_per_pair": 3
+  },
+  "media_inventory": {
+    "ads_with_media_refs": 213,
+    "references": 240,
+    "resolved_references": 240,
+    "suffix_counts": {
+      ".jpg": 148,
+      ".mp4": 92
+    }
+  },
+  "tested_ab_comparisons": [
+    {
+      "case_id": "case_01",
+      "as_of": "2026-06-05",
+      "comparison_id": "ab-test_01",
+      "arm_count": 2,
+      "arm_ids_json": "[\"arm_01\", \"arm_02\"]",
+      "arms_json": "[{\"arm_id\":\"arm_01\",\"delivery_id\":\"delivery_01\",\"ad_id\":\"ad_13\",\"scope_id\":\"scope_110\",\"delivery_date\":\"2026-05-26\",\"ab_reported_on\":\"2026-06-03\",\"ab_available_by_as_of\":true,\"assignment_method\":\"Arm A drew its control group at random from “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.\",\"changed_element\":\"This is the Starbucks control in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. Arm B contains the change. The attachment changed from video to text only.\",\"held_fixed\":\"Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks control ran on Facebook feed in Boston on 2026-05-26.\",\"outcome_report_ids_asof\":[\"outcome-report_02\"],\"outcome_report_ids_settled\":[],\"secondary_report_ids_asof\":[\"secondary-report_01\"],\"secondary_report_ids_settled\":[]},{\"arm_id\":\"arm_02\",\"delivery_id\":\"delivery_02\",\"ad_id\":\"ad_12\",\"scope_id\":\"scope_110\",\"delivery_date\":\"2026-05-26\",\"ab_reported_on\":\"2026-06-03\",\"ab_available_by_as_of\":true,\"assignment_method\":\"Arm B received a randomized share of “new eligible iPhone customers”. Starbucks ran this ad in Boston on 2026-05-26.\",\"changed_element\":\"This is the Starbucks treatment in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. The attachment changed from video to text only.\",\"held_fixed\":\"Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks treatment ran on Facebook feed in Boston on 2026-05-26.\",\"outcome_report_ids_asof\":[\"outcome-report_04\"],\"outcome_report_ids_settled\":[],\"secondary_report_ids_asof\":[\"secondary-report_02\"],\"secondary_report_ids_settled\":[]}]",
+      "assignment_design_text_same": false,
+      "completed_endpoint_status": "settled endpoints absent",
+      "notes": "A/B row publication validates design-record availability only. Delivery linkage is an observed key match, not FK-enforced or sufficient proof of causal validity."
+    },
+    {
+      "case_id": "case_32",
+      "as_of": "2026-07-12",
+      "comparison_id": "ab-test_32",
+      "arm_count": 2,
+      "arm_ids_json": "[\"arm_01\", \"arm_02\"]",
+      "arms_json": "[{\"arm_id\":\"arm_01\",\"delivery_id\":\"delivery_517\",\"ad_id\":\"ad_102\",\"scope_id\":\"scope_123\",\"delivery_date\":\"2026-07-02\",\"ab_reported_on\":\"2026-07-12\",\"ab_available_by_as_of\":true,\"assignment_method\":\"Arm A drew its control group at random from “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.\",\"changed_element\":\"This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. The product image changed in both cup composition and featured flavor.\",\"held_fixed\":\"Both arms shared audience, placement, caption, and total arm spend. The CHAGEE control ran on Facebook feed in Los Angeles on 2026-07-02.\",\"outcome_report_ids_asof\":[\"outcome-report_1034\"],\"outcome_report_ids_settled\":[],\"secondary_report_ids_asof\":[\"secondary-report_578\"],\"secondary_report_ids_settled\":[]},{\"arm_id\":\"arm_02\",\"delivery_id\":\"delivery_518\",\"ad_id\":\"ad_101\",\"scope_id\":\"scope_123\",\"delivery_date\":\"2026-07-02\",\"ab_reported_on\":\"2026-07-12\",\"ab_available_by_as_of\":true,\"assignment_method\":\"Arm B received a randomized share of “adults in participating shops’ pickup areas”. CHAGEE ran this ad in Los Angeles on 2026-07-02.\",\"changed_element\":\"This is the CHAGEE treatment in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. The product image changed in both cup composition and featured flavor.\",\"held_fixed\":\"Both arms shared audience, placement, caption, and total arm spend. The CHAGEE treatment ran on Facebook feed in Los Angeles on 2026-07-02.\",\"outcome_report_ids_asof\":[\"outcome-report_1036\"],\"outcome_report_ids_settled\":[],\"secondary_report_ids_asof\":[\"secondary-report_579\"],\"secondary_report_ids_settled\":[]}]",
+      "assignment_design_text_same": false,
+      "completed_endpoint_status": "settled endpoints absent",
+      "notes": "A/B row publication validates design-record availability only. Delivery linkage is an observed key match, not FK-enforced or sufficient proof of causal validity."
+    }
+  ],
+  "verified_key_relationships": "scope_id+case_id and eligibility; campaign_id/ad_id in ads; delivery_id across reports; these are observed data-value links, not FK-enforced.",
+  "join_limits": "Reports have no case_id/campaign_id. Metric-to-request lineage traverses delivery_id -> scope/ad; this does not prove causal/semantic attribution.",
+  "case_34_video_diagnostic": {
+    "delivery_id": "delivery_520",
+    "ad_id": "ad_13",
+    "scope_id": "scope_125",
+    "scope_eligible": true,
+    "as_of": "2026-06-15",
+    "opening_report_id": "video-segment_443",
+    "opening_interval_ms": [
+      0,
+      3000
+    ],
+    "opening_cta_clicks": 7,
+    "opening_playbacks_at_start": 980,
+    "opening_cta_clicks_per_100": 0.71,
+    "later_report_id": "video-segment_473",
+    "later_interval_ms": [
+      4000,
+      7800
+    ],
+    "later_cta_clicks": 29,
+    "later_playbacks_at_start": 549,
+    "later_cta_clicks_per_100": 5.28,
+    "reported_on": "2026-06-07",
+    "interpretation": "Descriptive segment engagement only; playback cohorts differ because of drop-off. Not causal and not a conversion metric.",
+    "test_deadline_fit": false
+  },
+  "phase3b_run_outputs": {
+    "sample": {
+      "requests": 37,
+      "processed": 37,
+      "failures": 0,
+      "allocations": 0,
+      "candidate_pairs_examined": 476,
+      "positive_capacity_candidates": 1,
+      "primary_calculations": 0,
+      "secondary_calculations": 0,
+      "creative_proposals": 2
+    },
+    "scored": {
+      "requests": 500,
+      "processed": 500,
+      "failures": 0,
+      "allocations": 0,
+      "candidate_pairs_examined": 4506,
+      "positive_capacity_candidates": 0,
+      "primary_calculations": 0,
+      "secondary_calculations": 0,
+      "creative_proposals": 1
+    }
+  },
+  "case_01_video_diagnostic": {
+    "delivery_id": "delivery_03",
+    "ad_id": "ad_13",
+    "scope_id": "scope_29",
+    "as_of": "2026-06-05",
+    "opening_report_id": "video-segment_01",
+    "opening_interval_ms": [
+      0,
+      3000
+    ],
+    "opening_cta_clicks": 14,
+    "opening_playbacks_at_start": 1180,
+    "opening_cta_clicks_per_100": 1.19,
+    "later_report_id": "video-segment_02",
+    "later_interval_ms": [
+      3000,
+      4000
+    ],
+    "later_cta_clicks": 36,
+    "later_playbacks_at_start": 690,
+    "later_cta_clicks_per_100": 5.22,
+    "reported_on": "2026-05-28",
+    "interpretation": "Descriptive segment engagement only; no settled conversion claim."
+  },
+  "case_236_video_diagnostic": {
+    "ad_id": "ad_13",
+    "as_of": "2026-06-15",
+    "opening_cta_clicks_per_100": 0.9,
+    "later_cta_clicks_per_100": 3.6,
+    "interpretation": "Descriptive segment engagement only; no settled conversion claim."
+  },
+  "phase3mvp_snapshot_available_separately": false,
+  "pre_phase3b_sample_output_artifact": "outputs/phase3_mvp/sample_output.csv (Phase 3A rerun; not an independent Phase 3 MVP snapshot)"
+}

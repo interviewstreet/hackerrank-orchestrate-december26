@@ -103,6 +103,11 @@ class Repository:
     def ads_by_ids(self, ad_ids: list[str]) -> list[dict[str, Any]]:
         return self._query("ads", "SELECT * FROM ads WHERE ad_id IN (" + ",".join("?" for _ in ad_ids) + ") ORDER BY ad_id", tuple(ad_ids)) if ad_ids else []
 
+    def ads_by_campaign(self, campaign_id: str) -> list[dict[str, Any]]:
+        if not campaign_id or not isinstance(campaign_id, str):
+            raise ValueError("campaign_id must be a non-empty string")
+        return self._query("ads", "SELECT * FROM ads WHERE campaign_id=? ORDER BY ad_id", (campaign_id,))
+
     def records_by_delivery(self, key: str, delivery_id: str) -> list[dict[str, Any]]:
         if key not in {"outcomes", "secondary", "video"}: raise ValueError(f"Unsupported report family: {key}")
         if not delivery_id or not isinstance(delivery_id, str): raise ValueError("delivery_id must be a non-empty string")
@@ -114,3 +119,7 @@ class Repository:
 
     def limits_for(self, scope_id: str, ad_id: str) -> list[dict[str, Any]]:
         return self._query("ad_limits", "SELECT * FROM ad_limits WHERE scope_id=? AND ad_id=? ORDER BY reported_on, limit_id", (scope_id, ad_id))
+
+    def all_ad_limits(self) -> list[dict[str, Any]]:
+        """Read the small ad-limit relation once for efficient case-level matching."""
+        return self._query("ad_limits", "SELECT * FROM ad_limits ORDER BY scope_id, ad_id, effective_on, reported_on, limit_id", ())
