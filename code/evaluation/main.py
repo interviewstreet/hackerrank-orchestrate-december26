@@ -12,7 +12,6 @@ from main import run_pipeline
 
 
 def write_evaluation_reports(run_summary: dict, eval_res: dict) -> None:
-    # 1. evaluation/evaluation.md
     lines = [
         "# Evaluation Report — Scored Requests (500 Cases)",
         "",
@@ -34,13 +33,7 @@ def write_evaluation_reports(run_summary: dict, eval_res: dict) -> None:
 
     config.EVALUATION_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    # 2. evaluation/usage_report.md
     u = run_summary["usage"]
-    n_req = max(1, u["requests_processed"])
-    tot_tok = u["input_tokens"] + u["output_tokens"]
-    avg_tok = round(tot_tok / n_req, 2)
-    avg_cost = round(u["estimated_cost_usd"] / n_req, 6)
-
     usage_lines = [
         "# Token Usage and Cost Report",
         "",
@@ -49,24 +42,33 @@ def write_evaluation_reports(run_summary: dict, eval_res: dict) -> None:
         f"- **Requests Processed**: {u['requests_processed']}",
         f"- **Model Provider**: `{u['provider']}`",
         f"- **Model Name**: `{u['model']}`",
-        f"- **Model Calls**: {u['model_calls']}",
+        f"- **API Calls (Total)**: {u['model_calls']}",
+        f"- **Successful Calls**: {u['successful_calls']}",
+        f"- **Failed Calls**: {u['failed_calls']}",
+        f"- **Cache Hits**: {u['cache_hits']}",
+        f"- **Fallback Count**: {u['fallback_count']}",
         f"- **Input Tokens**: {u['input_tokens']}",
         f"- **Output Tokens**: {u['output_tokens']}",
-        f"- **Total Tokens**: {tot_tok}",
-        f"- **Average Tokens per Request**: {avg_tok}",
-        f"- **Estimated Total Cost (USD)**: ${u['estimated_cost_usd']:.4f}",
-        f"- **Estimated Cost per Request (USD)**: ${avg_cost:.6f}",
+        f"- **Total Tokens**: {u['total_tokens']}",
+        f"- **Average Tokens per Request**: {u['avg_tokens_per_request']}",
+        f"- **Estimated Total Cost (USD)**: ${u['estimated_cost_usd']:.6f}",
+        f"- **Estimated Cost per Request (USD)**: ${u['estimated_cost_per_request_usd']:.6f}",
         "",
         "## Per-Model Breakdown",
         "",
-        "| Provider | Model | Requests | Calls | Input Tokens | Output Tokens | Total Tokens | Est. Cost (USD) |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- |",
-        f"| {u['provider']} | {u['model']} | {u['requests_processed']} | {u['model_calls']} | {u['input_tokens']} | {u['output_tokens']} | {tot_tok} | ${u['estimated_cost_usd']:.4f} |",
+        "| Provider | Model | Requests | API Calls | Success | Failed | Cache Hits | Fallbacks | Input Tokens | Output Tokens | Total Tokens | Est. Cost (USD) |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+        (
+            f"| {u['provider']} | {u['model']} | {u['requests_processed']} | {u['model_calls']} | "
+            f"{u['successful_calls']} | {u['failed_calls']} | {u['cache_hits']} | {u['fallback_count']} | "
+            f"{u['input_tokens']} | {u['output_tokens']} | {u['total_tokens']} | ${u['estimated_cost_usd']:.6f} |"
+        ),
         "",
         "## Notes",
         "",
-        "- No external LLM API keys (`GEMINI_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`) were configured in the execution environment.",
-        "- All 500 scored requests were processed by the deterministic, evidence-grounded engine (`evidence-engine-v1`), resulting in 0 external API calls, 0 external tokens, and $0.0000 API cost.",
+        "- Token counts (`input_tokens`, `output_tokens`) are taken directly from Gemini API `usage_metadata`.",
+        "- Cost is estimated at `$0.15 / 1M` input tokens and `$0.60 / 1M` output tokens.",
+        "- All numeric allocations, metrics, and constraints remain deterministically computed and validated in Python.",
     ]
     config.USAGE_REPORT_MD.write_text("\n".join(usage_lines) + "\n", encoding="utf-8")
 

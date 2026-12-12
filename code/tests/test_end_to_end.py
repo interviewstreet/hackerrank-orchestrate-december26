@@ -16,7 +16,7 @@ class TestEndToEnd(unittest.TestCase):
     def test_sample_37_cases_exact_allocations(self):
         out_path = CODE_DIR / "tests" / "_tmp_sample_out.csv"
         try:
-            summary = run_pipeline(config.SAMPLE_MARKETING_REQUESTS_CSV, out_path)
+            summary = run_pipeline(config.SAMPLE_MARKETING_REQUESTS_CSV, out_path, use_llm=False)
             self.assertEqual(summary["total_requests"], 37)
             self.assertEqual(summary["validation_error_cases"], 0)
 

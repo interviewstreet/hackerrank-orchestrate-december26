@@ -1,1 +1,2 @@
-# Pure Python 3.12 standard library (zero external dependencies required)
+google-genai>=1.0.0
+pydantic>=2.0.0

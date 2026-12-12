@@ -3,6 +3,7 @@ import csv
 import json
 import sys
 from pathlib import Path
+from typing import Optional
 
 CODE_DIR = Path(__file__).resolve().parent
 if str(CODE_DIR) not in sys.path:
@@ -11,29 +12,53 @@ if str(CODE_DIR) not in sys.path:
 import config
 from tools.brief_retriever import BriefRetriever
 from tools.evidence_retriever import EvidenceRetriever
-from agent.reasoning import UsageTracker
+from agent.usage_tracker import UsageTracker
+from agent.llm_client import GeminiLLMClient
+from agent.llm_reasoner import LLMReasoner
 from agent.orchestrator import CampaignOrchestrator
 from validation.output_validator import validate_case_output
 
 
-def run_pipeline(input_csv: Path, output_csv: Path, trace_jsonl: Path = None) -> dict:
+def run_pipeline(
+    input_csv: Path,
+    output_csv: Path,
+    trace_jsonl: Optional[Path] = None,
+    use_llm: Optional[bool] = None,
+    limit: Optional[int] = None,
+    model_name: str = "gemini-3.5-flash",
+) -> dict:
     brief_ret = BriefRetriever()
     ev_ret = EvidenceRetriever()
-    tracker = UsageTracker()
-    orchestrator = CampaignOrchestrator(brief_ret, ev_ret, tracker)
+    tracker = UsageTracker(provider="google-gemini", model=model_name)
+
+    enable_llm = (config.LLM_ENABLED and bool(config.GEMINI_API_KEY)) if use_llm is None else use_llm
+    reasoner = None
+    if enable_llm:
+        client = GeminiLLMClient(model=model_name, usage_tracker=tracker)
+        reasoner = LLMReasoner(client)
+
+    orchestrator = CampaignOrchestrator(brief_ret, ev_ret, tracker, llm_reasoner=reasoner)
 
     with open(input_csv, "r", encoding="utf-8", newline="") as f:
         requests = list(csv.DictReader(f))
+    if limit is not None:
+        requests = requests[:limit]
 
     rows = []
+    trace_meta = []
     validation_errors = {}
 
     for req in requests:
-        row = orchestrator.process_request(req)
-        errs = validate_case_output(ev_ret, req, row)
+        full_row = orchestrator.process_request(req)
+        llm_status = full_row.pop("_llm_status", "deterministic_only")
+        model_used = full_row.pop("_model_used", "evidence-engine-v1")
+        trajectory = full_row.pop("_trajectory", [])
+        trace_meta.append((llm_status, model_used, trajectory))
+
+        errs = validate_case_output(ev_ret, req, full_row)
         if errs:
             validation_errors[req["case_id"]] = errs
-        rows.append(row)
+        rows.append(full_row)
 
     output_csv.parent.mkdir(parents=True, exist_ok=True)
     with open(output_csv, "w", encoding="utf-8", newline="") as f:
@@ -44,12 +69,15 @@ def run_pipeline(input_csv: Path, output_csv: Path, trace_jsonl: Path = None) ->
     if trace_jsonl is not None:
         trace_jsonl.parent.mkdir(parents=True, exist_ok=True)
         with open(trace_jsonl, "w", encoding="utf-8", newline="\n") as tf:
-            for req, row in zip(requests, rows):
+            for req, row, (st, mu, traj) in zip(requests, rows, trace_meta):
                 rec = {
                     "case_id": req["case_id"],
                     "campaign_id": req["campaign_id"],
                     "as_of": req["as_of"],
                     "objective": req["objective"],
+                    "llm_status": st,
+                    "model_used": mu,
+                    "tool_trajectory": traj,
                     "allocations": json.loads(row["allocations_json"]),
                     "unallocated_budget_usd": row["unallocated_budget_usd"],
                     "validation_errors": validation_errors.get(req["case_id"], []),
@@ -60,16 +88,7 @@ def run_pipeline(input_csv: Path, output_csv: Path, trace_jsonl: Path = None) ->
         "total_requests": len(requests),
         "validation_error_cases": len(validation_errors),
         "validation_errors": validation_errors,
-        "usage": {
-            "provider": tracker.provider,
-            "model": tracker.model,
-            "requests_processed": tracker.requests_processed,
-            "model_calls": tracker.model_calls,
-            "input_tokens": tracker.input_tokens,
-            "output_tokens": tracker.output_tokens,
-            "estimated_cost_usd": tracker.estimated_cost_usd,
-            "fallback_count": tracker.fallback_count,
-        },
+        "usage": tracker.to_dict(),
     }
 
 
@@ -79,13 +98,23 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=config.OUTPUT_CSV)
     parser.add_argument("--sample", action="store_true", help="Run on sample_marketing_requests.csv")
     parser.add_argument("--trace", type=Path, default=config.EVALUATION_DIR / "scored_traces.jsonl")
+    parser.add_argument("--no-llm", action="store_true", help="Disable Gemini LLM and use deterministic fallback only")
+    parser.add_argument("--limit", type=int, default=None, help="Limit number of requests processed")
+    parser.add_argument("--model", type=str, default="gemini-3.5-flash", help="Primary Gemini model name")
     args = parser.parse_args()
 
     in_path = config.SAMPLE_MARKETING_REQUESTS_CSV if args.sample else args.input
     out_path = (config.CODE_DIR / "sample_generated_output.csv") if args.sample else args.output
-    trace_path = None if args.sample else args.trace
+    trace_path = args.trace
 
-    summary = run_pipeline(in_path, out_path, trace_path)
+    summary = run_pipeline(
+        in_path,
+        out_path,
+        trace_path,
+        use_llm=(False if args.no_llm else None),
+        limit=args.limit,
+        model_name=args.model,
+    )
     print(json.dumps(summary, indent=2))
 
 

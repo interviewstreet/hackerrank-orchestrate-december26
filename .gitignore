@@ -10,3 +10,4 @@ chat_transcript.zip
 agent-trace/
 agent-trace.zip
 submission-stage/
+code/agent/.llm_cache.jsonl
