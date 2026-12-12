@@ -201,6 +201,23 @@ class TestAdversarialEvaluator(unittest.TestCase):
         self.assertEqual(res["verdict"], "FAIL")
         self.assertTrue(any("beyond campaign deadline" in f.lower() for f in res["failures"]))
 
+    def test_16_rejects_incorrect_net_value(self):
+        req = copy.deepcopy(self.reqs["case_12"])
+        row = copy.deepcopy(self.outs["case_12"])
+        ms = json.loads(row["decision_metrics_json"])
+        ms[0]["primary"]["value"] = 9999.0  # corrupt net_value
+        row["decision_metrics_json"] = json.dumps(ms)
+        res = evaluate_case_independently(self.oracle, req, row)
+        self.assertEqual(res["verdict"], "FAIL")
+        self.assertTrue(any("net_value" in f.lower() for f in res["failures"]))
+
+    def test_17_rejects_rationale_contradicting_decision(self):
+        req, row = self._base_case01()
+        row["rationale"] = "Leave the full $180 unallocated because no ad passed."
+        res = evaluate_case_independently(self.oracle, req, row)
+        self.assertEqual(res["verdict"], "FAIL")
+        self.assertTrue(any("rationale contradicts" in f.lower() for f in res["failures"]))
+
 
 if __name__ == "__main__":
     unittest.main()

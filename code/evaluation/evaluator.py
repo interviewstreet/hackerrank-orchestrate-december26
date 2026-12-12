@@ -284,6 +284,30 @@ def evaluate_case_independently(
                 failures.append(
                     f"Incorrect primary CPO denominator/value for ({aid}, {sid}): got {prim.get('value')}, expected {exp_cpo}"
                 )
+        elif objective == "net_value" and exp["primary_status"] == "confirmed" and exp["qualifying_outcomes"] is not None:
+            raw_ov = request.get("outcome_value_usd")
+            ov = float(raw_ov) if raw_ov not in (None, "") else None
+            if ov is None:
+                lim = oracle.get_effective_ad_limit(sid, aid, as_of)
+                if lim and lim.get("reason"):
+                    txt = lim["reason"]
+                    if "not approved" not in txt.lower():
+                        m_c = re.search(r"contribution\s+(?:is\s+)?\$(\d+(?:\.\d+)?)", txt, re.I)
+                        if m_c:
+                            ov = float(m_c.group(1))
+            if ov is None:
+                q_txt = request.get("question", "")
+                for val_str, matched_aid in re.findall(r"\$(\d+(?:\.\d+)?)\s*(?:per\s+[\w\s]+?)?\s+for\s+(ad_\d+)", q_txt, re.I):
+                    if matched_aid == aid:
+                        ov = float(val_str)
+            if ov is not None:
+                raw_inc = request.get("incentive_cost_usd")
+                inc = float(raw_inc) if raw_inc not in (None, "") else 0.0
+                exp_nv = round(exp["qualifying_outcomes"] * (ov - inc) - exp["spend_usd"], 2)
+                if prim.get("value") is not None and abs(float(prim["value"]) - exp_nv) > 0.02:
+                    failures.append(
+                        f"Incorrect net_value calculation for ({aid}, {sid}): got {prim.get('value')}, expected {exp_nv}"
+                    )
         if sec.get("status") != exp["secondary_status"]:
             failures.append(
                 f"Secondary status mismatch for ({aid}, {sid}): got {sec.get('status')}, expected {exp['secondary_status']}"
@@ -434,6 +458,19 @@ def evaluate_case_independently(
         if aid in ads and not ads[aid].get("media_path") and "video" in prop_txt.lower() and "add video" not in prop_txt.lower():
             if "opening shot" in str(cr.get("element") or "").lower():
                 failures.append(f"Recommendation contradicts creative evidence: {aid} has no video media_path")
+
+    # 6b. Rationale vs Structured Output Consistency
+    r_low = rationale.lower()
+    if parsed["allocations_json"]:
+        if "leave the full" in r_low and "unallocated" in r_low:
+            failures.append("Rationale contradicts structured output: claims full budget unallocated when allocations exist")
+        for a in parsed["allocations_json"]:
+            aid = a.get("ad_variant_id", "").lower()
+            if aid and (f"exclude {aid}" in r_low or f"do not fund {aid}" in r_low):
+                failures.append(f"Rationale contradicts structured output: says not to fund {aid} which is allocated")
+    else:
+        if re.search(r"\b(?:fund|allocate)\s+ad_\d+", r_low) and not re.search(r"\b(?:not|never|do not)\s+(?:fund|allocate)\s+ad_\d+", r_low):
+            failures.append("Rationale contradicts structured output: claims funding an ad when allocations_json is empty")
 
     # 7. Verdict & Rich Per-Case Explanation
     verdict = "FAIL" if failures else "PASS"
