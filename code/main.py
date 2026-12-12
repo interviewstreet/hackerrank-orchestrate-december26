@@ -14,6 +14,7 @@ from tools.brief_retriever import BriefRetriever
 from tools.evidence_retriever import EvidenceRetriever
 from agent.usage_tracker import UsageTracker
 from agent.llm_client import GeminiLLMClient
+from agent.multimodal_inspector import MultimodalCreativeInspector
 from agent.llm_reasoner import LLMReasoner
 from agent.orchestrator import CampaignOrchestrator
 from validation.output_validator import validate_case_output
@@ -35,7 +36,8 @@ def run_pipeline(
     reasoner = None
     if enable_llm:
         client = GeminiLLMClient(model=model_name, usage_tracker=tracker)
-        reasoner = LLMReasoner(client)
+        mm_inspector = MultimodalCreativeInspector(model=model_name, usage_tracker=tracker)
+        reasoner = LLMReasoner(client, multimodal_inspector=mm_inspector)
 
     orchestrator = CampaignOrchestrator(brief_ret, ev_ret, tracker, llm_reasoner=reasoner)
 

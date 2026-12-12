@@ -1,6 +1,6 @@
 import json
 from datetime import datetime
-from typing import Any, Callable, Dict, List
+from typing import Any, Callable, Dict, List, Optional
 from analytics.metrics import compute_scope_ad_metrics, check_secondary_limit
 from analytics.ab_analysis import _ms_to_ts
 
@@ -11,10 +11,18 @@ class ScopedAgentTools:
     Every tool validates arguments and enforces case/campaign/as_of isolation.
     """
 
-    def __init__(self, brief_retriever: Any, evidence_retriever: Any, request: Dict[str, Any]):
+    def __init__(
+        self,
+        brief_retriever: Any,
+        evidence_retriever: Any,
+        request: Dict[str, Any],
+        multimodal_inspector: Optional[Any] = None,
+    ):
         self.brief_ret = brief_retriever
         self.ret = evidence_retriever
         self.req = request
+        self.multimodal_inspector = multimodal_inspector
+        self.inspected_media: Dict[str, Dict[str, Any]] = {}
         self.case_id = request["case_id"]
         self.campaign_id = request["campaign_id"]
         self.as_of = request["as_of"]
@@ -217,6 +225,30 @@ class ScopedAgentTools:
             "fits_deadline": fits_deadline,
         })
 
+    def inspect_creative_media(self, ad_id: str) -> str:
+        """Selectively inspect the actual local image (.jpg) or timestamped video (.mp4) frames for ad_id using Gemini Vision."""
+        ad = self._campaign_ads.get(ad_id)
+        if not ad:
+            return json.dumps({"error": f"ad_id {ad_id} not in campaign {self.campaign_id}"})
+        if self.multimodal_inspector is None:
+            return json.dumps({"ad_id": ad_id, "status": "unavailable", "limitations": ["Multimodal inspector disabled."]})
+
+        # Gather segment midpoints from video_segment_metrics for this ad's deliveries if available
+        seg_midpoints_ms: List[int] = []
+        for d in self._deliveries.values():
+            if d["ad_id"] == ad_id:
+                for seg in self.ret.get_video_segments(d["delivery_id"], self.as_of):
+                    mid = (int(seg["segment_start_ms"]) + int(seg["segment_end_ms"])) // 2
+                    seg_midpoints_ms.append(mid)
+
+        res = self.multimodal_inspector.inspect_asset(
+            ad_id=ad_id,
+            media_path=ad.get("media_path") or "",
+            segment_timestamps_ms=seg_midpoints_ms or None,
+        )
+        self.inspected_media[ad_id] = res
+        return json.dumps(res, ensure_ascii=False)
+
     def get_callable_map(self) -> Dict[str, Callable]:
         return {
             "get_campaign_brief": self.get_campaign_brief,
@@ -228,6 +260,7 @@ class ScopedAgentTools:
             "get_ab_comparisons": self.get_ab_comparisons,
             "get_ad_creative_metadata": self.get_ad_creative_metadata,
             "get_video_segment_metrics": self.get_video_segment_metrics,
+            "inspect_creative_media": self.inspect_creative_media,
             "compute_scope_ad_summary": self.compute_scope_ad_summary,
             "check_test_feasibility": self.check_test_feasibility,
         }

@@ -11,7 +11,7 @@ MODEL_PRICING_PER_1M = {
 
 
 class UsageTracker:
-    """Tracks actual LLM API calls, tool calls, retries, token usage, cache hits, fallbacks, and cost."""
+    """Tracks actual LLM API calls, multimodal calls, tool calls, retries, tokens, cache hits, fallbacks, and cost."""
 
     def __init__(self, provider: str = "google-gemini", model: str = "gemini-3.5-flash"):
         self.provider = provider
@@ -27,9 +27,24 @@ class UsageTracker:
         self.input_tokens = 0
         self.output_tokens = 0
         self.estimated_cost_usd = 0.0
+
+        # Separate multimodal accounting
+        self.multimodal_calls = 0
+        self.multimodal_success = 0
+        self.multimodal_failed = 0
+        self.multimodal_cache_hits = 0
+        self.multimodal_input_tokens = 0
+        self.multimodal_output_tokens = 0
+        self.multimodal_latency_ms = 0.0
+        self.multimodal_cost_usd = 0.0
+
         self.per_model: Dict[str, Dict] = defaultdict(lambda: {
             "calls": 0, "success": 0, "failed": 0, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0.0
         })
+
+    def _compute_cost(self, model_name: str, in_tokens: int, out_tokens: int) -> float:
+        in_rate, out_rate = MODEL_PRICING_PER_1M.get(model_name, (0.15, 0.60))
+        return (in_tokens / 1_000_000.0) * in_rate + (out_tokens / 1_000_000.0) * out_rate
 
     def record_llm_call(self, model_name: str, in_tokens: int, out_tokens: int, success: bool = True) -> None:
         self.model_calls += 1
@@ -42,13 +57,32 @@ class UsageTracker:
             self.output_tokens += out_tokens
             pm["input_tokens"] += in_tokens
             pm["output_tokens"] += out_tokens
-            in_rate, out_rate = MODEL_PRICING_PER_1M.get(model_name, (0.15, 0.60))
-            cost = (in_tokens / 1_000_000.0) * in_rate + (out_tokens / 1_000_000.0) * out_rate
+            cost = self._compute_cost(model_name, in_tokens, out_tokens)
             self.estimated_cost_usd += cost
             pm["cost_usd"] += cost
         else:
             self.failed_calls += 1
             pm["failed"] += 1
+
+    def record_multimodal_call(
+        self, model_name: str, in_tokens: int, out_tokens: int, latency_ms: float, success: bool = True
+    ) -> None:
+        self.multimodal_calls += 1
+        self.multimodal_latency_ms += latency_ms
+        if success:
+            self.multimodal_success += 1
+            self.multimodal_input_tokens += in_tokens
+            self.multimodal_output_tokens += out_tokens
+            cost = self._compute_cost(model_name, in_tokens, out_tokens)
+            self.multimodal_cost_usd += cost
+            # Also roll into per_model & overall totals
+            self.record_llm_call(model_name, in_tokens, out_tokens, success=True)
+        else:
+            self.multimodal_failed += 1
+            self.record_llm_call(model_name, 0, 0, success=False)
+
+    def record_multimodal_cache_hit(self) -> None:
+        self.multimodal_cache_hits += 1
 
     def record_tool_call(self) -> None:
         self.tool_calls += 1
@@ -88,5 +122,15 @@ class UsageTracker:
             "avg_tokens_per_request": round(self.total_tokens / n, 2),
             "estimated_cost_usd": round(self.estimated_cost_usd, 6),
             "estimated_cost_per_request_usd": round(self.estimated_cost_usd / n, 6),
+            "multimodal": {
+                "calls": self.multimodal_calls,
+                "success": self.multimodal_success,
+                "failed": self.multimodal_failed,
+                "cache_hits": self.multimodal_cache_hits,
+                "input_tokens": self.multimodal_input_tokens,
+                "output_tokens": self.multimodal_output_tokens,
+                "latency_ms": round(self.multimodal_latency_ms, 1),
+                "estimated_cost_usd": round(self.multimodal_cost_usd, 6),
+            },
             "per_model": dict(self.per_model),
         }

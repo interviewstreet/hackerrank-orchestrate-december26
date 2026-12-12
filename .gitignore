@@ -11,3 +11,4 @@ agent-trace/
 agent-trace.zip
 submission-stage/
 code/agent/.llm_cache.jsonl
+code/agent/.media_cache.jsonl

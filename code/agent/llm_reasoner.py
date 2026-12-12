@@ -1,3 +1,4 @@
+import re
 from typing import Any, Dict, List, Optional, Set, Tuple
 from agent.agent_tools import ScopedAgentTools
 from analytics.creative_inspector import _ms_to_ts
@@ -7,8 +8,9 @@ from validation.output_validator import validate_case_output
 class LLMReasoner:
     """Runs the multi-turn Gemini tool-calling agent and validates hard Python constraints."""
 
-    def __init__(self, llm_client: Any):
+    def __init__(self, llm_client: Any, multimodal_inspector: Optional[Any] = None):
         self.llm_client = llm_client
+        self.multimodal_inspector = multimodal_inspector
 
     def _collect_allowed_grounding(
         self, retriever: Any, request: Dict[str, Any]
@@ -55,8 +57,13 @@ class LLMReasoner:
         request: Dict[str, Any],
         clean_metrics_json: str,
     ) -> Dict[str, Any]:
-        tools = ScopedAgentTools(brief_retriever, retriever, request)
+        tools = ScopedAgentTools(
+            brief_retriever, retriever, request, multimodal_inspector=self.multimodal_inspector
+        )
         allowed_sources, allowed_ads, allowed_timestamps = self._collect_allowed_grounding(retriever, request)
+        allowed_media_paths = {
+            a.get("media_path") for a in retriever.get_campaign_ads(request["campaign_id"], include_peer=True) if a.get("media_path")
+        }
 
         request_summary = {
             "case_id": request["case_id"],
@@ -99,8 +106,21 @@ class LLMReasoner:
                 if aid is not None and aid not in allowed_ads:
                     errs.append(f"Invented ad_variant_id in creative_recommendations: {aid}")
                 sid = cr.get("source_id")
-                if sid and sid not in allowed_sources:
+                if sid and sid not in allowed_sources and sid not in allowed_media_paths:
                     errs.append(f"Invented source_id in creative_recommendations: {sid}")
+                ref_txt = str(cr.get("reference") or "")
+                # Reject fabricated media paths in reference
+                if ("media/" in ref_txt or ".jpg" in ref_txt or ".mp4" in ref_txt) and not any(
+                    mp in ref_txt for mp in allowed_media_paths
+                ):
+                    errs.append(f"Fabricated media reference: {ref_txt}")
+                # Reject fabricated timestamps when video timestamps exist or media wasn't inspected
+                inspected_ts = set(allowed_timestamps)
+                if aid and aid in tools.inspected_media:
+                    inspected_ts.update(tools.inspected_media[aid].get("inspected_timestamps", []))
+                if re.search(r"\d{2}:\d{2}", ref_txt):
+                    if not inspected_ts or not any(ts in ref_txt or ref_txt in ts for ts in inspected_ts):
+                        errs.append(f"Fabricated or unverified video timestamp: {ref_txt}")
             for comp in decision.get("comparisons", []):
                 if comp.get("status") == "analyzed" and comp.get("comparison_id") not in allowed_sources:
                     errs.append(f"Invented comparison_id: {comp.get('comparison_id')}")

@@ -148,13 +148,16 @@ class GeminiLLMClient:
                     time.sleep(min(delay, 8.0))
         raise last_err
 
-    def _call_with_model_fallback(self, contents: Any, gen_config: Any) -> Tuple[Any, str]:
+    def _call_with_model_fallback(
+        self, contents: Any, gen_config: Any, active_model: Optional[str] = None
+    ) -> Tuple[Any, str]:
+        target = active_model or self.model
         try:
-            return self._call_with_retry(self.model, contents, gen_config)
+            return self._call_with_retry(target, contents, gen_config)
         except Exception as primary_exc:
-            if self.fallback_model and self.fallback_model != self.model:
+            if target == self.model and self.fallback_model and self.fallback_model != self.model:
                 err_str = str(primary_exc).lower()
-                if any(code in err_str for code in ("503", "504", "429", "unavailable", "deadline")):
+                if any(code in err_s for code in ("503", "504", "429", "unavailable", "deadline") for err_s in [err_str]):
                     return self._call_with_retry(self.fallback_model, contents, gen_config)
             raise primary_exc
 
@@ -201,7 +204,7 @@ class GeminiLLMClient:
 
         try:
             for turn in range(1, max_tool_turns + 1):
-                resp, model_used = self._call_with_model_fallback(contents, tool_config)
+                resp, model_used = self._call_with_model_fallback(contents, tool_config, active_model=model_used)
                 fcs = getattr(resp, "function_calls", None) or []
                 if not fcs:
                     if resp.candidates:
@@ -246,7 +249,7 @@ class GeminiLLMClient:
                 response_mime_type="application/json",
                 response_schema=AgentDecisionOutput,
             )
-            final_resp, model_used = self._call_with_model_fallback(contents, json_cfg)
+            final_resp, model_used = self._call_with_model_fallback(contents, json_cfg, active_model=model_used)
             decision = json.loads(final_resp.text)
 
             # Hard-constraint validation & 1-turn correction opportunity
@@ -263,7 +266,7 @@ class GeminiLLMClient:
                             + ". Fix these violations and return valid AgentDecisionOutput JSON."
                         )],
                     ))
-                    corr_resp, model_used = self._call_with_model_fallback(contents, json_cfg)
+                    corr_resp, model_used = self._call_with_model_fallback(contents, json_cfg, active_model=model_used)
                     decision = json.loads(corr_resp.text)
                     errs2 = validator_fn(decision)
                     if errs2:

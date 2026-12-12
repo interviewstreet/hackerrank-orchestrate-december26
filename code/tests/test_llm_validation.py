@@ -85,6 +85,42 @@ class TestLLMValidation(unittest.TestCase):
         self.assertTrue(any("ad_999" in e for e in errs))
         self.assertTrue(any("ab-test_999" in e for e in errs))
 
+    def test_rejects_fabricated_media_path_and_timestamp(self):
+        bad = {
+            "allocations": [],
+            "unallocated_budget_usd": 180,
+            "creative_recommendations": [
+                {
+                    "ad_variant_id": "ad_13",
+                    "element": "image",
+                    "proposed_change": "x",
+                    "reference": "media/fake/nonexistent.jpg at 00:45",
+                }
+            ],
+            "comparisons": [],
+            "evidence_refs": [],
+            "rationale": "Test rationale",
+        }
+        reasoner = LLMReasoner(_RejectingDummyClient(bad))
+        req = {
+            "case_id": "case_01",
+            "campaign_id": "campaign_03",
+            "question": "q",
+            "as_of": "2026-06-05",
+            "decision_deadline": "2026-06-07",
+            "budget_usd": "180.0",
+            "objective": "cost_per_outcome",
+            "success_event": "first_fulfilled_attributed_app_order",
+            "secondary_metric": "seven_day_uninstall_rate",
+            "secondary_operator": "<=",
+            "secondary_limit_pct": "10.0",
+        }
+        res = reasoner.run_agent(self.briefs, self.ret, req, "[]")
+        self.assertIsNone(res["decision"])
+        errs = res["trajectory"][0]["errors"]
+        self.assertTrue(any("Fabricated media reference" in e for e in errs))
+        self.assertTrue(any("Fabricated or unverified video timestamp" in e for e in errs))
+
 
 if __name__ == "__main__":
     unittest.main()
