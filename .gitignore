@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Generated challenge submissions
+/output.csv
+/output_backup_before_final_run.csv
+/code.zip
+/chat_transcript.zip
+/log.txt
+
+# Temporary files
+*.tmp
+*.log
