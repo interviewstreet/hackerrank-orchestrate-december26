@@ -135,3 +135,9 @@ Compress-Archive -Path .\code\* -DestinationPath .\code.zip
 3. Review the files, then ask **“Upload my prepared files and ask me before final submission.”** Check the file list and any warnings before confirming. After final submission, complete the AI interview before its deadline.
 
 You can also upload directly on the challenge page. See [Step 3 · Submit your work](https://help.hackerrank.com/articles/3728112689-hackerrank-orchestrate?lang=en#step-3-submit-your-work) for both options.
+
+## December 13 candidate validation
+
+The local candidate has 500 ordered predictions. The current checks give 483 PASS, 17 NEEDS_REVIEW and zero FAIL. The original evaluator on the candidate reports 482 PASS, 17 reviews and one disagreement about recipient-oriented copy. The preserved baseline had 465 passes. One allocation changed. A fresh archive extraction reproduced the CSV, scored traces and both evaluation reports offline.
+
+Read [reproduction steps](code/README.md), [validation findings](validation_report.md), [the 500 assessments](assessment_500.csv), [the remaining reviews](remaining_review_cases.csv) and [interview practice](interview_preparation.md). The original checkout snapshot remains in baseline_465. The candidate and its isolated validation work are in candidate_500. No files have been uploaded. The current session is absent from the trace archive until closed.

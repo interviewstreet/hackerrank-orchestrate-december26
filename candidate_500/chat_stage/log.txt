@@ -1,0 +1,730 @@
+## [2026-12-13T09:29:25.3707679+05:30] SESSION START
+
+tool=Codex
+model=GPT-6
+Repo Root: C:\Users\nanda\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Parent Agent: none
+
+## [2026-12-13T09:30:01.7554774+05:30] Submission audit
+
+User Prompt:
+Use the hackerrank-orchestrate-mcp server.
+
+1. Verify authentication and connection.
+2. Retrieve the December-26 Orchestrate challenge context.
+3. Check the official submission requirements and deadline.
+4. Inspect my existing repository and submission files.
+5. Validate code.zip, output.csv and chat_transcript.zip.
+6. Report missing files, validation errors and scoring risks.
+7. Do not overwrite my existing solution.
+8. DO NOT SUBMIT until I explicitly confirm.
+
+Agent Response Summary:
+Verified live connection and December challenge. Reported missing artifacts, empty starter files, 500 missing rows and 18:00 IST submission deadline. No upload or submission.
+
+Actions:
+- Local codex CLI unavailable. Used connected MCP guide and validation tools. All three slots missing.
+- Inspected checkout, submission instructions and CSV coverage. Created this transcript only.
+
+Context:
+tool=Codex
+model=GPT-6
+main worktree, branch main. Account details omitted for privacy.
+
+## [2026-12-13T09:38:35.2956652+05:30] Transferred submission audit
+
+User Prompt:
+I have transferred my completed implementation into the
+submission/ directory.
+
+The three artifacts are:
+- submission/code.zip
+- submission/output.csv
+- submission/chat_transcript.zip
+
+1. Inspect and validate these three files.
+2. Extract code.zip into a separate temporary directory.
+3. Verify the implementation, evaluator, evaluation reports,
+   usage report and all 500 predictions.
+4. Preserve my existing implementation and dataset.
+5. Check the transcript against official requirements.
+6. Collect available genuine local Codex session traces
+   according to agent_trace_instructions.md.
+7. Do not fabricate any missing transcripts.
+8. Check HackerRank MCP submission readiness.
+9. Report remaining errors and scoring risks.
+
+DO NOT UPLOAD OR SUBMIT until I explicitly confirm.
+
+Agent Response Summary:
+Verified archives and all 500 cases. Reproduced 372 PASS and 128 NEEDS_REVIEW. No uploads or submission.
+
+Actions:
+- Extracted into temporary storage and ran evaluator and four safety tests using isolated Python after recovery from interruption. Both reports matched. Offline generation blocked by missing Tesseract.
+- Checked ZIP integrity, CSV, trace correspondence, budget totals and MCP status. All remote slots empty.
+- No matching closed local rollout found. Active review session deferred until closed. Supplied hosted reconstructions lack original tool records. No traces invented or added.
+
+Context:
+tool=Codex
+model=GPT-6
+main worktree, branch main. Original submission files untouched.
+
+## [2026-12-13T10:14:05.8607376+05:30] Independent campaign analysis, implementation and validation
+
+User Prompt:
+Act as a senior AI agent engineer and independent evaluator.
+
+My goal is to maximize genuine HackerRank Orchestrate
+performance across all 500 scored requests.
+
+Current results:
+- 372 PASS
+- 128 NEEDS_REVIEW
+- 0 FAIL
+- 37/37 worked allocation matches
+
+Read AGENTS.md, problem_statement.md, SUBMISSION.md,
+agent_trace_instructions.md and submission/code.zip.
+
+Back up everything before making changes.
+
+PHASE 1 — Independent failure analysis
+
+1. Analyze all 128 NEEDS_REVIEW cases individually.
+2. Generate a failure_analysis.csv containing:
+   case_id, review_reason, missing_evidence,
+   proposed_fix, confidence, before_decision,
+   after_decision and verification_status.
+3. Identify systematic weaknesses across all 500 cases.
+
+PHASE 2 — A/B causal reasoning
+
+For all 96 flagged comparison cases:
+- Verify random assignment.
+- Verify mutually exclusive treatment groups.
+- Detect audience contamination and replacement cohorts.
+- Check outcome and secondary measurement maturity.
+- Verify whether the creative change was isolated.
+- Pool only compatible deliveries.
+- Calculate both arms' primary and secondary metrics.
+- Apply appropriate statistical tests where valid.
+- Distinguish association from causation.
+- Never declare an unsupported winner.
+- Propose a clean experiment when required.
+
+PHASE 3 — Multimodal creative verification
+
+For every unresolved creative:
+- Inspect the actual local images and videos.
+- Extract frames at relevant playback timestamps.
+- Use OCR and an available authorized vision model.
+- Verify headline, CTA, language, product, offer,
+  background, framing and placement requirements.
+- Require grounded visual evidence before approval.
+- Cache observations using media hashes.
+- Validate model responses against a strict JSON schema.
+- Respect API quotas and record actual usage.
+
+PHASE 4 — Budget optimization
+
+Review all 52 fully unallocated decisions.
+
+- Reconstruct current scope and ad-specific limits.
+- Check shared budgets and remaining capacity.
+- Verify signed contribution and incentive costs.
+- Optimize fixed bookings and combinations.
+- Apply uncertainty bounds where required.
+- Respect secondary metric constraints.
+- Allocate only when supported by evidence.
+- Compare the current greedy approach against exact
+  optimization where appropriate.
+
+PHASE 5 — Test feasibility
+
+- Calculate both-arm costs and setup fees.
+- Verify available sample sizes.
+- Calculate delivery and settlement dates.
+- Compare against decision deadlines.
+- Recommend feasible alternatives where possible.
+- Keep proposed testing separate from rollout spending.
+
+PHASE 6 — Independent evaluator
+
+Replace blanket NEEDS_REVIEW flags with evidence-based
+checks wherever the evidence can establish a verdict.
+
+A case may pass only when its relevant checks succeed.
+
+Validate:
+- Evidence completeness and correctness.
+- Citation validity.
+- Absence of future data leakage.
+- Unsupported claims.
+- Creative approval evidence.
+- Causal reasoning.
+- Budget reconciliation.
+- Metric calculations.
+- Secondary limits.
+- Test feasibility.
+- Response schema.
+
+Do not remove legitimate review flags simply to obtain
+500 PASS.
+
+PHASE 7 — Regression testing
+
+Run:
+- All 37 worked sample cases.
+- All 500 scored cases.
+- Future-data mutation tests.
+- False-claim resistance tests.
+- Budget and guardrail boundary tests.
+- Missing-evidence tests.
+- Invalid model response tests.
+
+Compare original and improved outcomes.
+Revert changes that cause genuine regressions.
+
+PHASE 8 — Final deliverables
+
+Generate:
+- code.zip
+- output.csv
+- chat_transcript.zip using genuine available traces
+- evaluation.md
+- usage_report.md
+- improvement_report.md
+- allocation_changes.csv
+
+Show scores after every phase.
+
+STRICT RULES:
+No hardcoded case IDs.
+No hardcoded answers.
+No fabricated evidence or transcripts.
+No artificial inflation of evaluation scores.
+No weakening safety or validation checks.
+No manual editing of output.csv.
+No unsupported spending.
+Never expose API keys.
+
+Stop feature development at 3 PM IST on 13 December 2026.
+Do not upload or submit without explicit confirmation.
+
+Agent Response Summary:
+Backed up the checkout, restored the transferred agent into code/, inspected local media and generated a new offline run. The revised local evaluator recorded 465 PASS, 35 NEEDS_REVIEW and zero failures. All 37 worked allocations matched. Original files in submission/ and dataset/ were preserved. No upload or submission.
+
+Actions:
+- Tool summary: initial tar failed on permissions. Created and verified a Python ZIP backup before editing. Read instructions, agent, raw SQLite tables and all traces. Audited the 128 flags, 96 comparisons and 52 original full holds.
+- Used FFmpeg, Tesseract and GPT-6 visual review of sampled frames. Added hash-linked descriptions, condition checks, trial audits, exact small-set search, feasibility and independent checks. Fixed a negative SKU reference and separated signed spend clearance from artwork restrictions after 52 temporary false failures.
+- Corrected missed overlay schedules and separated rollout deadlines from result deadlines. Ran the API, evaluator, sample and 14 tests. Built the code archive and started a clean verification run. Model-service errors printed by safety tests were simulated. No paid inference during scoring.
+- Transcript limitation: no matching closed local Codex rollout. This active session cannot be copied until closed. Prior supplied Codex files identify themselves as reconstructions, so they are omitted from the new trace ZIP. The participant-supplied Claude log is a retrospective summary only. No raw hosted export available. Supplied log history retained separately from the current entries in the assembled transcript. No raw tool payloads or credentials added to this summary.
+
+Context:
+tool=Codex
+model=GPT-6
+Branch main, main worktree. No parent agent. User prompt preserved. The archive remains incomplete pending genuine exports.
+Verification summary: clean replay reproduced the CSV and both reports byte for byte. OCR text differed in 288 traces. All remaining fields matched. Verified backup dataset and transferred files against originals. Read-only MCP status showed all remote slots empty. Staged log redacts the local profile path.
+
+## 2026-12-13T15:22:43.3008619+05:30 SESSION START
+
+tool=Codex
+model=GPT-6
+Repo Root: C:\Users\nanda\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Parent Agent: none
+
+## 2026-12-13T15:34:01.528226+05:30 Frozen baseline validation and local packaging
+
+User Prompt:
+You are my senior AI/ML engineer, agent architect,
+statistician and independent evaluator for HackerRank
+Orchestrate December-26.
+
+GOAL:
+Build the strongest possible hackathon submission.
+Target 500/500 genuinely validated cases without
+manipulating the evaluator or hardcoding answers.
+
+Repository:
+[local profile]\hackerrank-orchestrate-december26
+
+Use hackerrank-orchestrate-mcp.
+
+CURRENT BASELINE — independently verify:
+- 500 predictions
+- 465 PASS
+- 35 NEEDS_REVIEW
+- 0 FAIL
+- 37/37 sample allocations
+- 7/7 sample creative recommendations
+- 9/9 sample comparisons
+- 98.5% sample evidence recall
+
+PHASE 1 — SAFETY AND AUDIT
+
+1. Read AGENTS.md, problem_statement.md, SUBMISSION.md,
+   agent_trace_instructions.md, README.md and all code.
+2. Check official deadline and remaining time through MCP.
+3. Append genuine development activity to log.txt.
+4. Back up the complete current solution in baseline_465.
+5. Work in a separate directory.
+6. Run the existing agent, evaluator and all tests.
+7. Identify the exact reasons behind every remaining
+   NEEDS_REVIEW case.
+8. Generate review_analysis.csv containing case ID,
+   evidence, uncertainty, root cause and proposed fix.
+
+PHASE 2 — RESOLVE ALL 35 REVIEW CASES
+
+Investigate every flagged case individually using
+original campaign briefs, SQLite records, supplied
+images, actual video frames and placement conditions.
+
+Group failures into generalizable categories.
+Implement reusable solutions rather than case-specific
+exceptions.
+
+For every unresolved case determine:
+- What evidence is missing?
+- Is the evidence available before as_of?
+- Is the creative actually eligible?
+- Are outcomes settled?
+- Is the correct secondary denominator used?
+- Are assignment cohorts independent?
+- Can the uncertainty be resolved objectively?
+- Is withholding spending the correct decision?
+
+Never treat zero allocation as automatically incorrect.
+Never approve unsupported spending.
+
+PHASE 3 — GENUINE MULTIMODAL AI
+
+Inspect code/agent/clearance.py.
+
+Remove campaign-specific keyword-to-answer mappings,
+hardcoded product conditions, location-specific rules,
+language-specific answer mappings and fixed creative
+approval patterns.
+
+Replace them with general multimodal reasoning.
+
+Implement the following workflow:
+
+1. Extract placement requirements from the brief,
+   question and applicable approval records.
+2. Retrieve actual media, captions and CTA.
+3. Inspect images and frames within served windows.
+4. Use OCR as supporting evidence.
+5. Use a vision-language model for semantic verification
+   when available.
+6. Return schema-validated structured observations.
+7. Independently verify the cited image, timestamp,
+   caption and supporting evidence.
+8. Resolve disagreements conservatively.
+9. Cache genuine model responses using content hashes.
+10. Reject fabricated descriptions and unsupported claims.
+
+Use LLM_API_KEY, LLM_BASE_URL and LLM_MODEL from .env.
+Never display or commit credentials.
+
+First run a five-case pilot.
+Measure improvement, latency, tokens and estimated cost.
+Respect rate limits and implement bounded retries.
+
+If the API is unavailable, report this honestly.
+Do not simulate API calls or fabricate model responses.
+
+The model may interpret evidence and explain decisions.
+Python must compute every metric and monetary amount.
+
+PHASE 4 — IMPROVE BUDGET OPTIMIZATION
+
+Preserve the existing statistical improvements.
+
+Investigate whether a constrained optimization solver
+can improve decisions over the current greedy planner.
+
+Consider:
+- Client objective
+- Available budget
+- Eligible markets and audiences
+- Channel and placement limits
+- Ad-level spending caps
+- Minimum booking requirements
+- Shared caps
+- Fixed booking options
+- Secondary metric constraints
+- Settled outcome availability
+- Creative eligibility
+- Remaining capacity
+
+Use exact enumeration or linear/mixed-integer
+optimization where appropriate.
+
+Compare the optimized solution with the existing
+planner on all 500 requests.
+
+Retain changes only when supported by the evidence
+and client requirements.
+
+PHASE 5 — STRENGTHEN CAUSAL REASONING
+
+Verify every completed A/B comparison.
+
+Check:
+- Randomization evidence
+- Treatment contamination
+- Duplicate exposure
+- Audience overlap
+- Assignment independence
+- Replenishment or expansion batches
+- Different measurement windows
+- Unsettled outcomes
+- Multiple simultaneous creative changes
+- Statistical uncertainty
+- Correct denominators
+
+Never claim causal superiority from insufficient evidence.
+
+When a valid conclusion cannot be reached, propose
+a clean one-variable experiment with:
+- Control and treatment
+- Randomized disjoint assignment
+- Variables held constant
+- Primary success metric
+- Secondary guardrail
+- Decision rule
+- Budget feasibility
+- Measurement maturity
+- Decision-deadline feasibility
+
+Specifically investigate the previously identified
+deadline feasibility problems in case_50, case_88
+and case_459, without hardcoding their answers.
+
+PHASE 6 — INDEPENDENT EVALUATOR
+
+Build an evaluator that independently verifies the
+agent's decisions against original source records.
+
+Do not simply reuse the planner's approval functions
+as proof that its decisions are correct.
+
+Validate:
+- Complete schema
+- Exactly 500 unique predictions
+- Correct case ordering
+- JSON structure
+- Historical evidence cutoff
+- Evidence completeness and attribution
+- Financial arithmetic
+- Secondary metric compliance
+- Placement eligibility
+- Creative claims
+- Comparison validity
+- Proposed experiment feasibility
+- Unsupported causal statements
+- Trace-to-output consistency
+- Rationale under 70 words
+
+Add adversarial and mutation tests:
+- Future data injection
+- False performance claims in questions
+- Changed creative assets
+- Changed CTA
+- False visual evidence
+- Invalid timestamps
+- Forged comparison results
+- Missing citations
+- Altered budget limits
+- Incorrect denominators
+- Prompt injection in data and media
+- API failures and malformed model responses
+
+Run these checks across all applicable requests.
+
+Never:
+- Delete legitimate review checks.
+- Convert NEEDS_REVIEW into PASS without evidence.
+- Change thresholds merely to increase scores.
+- Hardcode case IDs or expected answers.
+- Read sample answers while generating scored plans.
+- Edit output.csv manually.
+- Fabricate observations, costs, logs or transcripts.
+
+If an unresolved case genuinely requires human review,
+retain NEEDS_REVIEW and explain why.
+
+PHASE 7 — REGRESSION AND MODEL COMPARISON
+
+Compare:
+
+A. Original 465-pass baseline
+B. Improved deterministic planner
+C. Improved model-assisted agent
+
+Report after every major change:
+- PASS, NEEDS_REVIEW and FAIL
+- Sample allocation accuracy
+- Comparison precision and recall
+- Creative precision and recall
+- Evidence precision and recall
+- Unsupported claim count
+- Constraint violations
+- Number of changed allocations
+- Token usage and cost
+- Runtime
+- Reproducibility
+
+Treat the 37 public examples as development examples,
+not an independent accuracy estimate.
+
+Investigate every regression before retaining a change.
+
+PHASE 8 — FINAL SUBMISSION QUALITY
+
+Generate:
+- output.csv
+- code.zip
+- chat_transcript.zip
+- evaluation/evaluation.md
+- evaluation/usage_report.md
+- README.md
+- allocation_changes.csv
+- remaining_review_cases.csv
+- interview_preparation.md
+
+Include 20 likely AI interview questions with concise,
+honest answers in simple Hinglish about the actual
+implementation and its limitations.
+
+Collect genuine completed coding-agent session exports
+according to agent_trace_instructions.md.
+
+Never fabricate missing raw transcripts.
+Document unavailable history honestly.
+
+Verify archive integrity, dependencies, clean extraction,
+offline reproduction and all 500 predictions.
+
+Exclude credentials, private .env files, virtual
+environments, caches, dataset and build artifacts.
+
+FINAL REPORT:
+
+Show a comparison table between the original baseline
+and final candidate.
+
+Explain:
+1. Which solution is strongest and why?
+2. How many cases genuinely improved?
+3. Which uncertainties remain?
+4. What scoring risks remain?
+5. Can the solution be defended in the AI interview?
+6. Is it ready for submission?
+
+Work autonomously through all phases.
+Do not stop after producing a plan.
+Implement, execute, test and verify.
+
+Respect the deadline of 13 December 2026, 6 PM IST,
+subject to official MCP verification.
+Stop new features at 3 PM IST and prioritize final
+validation, packaging and interview preparation.
+
+DO NOT UPLOAD OR SUBMIT ANYTHING UNTIL I EXPLICITLY
+CONFIRM.
+
+Agent Response Summary:
+Observed the participant's 3 PM feature freeze. Verified the existing deterministic solution and retained 35 reviews. No upload or submission. Prompt redaction above removes the local profile path.
+
+Actions:
+- Read-only challenge guide confirmed 6 PM IST submission and 7 PM interview deadlines. Backed up files under baseline_465 and reran the API, evaluator and samples in validation.
+- Verified 500 ordered plans, 465 PASS and 35 NEEDS_REVIEW. Matched all sample allocations, creative pairs and comparisons. Fourteen tests passed. Checked 96 comparisons and 20 images or frames. Generated audit CSVs and interview notes.
+- Five-case pilot skipped before network access because configuration was absent. Simulated provider failures belong to unit tests. No live results claimed.
+- Tested future evidence, false claims, batch forgery, denominators, missing references, changed assets and CTA, timing and visual descriptions. CTA mutation passed 34 times and 61 missing files raised errors. No scored logic changed. Clean replay matched the CSV and reports. OCR text varied.
+- Staged two prior completed local Codex records. The second had no assistant message in its source. Redacted profile, account, sensitive lines and binary content. Omitted internal metadata, duplicate events, developer context, sensitive calls and private or long results. Retained supplied retrospective Claude log, no original Claude JSONL located. No reconstruction. Active session excluded until closed.
+
+Context:
+tool=Codex
+model=GPT-6
+Branch main, main worktree, no parent agent. Model-assisted comparison and new planner features deferred under freeze.
+
+## 2026-12-13T16:10:09.865565+05:30 Targeted candidate audit and local artifacts
+
+User Prompt:
+I authorize an exception to my earlier feature freeze
+for targeted improvements to the remaining 35 cases
+and critical evaluator weaknesses.
+
+Use hackerrank-orchestrate-mcp.
+
+GOAL:
+Achieve 500/500 genuinely validated cases wherever
+supported by evidence. Maximize official assessment
+quality, correctness and interview defensibility.
+
+Preserve baseline_465 completely.
+Work in a separate candidate_500 directory.
+
+Check the official deadline first. Reserve at least
+45 minutes for packaging, submission and interview
+preparation.
+
+PHASE 1 — RESOLVE 19 VISUAL APPROVAL CASES
+
+- Inspect every relevant original image and video.
+- Extract additional frames within served intervals.
+- Inspect exact timestamps, body copy and CTA.
+- Verify placement requirements independently.
+- Use multimodal reasoning where available.
+- Corroborate observations with OCR and source records.
+- Resolve conflicting visual evidence.
+- Never approve an unsupported creative.
+- Verify whether withholding is the correct decision.
+- Remove campaign-specific approval mappings where
+  a verified general replacement is available.
+
+PHASE 2 — RESOLVE 12 INCOMPLETE MEASUREMENT CASES
+
+- Reconstruct reporting and settlement timelines.
+- Retrieve all relevant evidence available by as_of.
+- Verify numerators, denominators and reporting windows.
+- Distinguish confirmed zero from missing information.
+- Calculate mathematically valid best-case and
+  worst-case bounds wherever possible.
+- Determine whether the decision remains valid
+  across all feasible unresolved outcomes.
+- If evidence remains insufficient, withhold spending
+  and specify exactly what evidence would release it.
+
+PHASE 3 — RESOLVE 4 CONTAMINATED ASSIGNMENT CASES
+
+- Audit audience assignment and roster reconciliation.
+- Identify overlapping, replenished and repeated users.
+- Separate incompatible cohorts.
+- Never claim causal superiority without support.
+- Verify whether independent eligible cohorts support
+  a descriptive spending decision.
+- Propose a clean randomized one-variable experiment
+  with cost, timing and decision thresholds.
+
+PHASE 4 — FIX KNOWN EVALUATOR WEAKNESSES
+
+Investigate and fix:
+- 61 missing-media evaluator exceptions.
+- 34 CTA mutations that previously received PASS.
+- Shared planner and evaluator approval logic.
+- OCR variation across 288 traces.
+- Unsupported creative and comparison claims.
+
+Validate mandatory CTA conditions independently.
+Distinguish harmless CTA changes from violations.
+
+Missing required media must produce an explicit
+verdict rather than an exception.
+
+PHASE 5 — INDEPENDENT ASSESSMENT
+
+Evaluate each of all 500 cases on:
+
+1. Evidence retrieval and completeness.
+2. Historical cutoff compliance.
+3. Allocation correctness.
+4. Budget reconciliation.
+5. Secondary metric compliance.
+6. Market and audience eligibility.
+7. Creative approval and provenance.
+8. Comparison validity.
+9. Experiment feasibility.
+10. Rationale factual correctness.
+11. Uncertainty handling.
+12. Reproducibility.
+
+Generate assessment_500.csv containing the result
+and evidence for each applicable dimension.
+
+Distinguish between:
+- Verified correct allocation.
+- Verified justified abstention.
+- Unresolved evidence.
+- Actual decision failure.
+
+A justified abstention can pass the decision check
+when independently demonstrated to be correct.
+Preserve unresolved evidence flags separately.
+
+Do not redefine the original PASS criteria merely
+to obtain a higher score.
+
+PHASE 6 — FULL REGRESSION
+
+Run all existing and new tests across all applicable
+cases.
+
+Required targets:
+- 500/500 schema compliance.
+- 500/500 budget compliance.
+- 500/500 future-data invariance.
+- 500/500 false-claim invariance.
+- Zero evaluator crashes.
+- Zero unsupported approvals.
+- Zero fabricated evidence.
+- 100% detection of genuine constraint violations.
+- 37/37 sample allocations.
+- 7/7 sample creative recommendations.
+- 9/9 sample comparisons.
+
+Report evidence precision and recall independently.
+
+PHASE 7 — FINAL COMPARISON
+
+Compare baseline_465 and candidate_500.
+
+Report:
+- Original evaluator PASS count.
+- Independent evaluator PASS count.
+- Unresolved cases.
+- Changed allocations and supporting evidence.
+- Regression results.
+- Model usage and cost.
+- Remaining scoring risks.
+- Estimated reproducibility limitations.
+
+Never hardcode answers, case IDs or sample labels.
+Never invent evidence or model responses.
+Never modify scored CSV rows manually.
+Never hide remaining uncertainty.
+Never fabricate transcripts.
+
+Keep the original baseline if improvements cannot
+be demonstrated.
+
+Prepare final submission artifacts only after
+validation.
+
+DO NOT UPLOAD OR SUBMIT WITHOUT MY EXPLICIT APPROVAL.
+
+Execute the complete workflow now.
+Explain progress in simple Hinglish.
+
+Agent Response Summary:
+Prepared candidate_500 separately. The prior baseline remains intact. New checks recorded 483 PASS, 17 NEEDS_REVIEW and zero failures. The prior evaluator applied to this candidate produced 482 PASS, 17 reviews and one disagreement on the recipient-oriented copy. No uploads or submissions.
+
+Actions:
+- Read the official challenge context first. The 6 PM IST deadline leaves a 5:15 PM stop for features. The user authorized targeted changes only. Worked in candidate_500 with copies of code and original data.
+- Extracted and inspected additional frames, captions and CTA for 19 placements using FFmpeg, local OCR and development-time Codex vision. Added content-addressed sampled evidence supporting 17 holds. One alternative remains visually ambiguous.
+- Verified the gift-shopper audience, recipient-directed message, package frame and settled rate. Only case_451 changed spend, from a full hold to $125 on ad_50. The older evaluator calls its previous matcher and disputes the copy. Restored missing phone-model evidence after the legacy check flagged case_456. Fixed a gallery citation check to examine the additional image and corrected a gift-shopping reference on a different playset.
+- Rebuilt 96 trial audits and settlement timelines, retained 12 measurement and four roster flags, and documented launch restrictions. One bounded cohort passed the worst-case limit and the other exceeded it. No guaranteed future delivery, test price or lift inferred.
+- Added an independent placement and numeric claim audit, LP and package checks, an assessment table for 500 requests, missing media and button checks, and a new OCR cache namespace. Fixed an explicit button lookup that failed when the only catalog instance changed. Corrected the dependency file encoding. Kept original uncertainty criteria.
+- All 14 unit tests passed. False performance claims preserved all allocations and future inputs preserved all plans. Missing media, injected buttons, swapped assets and false timestamps failed for all 66 approvals. False budget and causal claims failed across 500. All 37 sample allocations and reserves matched. Fresh archive replay reproduced output, traces, usage and evaluation. Provider errors in unit tests were simulated. Model pilot skipped for absent configuration.
+- Retained the two previously redacted completed Codex records and supplied Claude summary. No new completed export located. The open session cannot be included until closed. Earlier omissions and redactions remain. No reconstructed sessions or credentials added.
+
+Context:
+tool=Codex
+model=GPT-6
+Main branch and worktree. No parent agent. Local files only. Existing rule coverage is incomplete. The independent evaluator shares visual descriptions and selected retrieval utilities.

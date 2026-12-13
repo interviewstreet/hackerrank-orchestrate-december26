@@ -1,0 +1,18 @@
+case_id,selected,verdict,decision
+case_52,delivery_621,NEEDS_REVIEW,"descriptive control only, overlap unresolved"
+case_58,delivery_697,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_85,delivery_654,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_89,delivery_564,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_128,delivery_532,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_192,delivery_2073,NEEDS_REVIEW,lower cost and return rate even if alternative clears
+case_200,delivery_634,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_219,delivery_539,NEEDS_REVIEW,"descriptive control only, overlap unresolved"
+case_222,delivery_590,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_302,delivery_678,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_399,delivery_684,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_437,delivery_690,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_541,delivery_711,NEEDS_REVIEW,"descriptive control only, overlap unresolved"
+case_561,delivery_614,NEEDS_REVIEW,"feasible now, future optimum unproven"
+case_596,delivery_577,NEEDS_REVIEW,"descriptive control only, overlap unresolved"
+case_642,delivery_2483,NEEDS_REVIEW,robust under signed bounds
+case_643,delivery_2485,NEEDS_REVIEW,"feasible now, future optimum unproven"

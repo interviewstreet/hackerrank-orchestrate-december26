@@ -1,0 +1,43 @@
+## [2026-12-12T12:49:55+00:00] SESSION START
+
+tool=claude.ai chat
+model=Claude Sonnet 5.5
+Repo Root: fork of hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Parent Agent: none
+
+Note: entries written at end of session; earlier turn timestamps were not recorded.
+
+## [2026-12-12T12:49:55+00:00] Understand the challenge (summarized)
+
+User Prompt:
+Pasted the challenge description (summarized here).
+
+Agent Response Summary:
+Read the upstream repository and proposed a layered design with code-computed amounts.
+
+Actions:
+- Cloned upstream repo and inspected data schemas and samples
+
+Context:
+tool=claude.ai chat
+model=Claude Sonnet 5.5
+
+## [2026-12-12T12:49:55+00:00] Build without an API key
+
+User Prompt:
+"currently i m waitlist for key so do it without it" plus the fork URL (redaction: none needed).
+
+Agent Response Summary:
+Built the agent, evaluator and README. Rules run without a model; the model layer is optional and untested against a live endpoint.
+
+Actions:
+- Added code/agent, code/main.py, code/evaluation/main.py, code/README.md
+- Fixed future-dated ad limit selection and a wrong audit gate
+- Ran sample (37 cases) and full (500 cases) runs and the evaluator
+
+Context:
+tool=claude.ai chat
+model=Claude Sonnet 5.5
+Open: model-based review of creative conditions and A/B validity.

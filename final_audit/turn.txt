@@ -1,0 +1,54 @@
+﻿Preserve candidate_500 with its current 483 PASS
+as an immutable backup.
+
+Perform one final evidence-based assessment of the
+remaining 17 cases.
+
+Stop optimization by 4:45 PM IST or earlier if the
+remaining evidence cannot resolve uncertainty.
+
+1. Investigate the remaining visual approval using
+   actual media, additional frames, copy and CTA.
+
+2. For all 12 incomplete measurement cases:
+   - Reconstruct settlement timelines.
+   - Compute valid best-case and worst-case bounds.
+   - Determine whether the selected allocation remains
+     correct under every feasible unresolved outcome.
+   - Verify justified abstentions independently.
+
+3. For all four contaminated assignment cases:
+   - Verify cohort independence and eligibility.
+   - Separate incompatible evidence.
+   - Prevent unsupported causal conclusions.
+   - Validate the proposed clean experiment.
+
+4. Independently investigate case_451 because the
+   original evaluator reports FAIL.
+   Confirm whether the creative genuinely satisfies
+   the client's gift-focused placement requirement.
+   Preserve the disagreement in the evaluation report.
+
+5. Do not change evaluator criteria to increase scores.
+   Never hardcode cases, fabricate evidence or treat
+   unresolved outcomes as confirmed results.
+
+6. Preserve the existing solution if no genuine
+   improvement is possible.
+
+7. Run all regression tests and compare the result
+   against the 483-pass candidate.
+
+8. Prepare final code.zip, output.csv and
+   chat_transcript.zip.
+
+9. Collect all genuine completed coding session exports.
+   Explain how to include the final active session
+   after closing it.
+
+10. Verify official submission requirements through MCP.
+
+Do not upload or submit without my explicit approval.
+
+Report the strongest defensible candidate and every
+remaining limitation honestly.
