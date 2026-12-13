@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw
 
 from llm.creative import CreativeAnalysisService
 from llm.creative_media import CreativeAnalysisCache, FFmpegFrameExtractor, MediaDependencyError
+from llm.context import build_reasoning_context
 from llm.pipeline import LLMReasoningPipeline
 from llm.provider import MockProvider
 from llm.schemas import LLMResponse
@@ -258,6 +259,37 @@ def test_creative_observation_cannot_confirm_performance_or_ineligible_ad(tmp_pa
     response.creative_recommendations[0]["candidate_id"] = "ad_999"
     codes = {issue.code for issue in validate_response(response, context)}
     assert "ineligible_candidate" in codes
+
+
+def test_phase5a_pipeline_receives_qualitative_creative_reference(tmp_path):
+    root = tmp_path / "dataset"
+    (root / "creative").mkdir(parents=True)
+    make_jpeg(root / "creative/ad_1.jpg")
+    analysis = CreativeAnalysisService(root, MockProvider([visual_response()]),
+        CreativeAnalysisCache(tmp_path / "cache.sqlite3")).analyze_candidates(
+            [candidate()], campaign_id="campaign_01")[0]
+    request = {"case_id": "case_1", "campaign_id": "campaign_01", "objective": "reach",
+               "budget_usd": "10", "as_of": "2026-12-01", "question": "Review the ad creative."}
+    row = {"evidence_refs_json": '[{"source_id":"case_1","detail":"Request."}]',
+           "decision_metrics_json": "[]", "allocations_json": "[]", "creative_recommendations_json": "[]",
+           "comparisons_json": "[]", "unallocated_budget_usd": "10"}
+    context = build_reasoning_context(request, row, {
+        "eligible_candidates": [{"candidate_id": "ad_1"}], "creative_analyses": [analysis],
+        "campaign_brief": "Visual analysis is qualitative.",
+        "allocation_gate": {"executable_allocation_produced": False},
+    })
+    creative_ref = context["evidence_references"][-1]
+    assert creative_ref["source_id"] == analysis["creative_id"]
+    assert creative_ref["status"] == "qualitative_only"
+    assert creative_ref["kind"] == "creative_analysis"
+    value = json.loads(reasoning_response())
+    value["creative_recommendations"] = [{"candidate_id": "ad_1", "element": "CTA",
+        "suggestion": "Test a more prominent call-to-action as a hypothesis.",
+        "evidence_refs": [analysis["creative_id"]], "evidence_strength": "hypothesis",
+        "limitations": ["This is a creative hypothesis, not a performance result."]}]
+    outcome = LLMReasoningPipeline(MockProvider([json.dumps(value)])).reason(context)
+    assert outcome.response is not None
+    assert outcome.response.creative_recommendations[0]["evidence_refs"] == [analysis["creative_id"]]
 
 
 def test_cli_creative_opt_in_preserves_production_columns_and_reports_no_candidate_asset_calls(tmp_path, monkeypatch):
