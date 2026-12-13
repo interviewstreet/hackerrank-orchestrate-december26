@@ -6,11 +6,9 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from metric_registry.models import AggregationMethod, ExecutionReadiness, FormulaProvenance, PopulationClassification
-from phase3c.allocation import ExecutableCandidate
 from phase3e.postman import cost_per_unique_download, cost_per_unique_download_from_sqlite, qualifying_unique_people, spend_from_delivery_sqlite, secondary_rate_from_sqlite
 from phase3e.audit import schema_inventory
 from recommendation.engine import RecommendationEngine
-from recommendation.metrics import MetricEvaluation
 from recommendation.output import write_output
 
 
@@ -81,21 +79,12 @@ def test_postman_synthetic_unique_48h_secondary_and_allocation_pipeline(tmp_path
         aggregation_method=AggregationMethod.COST_OVER_OUTCOME, aggregation_grain="cohort",
         deduplication_key=("person_id",))
     registry = SimpleNamespace(specifications=(spec,))
-    def secondary(row):
+    def secondary_calculator(row, package):
         value = secondary_rate_from_sqlite(root / "dataset/secondary_reports.sqlite", "synthetic_failure_rate", ["delivery_p"], as_of="2026-12-01")
-        return MetricEvaluation("synthetic_failure_rate", value, "percent", "confirmed", value is not None,
-            "synthetic finalized secondary", operator="<=", limit=Decimal("10"), meets_limit=True)
-    def executable(req, package, candidates, primary, secondary_eval):
-        c = candidates[0]
-        return [ExecutableCandidate(ad_id=c.ad_id, scope_id=c.scope["scope_id"], primary_value=primary.value,
-            direction="minimize", comparable_group="postman-synthetic:v1", primary_status="confirmed", primary_settled=True,
-            secondary_required=True, secondary_meets_limit=secondary_eval.meets_limit, evidence_refs=("report_p", "secondary_p", "limit_p"),
-            scope_max_spend_usd=Decimal(str(c.scope["max_spend_usd"])),
-            ad_max_spend_usd=Decimal(str(c.limit["max_spend_usd"])),
-            ad_capacity_usd=Decimal(str(c.limit["remaining_capacity"])))]
+        return value
     engine = RecommendationEngine(root, registry=registry,
         calculators={spec.metric_spec_id: lambda _spec, _package: cost_per_unique_download_from_sqlite(event_db, spend_from_delivery_sqlite(root / "dataset/delivery_report.sqlite", ["delivery_p"], as_of="2026-12-01"), as_of="2026-12-01T00:00:00", cohort_id="cohort_p")},
-        executable_candidate_factory=executable, secondary_evaluator=secondary)
+        secondary_calculators={"synthetic_failure_rate": secondary_calculator})
     row, _ = engine.process(request)
     assert json.loads(row["allocations_json"])[0]["allocation_usd"] == 15.0
     write_output(root / "output.csv", [row], {"postman_synthetic": Decimal("20")})

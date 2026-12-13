@@ -12,6 +12,7 @@ from phase3c.allocation import ExecutableCandidate, allocate_budget
 
 from .candidates import CandidateFilter
 from .creative import VideoSegmentDiagnostic
+from .executable import build_executable_candidates
 from .metrics import MetricExecutor
 from .output import build_output_row
 from .requests import ParsedRequest, RequestValidationError, parse_request
@@ -22,16 +23,17 @@ logger = logging.getLogger(__name__)
 class RecommendationEngine:
     def __init__(self, root: str | Path, *, registry=None, calculators=None,
                  executable_candidate_factory: Callable[[ParsedRequest, Any, list, Any, Any], list[ExecutableCandidate]] | None = None,
-                 secondary_evaluator: Callable[[dict[str, Any]], Any] | None = None):
+                 secondary_evaluator: Callable[[dict[str, Any]], Any] | None = None,
+                 secondary_calculators=None):
         self.root = Path(root)
         self.evidence = EvidenceEngine(self.root)
         self.repo: Repository = self.evidence.repo
         self.registry = registry or load_registry(self.root / "code/metric_registry/registries/registry-v1.0.0.json", project_root=self.root)
-        self.metrics = MetricExecutor(self.registry, calculators)
+        self.metrics = MetricExecutor(self.registry, calculators, secondary_calculators)
         # The production configuration has no factory until a real, reviewed
         # candidate-level contract exists. Tests may inject an isolated fixture
         # factory to prove the ordinary request/evidence/output path end to end.
-        self.executable_candidate_factory = executable_candidate_factory
+        self.executable_candidate_factory = executable_candidate_factory or build_executable_candidates
         self.secondary_evaluator = secondary_evaluator
         self.candidate_filter = CandidateFilter(self.repo)
         self.video_diagnostics = VideoSegmentDiagnostic()
@@ -53,7 +55,7 @@ class RecommendationEngine:
             self.candidate_diagnostics[request.case_id] = candidate_stats
             primary_eval = self.metrics.evaluate_primary(package)
             secondary_eval = (self.secondary_evaluator(row) if self.secondary_evaluator is not None
-                              else self.metrics.evaluate_secondary(row))
+                              else self.metrics.evaluate_secondary(row, package))
             primary = primary_eval.to_output()
             secondary = secondary_eval.to_output() if secondary_eval else None
             creative, comparisons, creative_refs = self.video_diagnostics.evaluate(request, package)

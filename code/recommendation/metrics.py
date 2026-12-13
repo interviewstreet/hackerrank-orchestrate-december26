@@ -41,9 +41,11 @@ class MetricEvaluation:
 class MetricExecutor:
     """Readiness gate. No calculator is registered in this MVP."""
 
-    def __init__(self, registry, calculators: dict[str, Callable[[Any, CaseEvidencePackage], Any]] | None = None):
+    def __init__(self, registry, calculators: dict[str, Callable[[Any, CaseEvidencePackage], Any]] | None = None,
+                 secondary_calculators: dict[str, Callable[[dict[str, Any], CaseEvidencePackage], Any]] | None = None):
         self.specs = {spec.campaign_id: spec for spec in registry.specifications if spec.metric_role == "primary"}
         self.calculators = dict(calculators or {})
+        self.secondary_calculators = dict(secondary_calculators or {})
 
     def evaluate_primary(self, package: CaseEvidencePackage) -> MetricEvaluation:
         request = package.request
@@ -94,12 +96,25 @@ class MetricExecutor:
         return MetricEvaluation(name, numeric, spec.unit, "confirmed", True,
                                 "Approved metric specification passed evidence gates and its registered calculator ran.", spec.metric_spec_id)
 
-    def evaluate_secondary(self, request: dict[str, Any]) -> MetricEvaluation | None:
+    def evaluate_secondary(self, request: dict[str, Any], package: CaseEvidencePackage | None = None) -> MetricEvaluation | None:
         metric = (request.get("secondary_metric") or "").strip()
         if not metric:
             return None
         unit = "percent" if request.get("secondary_limit_pct") else None
         limit = Decimal(str(request["secondary_limit_pct"])) if request.get("secondary_limit_pct") not in (None, "") else None
+        calculator = self.secondary_calculators.get(metric)
+        if calculator is not None and package is not None:
+            try:
+                value = Decimal(str(calculator(request, package)))
+            except (ArithmeticError, InvalidOperation, TypeError, ValueError) as exc:
+                return MetricEvaluation(metric, None, unit, "unavailable", False, f"Secondary calculator failed: {exc}",
+                                        operator=request.get("secondary_operator") or None, limit=limit)
+            if not value.is_finite():
+                return MetricEvaluation(metric, None, unit, "unavailable", False, "Secondary calculator returned a non-finite value.",
+                                        operator=request.get("secondary_operator") or None, limit=limit)
+            meets = _compare(value, request.get("secondary_operator"), limit)
+            return MetricEvaluation(metric, value, unit, "confirmed", True, "Approved secondary calculator passed source gates.",
+                                    operator=request.get("secondary_operator") or None, limit=limit, meets_limit=meets)
         if metric in REQUEST_EXPLICIT_SECONDARY_FORMULAS:
             reason = ("The request provides numerator/denominator semantics, but secondary reports do not bind rows to "
                       "that definition; settlement is missing or unresolved, window_days has no anchor, and repeated "
@@ -109,6 +124,13 @@ class MetricExecutor:
         return MetricEvaluation(metric, None, unit, "unavailable", False,
                                 reason,
                                 operator=request.get("secondary_operator") or None, limit=limit)
+
+
+def _compare(value: Decimal, operator: str | None, limit: Decimal | None) -> bool | None:
+    if operator is None or limit is None:
+        return None
+    return {"<": value < limit, "<=": value <= limit, "=": value == limit,
+            ">=": value >= limit, ">": value > limit}.get(operator)
 
 
 def evidence_blocker(spec: Any, package: CaseEvidencePackage) -> str | None:
