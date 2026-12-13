@@ -8,6 +8,7 @@ from typing import Any
 from evidence.engine import EvidenceEngine
 from evidence.repository import Repository
 from metric_registry import load_registry
+from phase3c.allocation import ExecutableCandidate, allocate_budget
 
 from .candidates import CandidateFilter
 from .creative import VideoSegmentDiagnostic
@@ -81,16 +82,11 @@ class RecommendationEngine:
 
     @staticmethod
     def _allocate(request: ParsedRequest, candidates) -> list[dict]:
-        # Equal evidence is not a ranking. Allocate only if exactly one operationally feasible candidate exists.
-        if len(candidates) != 1:
-            return []
-        candidate = candidates[0]
-        amount = min(request.budget_usd, candidate.max_allocation_usd)
-        if amount <= 0:
-            return []
-        return [{"ad_variant_id": candidate.ad_id,
-                 "scope": {"scope_id": candidate.scope["scope_id"]},
-                 "allocation_usd": float(amount)}]
+        # CandidateFilter returns operational pairs only. They become allocatable
+        # only when candidate-level metric, lineage, limit, and USD-capacity checks
+        # have produced an ExecutableCandidate for the Phase 3C allocator.
+        executable = (candidate for candidate in candidates if isinstance(candidate, ExecutableCandidate))
+        return list(allocate_budget(request.budget_usd, executable).allocations)
 
     @staticmethod
     def _references(package, candidates, primary_eval, secondary_eval, extra_refs=()) -> list[dict]:

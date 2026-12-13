@@ -21,6 +21,7 @@ from recommendation.engine import RecommendationEngine
 from recommendation.metrics import MetricExecutor, evidence_blocker
 from recommendation.output import OUTPUT_COLUMNS, OutputValidationError, build_output_row, validate_output_rows
 from recommendation.requests import RequestValidationError, parse_request
+from phase3c.allocation import ExecutableCandidate
 
 
 def request_row(**updates):
@@ -262,13 +263,19 @@ def test_real_candidate_audit_finds_sample_slot_but_no_scored_slot():
         assert candidates == [], req.case_id
 
 
-def test_allocator_is_capacity_bounded_and_refuses_arbitrary_tie_break():
+def test_recommendation_engine_requires_executable_candidate_evidence():
     engine = RecommendationEngine.__new__(RecommendationEngine)
     request = parse_request(request_row())
     candidate = type("C", (), {"ad_id": "ad_01", "scope": {"scope_id": "s1"},
                                 "max_allocation_usd": Decimal("25"), "limit": {"limit_id": "l1"}})()
-    assert engine._allocate(request, [candidate])[0]["allocation_usd"] == 25.0
+    assert engine._allocate(request, [candidate]) == []
     assert engine._allocate(request, [candidate, candidate]) == []
+    executable = ExecutableCandidate(
+        ad_id="ad_01", scope_id="s1", primary_value=Decimal("5"), direction="minimize",
+        comparable_group="cost:USD/order:aligned-window", primary_status="confirmed", primary_settled=True,
+        secondary_required=False, secondary_meets_limit=None, evidence_refs=("outcome_1", "delivery_1"),
+        scope_max_spend_usd=Decimal("30"), ad_max_spend_usd=Decimal("25"), ad_capacity_usd=Decimal("20"))
+    assert engine._allocate(request, [executable])[0]["allocation_usd"] == 20.0
 
 
 def test_output_schema_json_escaping_unallocated_budget_and_overspend_guard():
