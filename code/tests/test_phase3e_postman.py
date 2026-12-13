@@ -7,7 +7,8 @@ from types import SimpleNamespace
 
 from metric_registry.models import AggregationMethod, ExecutionReadiness, FormulaProvenance, PopulationClassification
 from phase3c.allocation import ExecutableCandidate
-from phase3e.postman import cost_per_unique_download, qualifying_unique_people
+from phase3e.postman import cost_per_unique_download, cost_per_unique_download_from_sqlite, qualifying_unique_people
+from phase3e.audit import schema_inventory
 from recommendation.engine import RecommendationEngine
 from recommendation.metrics import MetricEvaluation
 from recommendation.output import write_output
@@ -56,8 +57,17 @@ def test_postman_synthetic_unique_48h_secondary_and_allocation_pipeline(tmp_path
         {"kind": "download", "person_id": "p2", "assigned_ad": "ad_p", "intended_guide": False, "pdf_delivered": True, "cohort_id": "cohort_p", "event_time": "2026-11-01T13:00:00"},
         {"kind": "download", "person_id": "p2", "assigned_ad": "ad_p", "intended_guide": True, "pdf_delivered": True, "cohort_id": "cohort_p", "event_time": "2026-11-03T14:01:00"},
     ]
+    event_db = root / "dataset/synthetic_events.sqlite"
+    con = sqlite3.connect(event_db)
+    con.execute("CREATE TABLE synthetic_events(event_id TEXT PRIMARY KEY,kind TEXT,person_id TEXT,assigned_ad TEXT,intended_guide INTEGER,pdf_delivered INTEGER,cohort_id TEXT,event_time TEXT)")
+    con.executemany("INSERT INTO synthetic_events VALUES (?,?,?,?,?,?,?,?)", [
+        (f"event_{i}", e["kind"], e["person_id"], e.get("assigned_ad"), int(e.get("intended_guide", 0)), int(e.get("pdf_delivered", 0)), e["cohort_id"], e["event_time"])
+        for i, e in enumerate(events, 1)
+    ])
+    con.commit(); con.close()
     assert qualifying_unique_people(events, as_of="2026-12-01T00:00:00", cohort_id="cohort_p") == {"p1"}
     assert cost_per_unique_download(Decimal("10"), events, as_of="2026-12-01T00:00:00", cohort_id="cohort_p") == Decimal("10")
+    assert cost_per_unique_download_from_sqlite(event_db, Decimal("10"), as_of="2026-12-01T00:00:00", cohort_id="cohort_p") == Decimal("10")
 
     spec = SimpleNamespace(metric_spec_id="synthetic_postman_v1", campaign_id="campaign_05", metric_role="primary",
         objective="cost_per_outcome", success_event="unique_confirmed_intended_guide_download", unit="USD/qualifying_outcome",
@@ -78,8 +88,18 @@ def test_postman_synthetic_unique_48h_secondary_and_allocation_pipeline(tmp_path
             secondary_required=True, secondary_meets_limit=secondary_eval.meets_limit, evidence_refs=("report_p", "secondary_p", "limit_p"),
             scope_max_spend_usd=Decimal("50"), ad_max_spend_usd=Decimal("40"), ad_capacity_usd=Decimal("15"))]
     engine = RecommendationEngine(root, registry=registry,
-        calculators={spec.metric_spec_id: lambda _spec, _package: cost_per_unique_download(Decimal("10"), events, as_of="2026-12-01T00:00:00", cohort_id="cohort_p")},
+        calculators={spec.metric_spec_id: lambda _spec, _package: cost_per_unique_download_from_sqlite(event_db, Decimal("10"), as_of="2026-12-01T00:00:00", cohort_id="cohort_p")},
         executable_candidate_factory=executable, secondary_evaluator=secondary)
     row, _ = engine.process(request)
     assert json.loads(row["allocations_json"])[0]["allocation_usd"] == 15.0
     write_output(root / "output.csv", [row], {"postman_synthetic": Decimal("20")})
+
+
+def test_real_schema_inventory_covers_all_eight_databases_without_inventing_identity():
+    rows = schema_inventory()
+    assert {row["database"] for row in rows} == {
+        "ab_tests.sqlite", "ad_limits.sqlite", "ads.sqlite", "case_scopes.sqlite",
+        "delivery_report.sqlite", "outcome_reports.sqlite", "secondary_reports.sqlite", "video_segment_metrics.sqlite",
+    }
+    actual_columns = {row["column"] for row in rows}
+    assert not {"person_id", "click_id", "download_id", "event_timestamp", "cohort_id", "snapshot_id"}.intersection(actual_columns)

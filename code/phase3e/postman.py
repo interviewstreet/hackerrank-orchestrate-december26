@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta
 from decimal import Decimal
+import sqlite3
 from typing import Iterable
 
 
@@ -36,3 +37,17 @@ def cost_per_unique_download(spend_usd: Decimal, events: Iterable[dict], *, as_o
     if not people:
         return None
     return spend_usd / Decimal(len(people))
+
+
+def cost_per_unique_download_from_sqlite(db_path, spend_usd: Decimal, *, as_of: str, cohort_id: str) -> Decimal | None:
+    """Production calculator entry point for an isolated click/download source relation."""
+    con = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+    con.row_factory = sqlite3.Row
+    try:
+        events = [dict(row) for row in con.execute(
+            "SELECT kind, person_id, assigned_ad, intended_guide, pdf_delivered, cohort_id, event_time "
+            "FROM synthetic_events ORDER BY event_time, event_id"
+        )]
+    finally:
+        con.close()
+    return cost_per_unique_download(spend_usd, events, as_of=as_of, cohort_id=cohort_id)
