@@ -40,6 +40,7 @@ class CandidateFilter:
                  "scope_ad_pairs_examined": 0, "explicit_capacity_candidates": 0, "excluded_missing_scope_cap": 0,
                  "excluded_zero_scope_cap": 0,
                  "excluded_missing_ad_limit": 0, "excluded_unknown_capacity": 0,
+                 "excluded_undocumented_capacity_unit": 0,
                  "excluded_ambiguous_limit": 0, "excluded_zero_capacity": 0}
         ads = [a for a in self.repo.ads_by_campaign(request.campaign_id)
                if a.get("ad_source") == "campaign" and a.get("campaign_id") == request.campaign_id]
@@ -81,6 +82,11 @@ class CandidateFilter:
                     continue
                 if max_spend <= 0 or capacity <= 0:
                     stats["excluded_zero_capacity"] += 1
+                    continue
+                # remaining_capacity has no currency semantics unless the source row
+                # explicitly documents USD. Never treat an arbitrary unit as money.
+                if (limit.get("remaining_capacity_unit") or "").strip().upper() != "USD":
+                    stats["excluded_undocumented_capacity_unit"] += 1
                     continue
                 candidates.append(Candidate(ad["ad_id"], scope, ad, limit, min(scope_cap, max_spend)))
         candidates.sort(key=lambda c: (c.scope["scope_id"], c.ad_id, c.limit["limit_id"]))

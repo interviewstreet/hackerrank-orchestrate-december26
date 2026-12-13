@@ -3,7 +3,7 @@ from __future__ import annotations
 import logging
 from decimal import Decimal
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 from evidence.engine import EvidenceEngine
 from evidence.repository import Repository
@@ -20,12 +20,17 @@ logger = logging.getLogger(__name__)
 
 
 class RecommendationEngine:
-    def __init__(self, root: str | Path):
+    def __init__(self, root: str | Path, *, registry=None, calculators=None,
+                 executable_candidate_factory: Callable[[ParsedRequest, Any, list, Any, Any], list[ExecutableCandidate]] | None = None):
         self.root = Path(root)
         self.evidence = EvidenceEngine(self.root)
         self.repo: Repository = self.evidence.repo
-        self.registry = load_registry(self.root / "code/metric_registry/registries/registry-v1.0.0.json", project_root=self.root)
-        self.metrics = MetricExecutor(self.registry)
+        self.registry = registry or load_registry(self.root / "code/metric_registry/registries/registry-v1.0.0.json", project_root=self.root)
+        self.metrics = MetricExecutor(self.registry, calculators)
+        # The production configuration has no factory until a real, reviewed
+        # candidate-level contract exists. Tests may inject an isolated fixture
+        # factory to prove the ordinary request/evidence/output path end to end.
+        self.executable_candidate_factory = executable_candidate_factory
         self.candidate_filter = CandidateFilter(self.repo)
         self.video_diagnostics = VideoSegmentDiagnostic()
         self.candidate_diagnostics: dict[str, dict[str, int]] = {}
@@ -53,8 +58,13 @@ class RecommendationEngine:
             # Allocation requires approved, calculable primary and every requested secondary constraint.
             # The current unreleased registry intentionally has no approved calculators, so all current cases
             # remain unallocated rather than inventing performance or ignoring a secondary limit.
+            executable_candidates = []
             if primary_eval.calculable and (secondary_eval is None or secondary_eval.calculable):
-                allocations = self._allocate(request, candidates)
+                if self.executable_candidate_factory is not None:
+                    executable_candidates = self.executable_candidate_factory(
+                        request, package, candidates, primary_eval, secondary_eval
+                    )
+                allocations = self._allocate(request, executable_candidates)
             refs = self._references(package, candidates, primary_eval, secondary_eval, creative_refs)
             reason = self._rationale(request, primary_eval, secondary_eval, candidate_stats)
             placements = [(c.ad_id, c.scope["scope_id"]) for c in candidates]
@@ -124,8 +134,9 @@ class RecommendationEngine:
             parts.append(f"Secondary constraint '{request.secondary_metric}' is unverified: {secondary_eval.reason}")
         parts.append(
             "Candidate screen examined {scope_ad_pairs_examined} eligible scope/ad pairs across {eligible_scopes} eligible scopes: "
-            "{explicit_capacity_candidates} have positive known capacity, {excluded_missing_ad_limit} lack an applicable limit, "
+            "{explicit_capacity_candidates} have positive known USD capacity, {excluded_missing_ad_limit} lack an applicable limit, "
             "{excluded_unknown_capacity} have unknown capacity or spend caps, {excluded_zero_capacity} have zero capacity, "
+            "{excluded_undocumented_capacity_unit} have positive capacity with an undocumented or non-USD unit, "
             "and {excluded_ambiguous_limit} have tied current limits. "
             "Performance ranking and secondary-limit compliance remain unavailable, so funds stay unallocated."
             .format(**stats)
