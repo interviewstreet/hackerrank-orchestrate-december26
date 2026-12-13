@@ -218,6 +218,78 @@ class TestAdversarialEvaluator(unittest.TestCase):
         self.assertEqual(res["verdict"], "FAIL")
         self.assertTrue(any("rationale contradicts" in f.lower() for f in res["failures"]))
 
+    def test_18_default_ffmpeg_timestamps_only_for_mp4_without_segments(self):
+        with open(config.MARKETING_REQUESTS_CSV, encoding="utf-8") as f:
+            s_reqs = {r["case_id"]: r for r in csv.DictReader(f)}
+        req38 = copy.deepcopy(s_reqs["case_38"])
+        # Positive: real MP4 ad_67 without video_segment_metrics accepts 00:00.5
+        row_ok = {
+            "case_id": "case_38",
+            "allocations_json": "[]",
+            "unallocated_budget_usd": req38["budget_usd"],
+            "decision_metrics_json": "[]",
+            "creative_recommendations_json": json.dumps([
+                {"ad_variant_id": "ad_67", "element": "visual_hook", "proposed_change": "Keep hook.", "reference": "00:00.5", "source_id": "ad_67"}
+            ]),
+            "comparisons_json": "[]",
+            "evidence_refs_json": json.dumps([{"source_id": "case_38", "detail": "test"}]),
+            "rationale": "Leave unallocated for test.",
+        }
+        res_ok = evaluate_case_independently(self.oracle, req38, row_ok)
+        self.assertEqual(res_ok["verdict"], "PASS", res_ok["failures"])
+
+        # Negative 1: arbitrary timestamp 00:12.0 rejected even for real MP4
+        row_bad_ts = copy.deepcopy(row_ok)
+        row_bad_ts["creative_recommendations_json"] = json.dumps([
+            {"ad_variant_id": "ad_67", "element": "visual_hook", "proposed_change": "Keep hook.", "reference": "00:12.0", "source_id": "ad_67"}
+        ])
+        res_bad_ts = evaluate_case_independently(self.oracle, req38, row_bad_ts)
+        self.assertEqual(res_bad_ts["verdict"], "FAIL")
+
+        # Negative 2: 00:00.5 rejected for text-only ad_12 in case_01
+        req01, row01 = self._base_case01()
+        row01["creative_recommendations_json"] = json.dumps([
+            {"ad_variant_id": "ad_12", "element": "copy", "proposed_change": "x", "reference": "00:00.5", "source_id": "ad_12"}
+        ])
+        res_bad_ad = evaluate_case_independently(self.oracle, req01, row01)
+        self.assertEqual(res_bad_ad["verdict"], "FAIL")
+
+    def test_19_cost_per_outcome_zero_vs_nonzero_qualifying_outcomes(self):
+        with open(config.MARKETING_REQUESTS_CSV, encoding="utf-8") as f:
+            s_reqs = {r["case_id"]: r for r in csv.DictReader(f)}
+        req55 = copy.deepcopy(s_reqs["case_55"])
+        # Positive: ad_46 in scope_338 has 0 outcomes -> status="unavailable" passes
+        row_ok = {
+            "case_id": "case_55",
+            "allocations_json": "[]",
+            "unallocated_budget_usd": req55["budget_usd"],
+            "decision_metrics_json": json.dumps([
+                {
+                    "ad_variant_id": "ad_46",
+                    "scope": {"scope_id": "scope_338"},
+                    "spend_usd": 266.9,
+                    "qualifying_outcomes": 0,
+                    "primary": {"name": "cost_per_outcome", "value": None, "unit": "USD", "status": "unavailable"},
+                    "secondary": {"name": req55["secondary_metric"], "value": 5.52, "unit": "percent", "status": "confirmed", "operator": ">=", "limit": 92.0, "meets_limit": True},
+                }
+            ]),
+            "creative_recommendations_json": "[]",
+            "comparisons_json": "[]",
+            "evidence_refs_json": json.dumps([{"source_id": "case_55", "detail": "test"}]),
+            "rationale": "No allocation for test.",
+        }
+        res_ok = evaluate_case_independently(self.oracle, req55, row_ok)
+        self.assertEqual(res_ok["verdict"], "PASS", res_ok["failures"])
+
+        # Negative: marking 0-outcome cost_per_outcome as confirmed fails
+        row_bad = copy.deepcopy(row_ok)
+        ms = json.loads(row_bad["decision_metrics_json"])
+        ms[0]["primary"]["status"] = "confirmed"
+        ms[0]["primary"]["value"] = 0.0
+        row_bad["decision_metrics_json"] = json.dumps(ms)
+        res_bad = evaluate_case_independently(self.oracle, req55, row_bad)
+        self.assertEqual(res_bad["verdict"], "FAIL")
+
 
 if __name__ == "__main__":
     unittest.main()

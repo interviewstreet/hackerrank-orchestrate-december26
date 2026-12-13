@@ -220,6 +220,8 @@ def evaluate_case_independently(
             p_status, q_out = "pending", None
         else:
             p_status, q_out = "confirmed", out_sum
+            if objective == "cost_per_outcome" and out_sum <= 0:
+                p_status = "unavailable"
 
         sec_num, sec_den, any_sec, any_sec_pend = 0, 0, False, False
         for d in ds:
@@ -452,17 +454,28 @@ def evaluate_case_independently(
         if ("media/" in ref_txt or ".jpg" in ref_txt or ".mp4" in ref_txt) and not any(mp in ref_txt for mp in valid_media):
             failures.append(f"Fabricated media path in creative recommendation: {ref_txt}")
         if re.search(r"\d{2}:\d{2}", ref_txt):
-            # Accept exact segment range string OR any MM:SS(.d) timestamp within an actual segment [start_ms, end_ms]
+            # Scope video segments to the referenced ad_variant_id when specified
+            ad_dids = [d["delivery_id"] for d in deliveries if d["ad_id"] == aid] if aid else list(case_delivery_ids)
+            ad_seg_rows = oracle.get_video_segments_for_deliveries(ad_dids, as_of)
+            ad_valid_ts = {f"{_ms_to_ts(s['segment_start_ms'])}–{_ms_to_ts(s['segment_end_ms'])}" for s in ad_seg_rows}
             ts_matches = re.findall(r"(\d{2}):(\d{2}(?:\.\d+)?)", ref_txt)
-            ts_ok = bool(valid_ts) and any(ts in ref_txt or ref_txt in ts for ts in valid_ts)
-            if not ts_ok and seg_rows and ts_matches:
+            ts_ok = bool(ad_valid_ts) and any(ts in ref_txt or ref_txt in ts for ts in ad_valid_ts)
+            if not ts_ok and ad_seg_rows and ts_matches:
                 all_in_bounds = True
                 for mm_s, ss_s in ts_matches:
                     t_ms = (int(mm_s) * 60 + float(ss_s)) * 1000.0
-                    if not any(int(sr["segment_start_ms"]) <= t_ms <= int(sr["segment_end_ms"]) for sr in seg_rows):
+                    if not any(int(sr["segment_start_ms"]) <= t_ms <= int(sr["segment_end_ms"]) for sr in ad_seg_rows):
                         all_in_bounds = False
                         break
                 ts_ok = all_in_bounds
+            # Allow default ffmpeg frame timestamps ONLY when the ad has a real MP4 on disk and no segment_metrics rows
+            if not ts_ok and not ad_seg_rows and aid in ads:
+                mp = str(ads[aid].get("media_path") or "")
+                if mp.lower().endswith(".mp4") and (oracle.dataset_dir / mp).exists():
+                    default_ffmpeg_ts = {"00:00.5", "00:03.5", "00:06.5"}
+                    tokens = [f"{mm_s}:{ss_s}" for mm_s, ss_s in ts_matches]
+                    if tokens and all(t in default_ffmpeg_ts for t in tokens):
+                        ts_ok = True
             if not ts_ok:
                 failures.append(f"Nonexistent video timestamp in creative recommendation: {ref_txt}")
         # Contradiction check: text-only ad described as video
