@@ -7,7 +7,6 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from metric_registry.models import AggregationMethod, ExecutionReadiness, FormulaProvenance, PopulationClassification
-from phase3c.allocation import ExecutableCandidate
 from recommendation.engine import RecommendationEngine
 from recommendation.output import write_output
 
@@ -61,20 +60,6 @@ def test_synthetic_allocation_runs_through_request_evidence_engine_and_writer(tm
         deduplication_key=("report_id",))
     registry = SimpleNamespace(specifications=(spec,))
 
-    def make_candidate(req, package, candidates, primary, secondary):
-        assert len(candidates) == 1 and primary.calculable and secondary is None
-        candidate = candidates[0]
-        report = next(r for r in package.outcomes if r.source_id == "report_s")
-        delivery = next(d for d in package.deliveries if d.source_id == "delivery_s")
-        limit = candidate.limit
-        return [ExecutableCandidate(ad_id=candidate.ad_id, scope_id=candidate.scope["scope_id"],
-            primary_value=primary.value, direction="minimize", comparable_group="synthetic:v1",
-            primary_status=primary.status, primary_settled=True, secondary_required=False,
-            secondary_meets_limit=None, evidence_refs=(report.source_id, delivery.source_id, candidate.limit["limit_id"]),
-            scope_max_spend_usd=Decimal(str(candidate.scope["max_spend_usd"])),
-            ad_max_spend_usd=Decimal(str(limit["max_spend_usd"])),
-            ad_capacity_usd=Decimal(str(limit["remaining_capacity"])))]
-
     def calculate_cost_per_outcome(_spec, package):
         exact = [r for r in package.outcomes if r.metric_name == "synthetic_confirmed_claim"]
         delivery_ids = {r.delivery_id for r in exact}
@@ -83,8 +68,7 @@ def test_synthetic_allocation_runs_through_request_evidence_engine_and_writer(tm
         return spend / outcomes
 
     engine = RecommendationEngine(root, registry=registry,
-        calculators={spec.metric_spec_id: calculate_cost_per_outcome},
-        executable_candidate_factory=make_candidate)
+        calculators={spec.metric_spec_id: calculate_cost_per_outcome})
     row, budget = engine.process(request)
     assert json.loads(row["allocations_json"]) == [{"ad_variant_id": "ad_s", "scope": {"scope_id": "scope_s"}, "allocation_usd": 15.0}]
     assert Decimal(row["unallocated_budget_usd"]) == Decimal("5.00")
