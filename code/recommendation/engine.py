@@ -21,7 +21,8 @@ logger = logging.getLogger(__name__)
 
 class RecommendationEngine:
     def __init__(self, root: str | Path, *, registry=None, calculators=None,
-                 executable_candidate_factory: Callable[[ParsedRequest, Any, list, Any, Any], list[ExecutableCandidate]] | None = None):
+                 executable_candidate_factory: Callable[[ParsedRequest, Any, list, Any, Any], list[ExecutableCandidate]] | None = None,
+                 secondary_evaluator: Callable[[dict[str, Any]], Any] | None = None):
         self.root = Path(root)
         self.evidence = EvidenceEngine(self.root)
         self.repo: Repository = self.evidence.repo
@@ -31,6 +32,7 @@ class RecommendationEngine:
         # candidate-level contract exists. Tests may inject an isolated fixture
         # factory to prove the ordinary request/evidence/output path end to end.
         self.executable_candidate_factory = executable_candidate_factory
+        self.secondary_evaluator = secondary_evaluator
         self.candidate_filter = CandidateFilter(self.repo)
         self.video_diagnostics = VideoSegmentDiagnostic()
         self.candidate_diagnostics: dict[str, dict[str, int]] = {}
@@ -50,7 +52,8 @@ class RecommendationEngine:
             candidates, candidate_stats = self.candidate_filter.find(request, package)
             self.candidate_diagnostics[request.case_id] = candidate_stats
             primary_eval = self.metrics.evaluate_primary(package)
-            secondary_eval = self.metrics.evaluate_secondary(row)
+            secondary_eval = (self.secondary_evaluator(row) if self.secondary_evaluator is not None
+                              else self.metrics.evaluate_secondary(row))
             primary = primary_eval.to_output()
             secondary = secondary_eval.to_output() if secondary_eval else None
             creative, comparisons, creative_refs = self.video_diagnostics.evaluate(request, package)

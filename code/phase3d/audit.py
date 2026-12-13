@@ -19,11 +19,11 @@ def report_settled_by_cutoff(report: dict, as_of: str) -> bool:
     return bool(settles_on) and settles_on <= as_of
 
 
-def measurement_definition_accepted(definition: str | None, accepted_keys: tuple[str, ...] = ()) -> bool:
+def measurement_definition_accepted(definition: str | None, accepted_keys: tuple[str, ...] | None = None) -> bool:
     if not definition or any(marker in definition.casefold() for marker in OPEN_REVIEW_MARKERS):
         return False
     if not accepted_keys:
-        return True
+        return False
     text = definition.casefold()
     return any(key.casefold() in text for key in accepted_keys)
 
