@@ -1,0 +1,100 @@
+
+DATABASE: ab_tests.sqlite
+
+TABLE: ab_tests
+  comparison_id (TEXT)
+  arm_id (TEXT)
+  delivery_id (TEXT)
+  assignment_method (TEXT)
+  changed_element (TEXT)
+  held_fixed (TEXT)
+  reported_on (TEXT)
+
+DATABASE: ads.sqlite
+
+TABLE: ads
+  ad_id (TEXT)
+  campaign_id (TEXT)
+  ad_copy (TEXT)
+  cta (TEXT)
+  media_path (TEXT)
+  ad_source (TEXT)
+  brand (TEXT)
+
+DATABASE: ad_limits.sqlite
+
+TABLE: ad_limits
+  limit_id (TEXT)
+  scope_id (TEXT)
+  ad_id (TEXT)
+  max_spend_usd (REAL)
+  remaining_capacity (INTEGER)
+  effective_on (TEXT)
+  reported_on (TEXT)
+  reason (TEXT)
+
+DATABASE: case_scopes.sqlite
+
+TABLE: case_scopes
+  scope_id (TEXT)
+  case_id (TEXT)
+  country (TEXT)
+  region (TEXT)
+  audience (TEXT)
+  platform (TEXT)
+  channel (TEXT)
+  device (TEXT)
+  os (TEXT)
+  language (TEXT)
+  age_band (TEXT)
+  eligible (INTEGER)
+  max_spend_usd (REAL)
+
+DATABASE: delivery_report.sqlite
+
+TABLE: delivery_report
+  delivery_id (TEXT)
+  scope_id (TEXT)
+  delivery_date (TEXT)
+  impressions (INTEGER)
+  clicks (INTEGER)
+  interactions (INTEGER)
+  video_starts (INTEGER)
+  spend_usd (REAL)
+  ad_id (TEXT)
+
+DATABASE: outcome_reports.sqlite
+
+TABLE: outcome_reports
+  report_id (TEXT)
+  delivery_id (TEXT)
+  event (TEXT)
+  stage (TEXT)
+  count (INTEGER)
+  reported_on (TEXT)
+  settles_on (TEXT)
+  measurement_definition (TEXT)
+
+DATABASE: secondary_reports.sqlite
+
+TABLE: secondary_reports
+  report_id (TEXT)
+  delivery_id (TEXT)
+  metric (TEXT)
+  numerator (INTEGER)
+  denominator (INTEGER)
+  window_days (INTEGER)
+  reported_on (TEXT)
+  settles_on (TEXT)
+
+DATABASE: video_segment_metrics.sqlite
+
+TABLE: video_segment_metrics
+  segment_report_id (TEXT)
+  delivery_id (TEXT)
+  segment_start_ms (INTEGER)
+  segment_end_ms (INTEGER)
+  playbacks_at_start (INTEGER)
+  playbacks_at_end (INTEGER)
+  cta_clicks (INTEGER)
+  reported_on (TEXT)

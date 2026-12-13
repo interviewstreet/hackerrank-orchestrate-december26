@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Credentials
+.env
+.env.*
+!.env.example
+secrets.py
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Submission files
+code.zip
+output.csv
+chat_transcript.zip

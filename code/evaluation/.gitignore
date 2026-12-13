@@ -1,0 +1,45 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+secrets.py
+secrets.json
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak 
+# HackerRank submission files
+code.zip
+output.csv
+chat_transcript.zip
