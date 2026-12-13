@@ -8,4 +8,5 @@ RULES:
 - Leave unspent budget in `unallocated_budget_usd` (do not deduct test costs).
 - Proposed test: `available_for_test_usd = unallocated_budget_usd`, `fits_budget = (available >= cost)`.
 - Never cite `media/` or visual claims without calling `inspect_creative_media(ad_id)`.
-- Cite ONLY observed IDs/timestamps. Keep `rationale` to 2-3 concise sentences and `evidence_refs` to key sources.
+- `source_id` MUST be an exact ID from `reports`/`deliveries`/`scopes`/`creatives`/`ad_limits`/`ab_comparisons`/`video_segments`/`case_id`/`campaign_id` (e.g. `outcome-report_12`, `secondary-report_12`, `delivery_12`, `scope_12`, `ad_12`, `ad-limit_12`). NEVER invent `summary_ad_*` or `creative_ad_*` IDs!
+- Keep `rationale` to 2-3 concise sentences and `evidence_refs` to key sources.

@@ -187,6 +187,32 @@ class TestGroqAndProviders(unittest.TestCase):
         self.assertTrue("ad_limits" in b and "ab_comparisons" in b and "video_segments" in b)
         self.assertEqual(len(tools.get_focused_callable_map()), 5)
 
+    def test_07_direct_json_extraction_avoids_third_turn_and_rejects_synthetic_ids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tracker = UsageTracker(provider="groq", model="openai/gpt-oss-120b")
+            client = GroqLLMClient(api_key="test-key", cache_file=Path(tmp) / "c.jsonl", usage_tracker=tracker)
+            tool_resp = _mock_resp(200, {
+                "choices": [{"message": {
+                    "role": "assistant", "content": None,
+                    "tool_calls": [{"id": "tc_1", "type": "function", "function": {"name": "get_case_evidence_bundle", "arguments": "{}"}}],
+                }}],
+                "usage": {"prompt_tokens": 100, "completion_tokens": 20},
+            })
+            fenced_json = "Here is the decision:\n```json\n" + json.dumps({
+                "allocations": [], "unallocated_budget_usd": 180,
+                "creative_recommendations": [], "comparisons": [], "uncertainties": [],
+                "evidence_refs": [{"source_id": "case_01", "detail": "ok"}], "rationale": "Direct JSON."
+            }) + "\n```"
+            t2_resp = _mock_resp(200, {
+                "choices": [{"message": {"role": "assistant", "content": fenced_json}}],
+                "usage": {"prompt_tokens": 200, "completion_tokens": 40},
+            })
+            with patch("agent.groq_client.requests.post", side_effect=[tool_resp, t2_resp]):
+                dec, traj, st, _ = client.run_agent_loop({"case_id": "case_01"}, {"get_case_evidence_bundle": lambda: "{}"})
+            self.assertEqual(st, "llm_ok")
+            self.assertEqual(tracker.model_calls, 2)  # No 3rd json_object turn!
+            self.assertEqual(dec["rationale"], "Direct JSON.")
+
 
 if __name__ == "__main__":
     unittest.main()

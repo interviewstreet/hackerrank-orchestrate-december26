@@ -52,7 +52,7 @@ class GroqLLMClient:
     """OpenAI-compatible Groq Free Tier client with tool calling, JSON mode, TPM pacing, and cache."""
 
     PROVIDER_NAME = "groq"
-    PROMPT_VERSION = "v5_compact"
+    PROMPT_VERSION = "v6_compact"
     API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
     def __init__(
@@ -230,6 +230,8 @@ class GroqLLMClient:
                     txt = (msg.get("content") or "").strip()
                     if txt.startswith("```"):
                         txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt, flags=re.S).strip()
+                    elif "{" in txt and "}" in txt:
+                        txt = txt[txt.find("{"):txt.rfind("}") + 1]
                     if txt.startswith("{"):
                         try:
                             direct_decision = AgentDecisionOutput.model_validate_json(txt).model_dump()
