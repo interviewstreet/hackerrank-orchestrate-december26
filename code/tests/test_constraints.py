@@ -74,6 +74,40 @@ class TestConstraints(unittest.TestCase):
         self.assertTrue(any("available_for_test_usd" in e for e in errs))
         self.assertTrue(any("exceeds unallocated_budget_usd" in e for e in errs))
 
+    def test_validator_accepts_valid_decision_with_affordable_proposed_test(self):
+        req = {
+            "case_id": "case_01",
+            "campaign_id": "campaign_03",
+            "as_of": "2026-06-05",
+            "budget_usd": "180.0",
+        }
+        good_row = {
+            "case_id": "case_01",
+            "allocations_json": json.dumps([
+                {"ad_variant_id": "ad_13", "scope": {"scope_id": "scope_29"}, "allocation_usd": 110},
+                {"ad_variant_id": "ad_12", "scope": {"scope_id": "scope_110"}, "allocation_usd": 55},
+            ]),
+            "unallocated_budget_usd": 15,
+            "decision_metrics_json": "[]",
+            "creative_recommendations_json": "[]",
+            "comparisons_json": json.dumps([
+                {
+                    "status": "proposed",
+                    "comparison_id": None,
+                    "arms": ["A", "B"],
+                    "varied": ["opening"],
+                    "held_fixed": ["audience"],
+                    "estimated_cost_usd": 15.0,
+                    "available_for_test_usd": 15.0,
+                    "fits_budget": True,
+                }
+            ]),
+            "evidence_refs_json": "[]",
+            "rationale": "Valid allocation respecting scope and ad caps with affordable proposed test.",
+        }
+        errs = validate_case_output(self.ret, req, good_row)
+        self.assertEqual(errs, [])
+
 
 if __name__ == "__main__":
     unittest.main()
