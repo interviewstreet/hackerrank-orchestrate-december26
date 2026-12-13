@@ -28,6 +28,7 @@ class MetricEvaluation:
     operator: str | None = None
     limit: Any = None
     meets_limit: bool | None = None
+    settled: bool = False
 
     def to_output(self) -> dict[str, Any]:
         value = float(self.value) if isinstance(self.value, Decimal) else self.value
@@ -36,6 +37,19 @@ class MetricEvaluation:
             limit = float(self.limit) if isinstance(self.limit, Decimal) else self.limit
             result.update({"operator": self.operator, "limit": limit, "meets_limit": self.meets_limit})
         return result
+
+
+@dataclass(frozen=True)
+class SecondaryCalculation:
+    """A secondary result whose source and completion gates were checked by its calculator."""
+
+    value: Decimal
+    source_refs: tuple[str, ...]
+    settled: bool
+    definition_accepted: bool
+    reporting_complete: bool
+    attribution_complete: bool
+    reason: str
 
 
 class MetricExecutor:
@@ -94,7 +108,8 @@ class MetricExecutor:
             return MetricEvaluation(name, None, spec.unit, "unavailable", False,
                                     "Reviewed calculator returned a non-finite value.", spec.metric_spec_id)
         return MetricEvaluation(name, numeric, spec.unit, "confirmed", True,
-                                "Approved metric specification passed evidence gates and its registered calculator ran.", spec.metric_spec_id)
+                                "Approved metric specification passed evidence gates and its registered calculator ran.",
+                                spec.metric_spec_id, settled=True)
 
     def evaluate_secondary(self, request: dict[str, Any], package: CaseEvidencePackage | None = None) -> MetricEvaluation | None:
         metric = (request.get("secondary_metric") or "").strip()
@@ -105,16 +120,31 @@ class MetricExecutor:
         calculator = self.secondary_calculators.get(metric)
         if calculator is not None and package is not None:
             try:
-                value = Decimal(str(calculator(request, package)))
+                result = calculator(request, package)
             except (ArithmeticError, InvalidOperation, TypeError, ValueError) as exc:
                 return MetricEvaluation(metric, None, unit, "unavailable", False, f"Secondary calculator failed: {exc}",
                                         operator=request.get("secondary_operator") or None, limit=limit)
-            if not value.is_finite():
-                return MetricEvaluation(metric, None, unit, "unavailable", False, "Secondary calculator returned a non-finite value.",
+            if not isinstance(result, SecondaryCalculation):
+                return MetricEvaluation(metric, None, unit, "unavailable", False,
+                                        "Secondary calculator must return a validated SecondaryCalculation with source refs and completion gates.",
+                                        operator=request.get("secondary_operator") or None, limit=limit)
+            try:
+                value = Decimal(str(result.value))
+            except (ArithmeticError, InvalidOperation, TypeError, ValueError) as exc:
+                return MetricEvaluation(metric, None, unit, "unavailable", False,
+                                        f"Secondary calculator returned an invalid numeric value: {exc}",
+                                        operator=request.get("secondary_operator") or None, limit=limit)
+            if (not value.is_finite() or not result.source_refs or not result.settled
+                    or not result.definition_accepted or not result.reporting_complete
+                    or not result.attribution_complete):
+                return MetricEvaluation(metric, None, unit, "unavailable", False,
+                                        "Secondary calculator result did not pass source, settlement, definition, reporting, and attribution gates.",
                                         operator=request.get("secondary_operator") or None, limit=limit)
             meets = _compare(value, request.get("secondary_operator"), limit)
-            return MetricEvaluation(metric, value, unit, "confirmed", True, "Approved secondary calculator passed source gates.",
-                                    operator=request.get("secondary_operator") or None, limit=limit, meets_limit=meets)
+            return MetricEvaluation(metric, value, unit, "confirmed", True,
+                                    result.reason or "Validated secondary calculator passed source gates.",
+                                    operator=request.get("secondary_operator") or None, limit=limit,
+                                    meets_limit=meets, settled=True)
         if metric in REQUEST_EXPLICIT_SECONDARY_FORMULAS:
             reason = ("The request provides numerator/denominator semantics, but secondary reports do not bind rows to "
                       "that definition; settlement is missing or unresolved, window_days has no anchor, and repeated "

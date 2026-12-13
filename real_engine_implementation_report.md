@@ -2,7 +2,7 @@
 
 ## Implemented functionality
 
-The production `RecommendationEngine` now has a real default executable-candidate builder. It consumes screened `Candidate` records, approved/calculable metric results, secondary results, source evidence references, scope caps, ad caps, and explicitly documented USD capacity before handing candidates to the existing deterministic allocator. A secondary-calculator interface is available through `MetricExecutor`; blocked metrics continue to fail closed.
+The production `RecommendationEngine` now has a real default executable-candidate builder. It consumes screened `Candidate` records, approved/calculable metric results, secondary results, source evidence references, scope caps, ad caps, and explicitly documented USD capacity before handing candidates to the existing deterministic allocator. Candidate `primary_settled` state is propagated from the metric executor's verified settlement gate; the builder never infers settlement from reported rows. Secondary calculators must return a source-backed `SecondaryCalculation` with explicit settlement, definition, reporting, and attribution completion gates. Blocked metrics continue to fail closed.
 
 The SQLite integration test now uses the normal engine defaults. Its isolated fixture derives delivery spend, unique-person primary cost, secondary rate, scope cap, ad cap, and remaining USD capacity from SQLite records. It does not inject a precomputed candidate or prepared secondary result.
 

@@ -7,7 +7,9 @@ from phase3c.allocation import ExecutableCandidate
 
 def build_executable_candidates(request, package, candidates, primary_eval, secondary_eval):
     """Turn screened source-backed candidates into allocator inputs only after metric gates pass."""
-    if not primary_eval.calculable or (secondary_eval is not None and not secondary_eval.calculable):
+    if (not primary_eval.calculable or not getattr(primary_eval, "settled", False)
+            or (secondary_eval is not None and (not secondary_eval.calculable
+                                                 or not getattr(secondary_eval, "settled", False)))):
         return []
     direction = getattr(primary_eval, "direction", None) or "minimize"
     comparable_group = getattr(primary_eval, "comparable_group", None) or f"{request.campaign_id}:{request.objective}:{request.as_of}"
@@ -29,7 +31,7 @@ def build_executable_candidates(request, package, candidates, primary_eval, seco
             direction=direction,
             comparable_group=comparable_group,
             primary_status=primary_eval.status,
-            primary_settled=True,
+            primary_settled=bool(getattr(primary_eval, "settled", False)),
             secondary_required=secondary_eval is not None,
             secondary_meets_limit=(secondary_eval.meets_limit if secondary_eval is not None else None),
             evidence_refs=refs + (limit["limit_id"],),
