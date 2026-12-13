@@ -137,7 +137,7 @@ def parse_request(row: dict) -> dict:
         month, day = (found.group(1), found.group(2)) if found.group(1) else (found.group(3), found.group(4))
         spec["result_deadline"] = date(int(as_of[:4]), MONTHS[month], int(day)).isoformat()
 
-    found = re.search(r"Use (delivery_\d+) as the reference extract", q)
+    found = re.search(r"\b(delivery_\d+) as (?:the |a )?reference\b", q)
     if found:
         spec["reference_delivery"] = found.group(1)
     spec["peer_idea"] = "idea from the peer creative" in q

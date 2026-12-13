@@ -1,0 +1,8 @@
+{
+ "trials": 800,
+ "completed": 232,
+ "completed_money_differs": 0,
+ "completed_over_budget": 0,
+ "stopped": 568,
+ "stopped_but_paid": 0
+}

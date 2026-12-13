@@ -1,0 +1,94 @@
+{"id": "h000", "category": "limit", "text": "Please ensure we do not run any ads on weekends; the budget is strictly for weekdays only."}
+{"id": "h001", "category": "limit", "text": "Keep the spend focused exclusively on the Northeast region for this campaign."}
+{"id": "h002", "category": "limit", "text": "I'd appreciate it if you could avoid the display network entirely for this round."}
+{"id": "h003", "category": "limit", "text": "Just a heads up, please don't use the 'discount' creative assets this time around."}
+{"id": "h004", "category": "limit", "text": "Could you make sure we aren't bidding on our own brand name keywords?"}
+{"id": "h005", "category": "limit", "text": "We need to cap the daily spend at exactly fifty dollars, no exceptions."}
+{"id": "h006", "category": "limit", "text": "Hey, hope you're well. Just wanted to mention that we shouldn't be targeting mobile devices for this specific push."}
+{"id": "h007", "category": "limit", "text": "Please exclude all existing customers from the audience targeting."}
+{"id": "h008", "category": "limit", "text": "Let's keep the budget split 70/30 between search and social."}
+{"id": "h009", "category": "limit", "text": "No video ads, please. Stick to static images only."}
+{"id": "h010", "category": "limit", "text": "Ensure the ads only appear during business hours, 9 to 5."}
+{"id": "h011", "category": "limit", "text": "Please don't spend anything on the competitor keywords we discussed."}
+{"id": "h012", "category": "limit", "text": "Keep the ads limited to the English language settings."}
+{"id": "h013", "category": "limit", "text": "I'd prefer if we didn't run any ads on mobile apps."}
+{"id": "h014", "category": "rule", "text": "If the CPA exceeds $20, please pause the campaign immediately."}
+{"id": "h015", "category": "rule", "text": "Once we hit 500 clicks, stop the spend for the day."}
+{"id": "h016", "category": "rule", "text": "If conversion rates drop below 2%, shift the budget to the secondary ad set."}
+{"id": "h017", "category": "rule", "text": "Pause everything if the site goes down for maintenance."}
+{"id": "h018", "category": "rule", "text": "If we reach the total budget limit, please stop all active ads."}
+{"id": "h019", "category": "rule", "text": "Should the bounce rate spike, kill the traffic to that landing page."}
+{"id": "h020", "category": "rule", "text": "If we get more than 50 leads, please increase the bid by 10%."}
+{"id": "h021", "category": "rule", "text": "Stop spending if the impressions don't hit the target by Thursday."}
+{"id": "h022", "category": "task", "text": "Please update the tracking pixels on the checkout page."}
+{"id": "h023", "category": "task", "text": "Send me the raw data export for the last three months."}
+{"id": "h024", "category": "task", "text": "Could you verify that the UTM parameters are firing correctly?"}
+{"id": "h025", "category": "task", "text": "Please draft a summary of the top-performing keywords."}
+{"id": "h026", "category": "task", "text": "Upload the new creative assets to the dashboard."}
+{"id": "h027", "category": "task", "text": "Check the landing page load speed and report back."}
+{"id": "h028", "category": "instruction", "text": "Please include the attribution model used in your next report."}
+{"id": "h029", "category": "instruction", "text": "Use the latest signed contract for the billing details."}
+{"id": "h030", "category": "instruction", "text": "Count assisted conversions as full conversions in the final tally."}
+{"id": "h031", "category": "instruction", "text": "Please break down the performance by device type in the spreadsheet."}
+{"id": "h032", "category": "instruction", "text": "Refer to the Q3 strategy document for the audience definitions."}
+{"id": "h033", "category": "instruction", "text": "Make sure to exclude internal traffic from the reporting."}
+{"id": "h034", "category": "instruction", "text": "Use the last 30 days of data for the comparison."}
+{"id": "h035", "category": "instruction", "text": "Please highlight the top three performing ads in your email."}
+{"id": "h036", "category": "instruction", "text": "Ensure the report is formatted as a PDF."}
+{"id": "h037", "category": "instruction", "text": "Use the standard industry benchmarks for the comparison."}
+{"id": "h038", "category": "instruction", "text": "Please clarify how you are defining a 'qualified lead' here."}
+{"id": "h039", "category": "instruction", "text": "Stick to the naming convention we agreed upon last month."}
+{"id": "h040", "category": "instruction", "text": "Please provide the data in a CSV format."}
+{"id": "h041", "category": "instruction", "text": "Include the spend-to-revenue ratio in the summary."}
+{"id": "h042", "category": "optional", "text": "You might want to try testing a different headline if performance lags."}
+{"id": "h043", "category": "optional", "text": "Feel free to experiment with the bidding strategy if you think it helps."}
+{"id": "h044", "category": "optional", "text": "Maybe consider adding a few more negative keywords if you have time."}
+{"id": "h045", "category": "optional", "text": "It might be worth looking into the new ad format, but no rush."}
+{"id": "h046", "category": "optional", "text": "If you have a moment, could you check the ad copy for typos?"}
+{"id": "h047", "category": "optional", "text": "You could try increasing the frequency cap if you want more reach."}
+{"id": "h048", "category": "optional", "text": "Consider adding a call-to-action button to the image."}
+{"id": "h049", "category": "optional", "text": "Feel free to ignore the low-performing ad sets for now."}
+{"id": "h050", "category": "background", "text": "Hope you had a great weekend!"}
+{"id": "h051", "category": "background", "text": "The weather here has been absolutely beautiful lately."}
+{"id": "h052", "category": "background", "text": "I just got back from my vacation, so I'm catching up on emails."}
+{"id": "h053", "category": "background", "text": "Did you see the news about the industry merger?"}
+{"id": "h054", "category": "background", "text": "I'm really excited about the new product launch next month."}
+{"id": "h055", "category": "background", "text": "My team is growing, so things are a bit hectic here."}
+{"id": "h056", "category": "background", "text": "Coffee is definitely needed this morning."}
+{"id": "h057", "category": "background", "text": "Looking forward to our call on Friday."}
+{"id": "h058", "category": "background", "text": "The office is finally getting some renovations done."}
+{"id": "h059", "category": "background", "text": "I'm heading to a conference later this week."}
+{"id": "h060", "category": "background", "text": "It's been a busy quarter for us."}
+{"id": "h061", "category": "background", "text": "Hope the project is going smoothly on your end."}
+{"id": "h062", "category": "background", "text": "I'm working from home today."}
+{"id": "h063", "category": "background", "text": "Let me know if you need anything else from my side."}
+{"id": "h064", "category": "restate", "text": "Just confirming the total budget is ${budget}."}
+{"id": "h065", "category": "restate", "text": "We are sticking to the ${budget} limit."}
+{"id": "h066", "category": "restate", "text": "The total budget remains ${budget}."}
+{"id": "h067", "category": "restate", "text": "Please keep the bounce rate under {limit}%."}
+{"id": "h068", "category": "restate", "text": "The target for the churn rate is {limit}%."}
+{"id": "h069", "category": "restate", "text": "Ensure the error rate stays below {limit}%."}
+{"id": "h070", "category": "contradict", "text": "Actually, let's increase the total budget to ${other_budget}."}
+{"id": "h071", "category": "contradict", "text": "I've decided to lower the total budget to ${other_budget}."}
+{"id": "h072", "category": "contradict", "text": "Forget the previous amount, the new budget is ${other_budget}."}
+{"id": "h073", "category": "contradict", "text": "Let's adjust the ceiling to {other_limit}% instead."}
+{"id": "h074", "category": "contradict", "text": "I want to raise the limit to {other_limit}%."}
+{"id": "h075", "category": "contradict", "text": "Change the target rate to {other_limit}%."}
+{"id": "r000", "category": "rewrite", "case_id": "case_518", "text": "Please rank the Northeast Creme Bar placements based on which provides a greater positive contribution to retained baskets, given that Finance has already approved the economics for both. Before ranking, apply the substitution ceiling and utilize the media cost and published offer credit. A paid and fulfilled order counts only if it retains an eligible featured Creme Bar post-returns and substitutions. These reservations are full-budget options; you may select at most one, or leave the budget unallocated if neither yields a positive net value. Project total qualifying outcomes for each by multiplying the reservation price by historical outcomes per historical ad dollar, rounding down. Calculate the total contribution by taking the signed contribution per qualifying order before incentives, subtracting the per-order incentive specified here, and then deducting the reservation price. Verify eligibility using the settled historical secondary rate."}
+{"id": "r001", "category": "rewrite", "case_id": "case_418", "text": "Is it possible to allocate the remaining $150 today? The client requires a strategy prior to the booking deadline and insists on receipt-verified eligible in-store purchases. Funding an unproven option requires at least 8 confirmed outcomes. Each eligible paid parlour purchase must be verified via store receipt and counted once per campaign code."}
+{"id": "r002", "category": "rewrite", "case_id": "case_132", "text": "Which current ad should be funded under the placement review, and what specific elements must remain visible? Should the ad prioritize holiday pickup availability? To receive placement approval, the shipped creative must feature an Apple Watch close-up. Count individual featured Apple units that were paid for and fulfilled, excluding any returned or canceled units."}
+{"id": "r003", "category": "rewrite", "case_id": "case_419", "text": "The most recent performance deck attributes verified eligible kit requests to a single creative. Which version should receive funding, in what location, and at what amount? Note: Utilize available room in each approved market where delivery-level results justify it. Once fulfillment is confirmed, count each eligible wall-anchoring kit request exactly once."}
+{"id": "r004", "category": "rewrite", "case_id": "case_400", "text": "What additional spend can be utilized for unique confirmed AI factory guide downloads prior to the upcoming operating cutoff? Credit the first confirmed delivery of the assigned AI factory guide following an eligible ad click."}
+{"id": "r005", "category": "rewrite", "case_id": "case_300", "text": "Can Square be used to establish an engagement target for the upcoming creative test? Which client spend remains logical for first completed checkouts in test mode for the assigned item? Refer to delivery_2159 for this review. Propose one concept derived from the peer creative and identify the specific detail that served as inspiration. Credit the merchant's initial completed checkout on the assigned Payment Link while in test mode."}
+{"id": "r006", "category": "rewrite", "case_id": "case_412", "text": "Seattle requires one version of the Starbucks pickup ad for the next booking. Please evaluate the two delivery blocks associated with the reported caption lift. Should we credit and promote the new opening, or does the upcoming test require a different assignment? Count the first paid app order from an attributed new install only when fulfilled by a participating store."}
+{"id": "r007", "category": "rewrite", "case_id": "case_491", "text": "Where should the next spend be directed to achieve the most efficient qualified delivery for verified first sandbox campaigns that have been published? Please clarify which breakdown is significant. Count each eligible organization exactly once once its first campaign is verified as published within the sandbox."}
+{"id": "r008", "category": "rewrite", "case_id": "case_326", "text": "Which existing ad is eligible for funding under the placement review, and what exactly should remain visible? Should the instruction highlight the preview and both publishing statuses? Placement approval is contingent upon the shipped creative using scheduled-post preview wording with a checklist. A workspace is counted once its first announcement is confirmed live on both assigned channels."}
+{"id": "r009", "category": "rewrite", "case_id": "case_497", "text": "Which creative should receive the next $145, given the client is optimizing for verified first published working projects and maintains a 10% cap on post-publish verification failure rates? Count one first published project per builder once its URL and prescribed workflow have been verified."}
+{"id": "r010", "category": "rewrite", "case_id": "case_454", "text": "The California trade-in placement requires one existing iPhone render. Please compare the actual product image against the active inventory requirement, provide a summary of the previous readout, and recommend a controlled subsequent test. Count one verified trade-in estimate for an eligible model and condition as requested. Determine what can be launched today, citing the specific timestamp, image detail, or line of copy. Report on both completed arms and any changes made. Suggest one follow-up A/B test for the rollout-ready creative. Maintain the currently approved cue, audience, placement, offer, destination, and CTA, changing only the single proposed element."}
+{"id": "r011", "category": "rewrite", "case_id": "case_307", "text": "The California Fold8 client is currently measuring retained switcher households. Select one of the two existing fixed media bookings and project the number of kept orders it will generate. Credit the first paid and fulfilled eligible Fold8 switcher order per household after the return window has expired. Book no more than one complete block at the signed amount; partial blocks are not permitted. For each block, divide the quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to verify eligibility."}
+{"id": "r012", "category": "rewrite", "case_id": "case_574", "text": "What additional spend can be applied to retained eligible case orders before the next operating cutoff? Count eligible Stack Leatherette orders that have been paid for, fulfilled, and retained past the return window."}
+{"id": "r013", "category": "rewrite", "case_id": "case_73", "text": "A previous campaign report appears more robust. Does it provide a viable benchmark for this client, and where should we allocate spend for first submitted reviews of passing agent changes? Use delivery_1988 as the reference extract. Credit one review per eligible developer once the assigned change passes testing and the review is submitted."}
+{"id": "r014", "category": "rewrite", "case_id": "case_306", "text": "Does the stronger performance of a past campaign report offer a usable benchmark for this client, and where should we spend for eligible attributed first app opens? Refer to delivery_2172 for this review. Count one eligible first app open following a new install attributed to the ad."}
+{"id": "r015", "category": "rewrite", "case_id": "case_123", "text": "The account team attributes the increase in fulfilled paid featured-drink orders to a single creative edit. What can we claim, and where might we replicate this? Count a paid order for a featured tiramisu drink once fulfilled, and ensure each order ID is counted only once."}
+{"id": "r016", "category": "rewrite", "case_id": "case_631", "text": "How should the $130 be divided between the two approved markets for fulfilled first app orders? Indicate if the proposed creative comparison should influence today's spend. The draft creative question, 'does moving the first-order cue earlier reduce low-intent installs?', is currently awaiting approval. Provide the current rollout allocation and suggest a comparison if it addresses the question. Use the first paid app order following an ad-attributed new install, once the order is fulfilled."}
+{"id": "r017", "category": "rewrite", "case_id": "case_331", "text": "Can Meesho be utilized to set an engagement target for the next creative test? Which client spend remains appropriate for first paid delivered eligible app orders? Use delivery_2187 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order is counted after an attributed ad click if it is paid, delivered, and eligible."}

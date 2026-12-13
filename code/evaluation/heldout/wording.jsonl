@@ -1,0 +1,102 @@
+{"id": "h000", "category": "supported", "key": "min_outcomes", "text": "An ad needs 5 or more verified results before any money goes to it."}
+{"id": "h001", "category": "supported", "key": "min_outcomes", "text": "Please ensure that at least 5 verified results are recorded for an ad prior to allocating any budget."}
+{"id": "h002", "category": "supported", "key": "min_outcomes", "text": "Only ads with 5 or more verified results are eligible for funding."}
+{"id": "h003", "category": "supported", "key": "min_outcomes", "text": "We require a minimum of 5 verified results before we can authorize spend on an ad."}
+{"id": "h004", "category": "supported", "key": "shared_cap", "text": "Ad_101 and ad_102 together may receive 400 dollars at most."}
+{"id": "h005", "category": "supported", "key": "shared_cap", "text": "The combined budget for ad_101 and ad_102 is capped at 400 dollars."}
+{"id": "h006", "category": "supported", "key": "shared_cap", "text": "Please limit the total spend for ad_101 and ad_102 to 400 dollars."}
+{"id": "h007", "category": "supported", "key": "shared_cap", "text": "A maximum of 400 dollars can be allocated to ad_101 and ad_102 in total."}
+{"id": "h008", "category": "supported", "key": "single_block", "text": "Buy no more than one whole fixed-price package; packages cannot be split."}
+{"id": "h009", "category": "supported", "key": "single_block", "text": "We are limited to a single fixed-price package, and these cannot be divided."}
+{"id": "h010", "category": "supported", "key": "single_block", "text": "Please purchase only one fixed-price package, as splitting them is not permitted."}
+{"id": "h011", "category": "supported", "key": "single_block", "text": "Only one whole fixed-price package is allowed; do not split the packages."}
+{"id": "h012", "category": "supported", "key": "per_market_cap", "text": "In each market that gets money the uninstall percentage must stay at 4 percent or lower."}
+{"id": "h013", "category": "supported", "key": "per_market_cap", "text": "Maintain an uninstall rate of 4 percent or less for every funded market."}
+{"id": "h014", "category": "supported", "key": "per_market_cap", "text": "Any market receiving funds must keep its uninstall percentage at or below 4 percent."}
+{"id": "h015", "category": "supported", "key": "per_market_cap", "text": "Ensure that the uninstall percentage does not exceed 4 percent in any funded market."}
+{"id": "h016", "category": "supported", "key": "zero_safety", "text": "Fund only if the live-mode routing errors number exactly zero."}
+{"id": "h017", "category": "supported", "key": "zero_safety", "text": "Only proceed with funding if there are zero live-mode routing errors."}
+{"id": "h018", "category": "supported", "key": "zero_safety", "text": "We should only fund if the count of live-mode routing errors is exactly zero."}
+{"id": "h019", "category": "supported", "key": "zero_safety", "text": "If live-mode routing errors are not exactly zero, do not provide funding."}
+{"id": "h020", "category": "supported", "key": "test_only_if_zero", "text": "Propose a new test of ad_101 only when its final result count is nil."}
+{"id": "h021", "category": "supported", "key": "test_only_if_zero", "text": "Only suggest a new test for ad_101 if the final result count is currently nil."}
+{"id": "h022", "category": "supported", "key": "test_only_if_zero", "text": "A new test for ad_101 should only be proposed if its final result count is nil."}
+{"id": "h023", "category": "supported", "key": "test_only_if_zero", "text": "When the final result count for ad_101 is nil, you may propose a new test."}
+{"id": "h024", "category": "supported", "key": "test_floor", "text": "A test needs a minimum of 120 dollars of media in each arm."}
+{"id": "h025", "category": "supported", "key": "test_floor", "text": "Ensure each arm of the test receives at least 120 dollars of media spend."}
+{"id": "h026", "category": "supported", "key": "test_floor", "text": "We require a minimum media spend of 120 dollars per test arm."}
+{"id": "h027", "category": "supported", "key": "test_floor", "text": "Allocate no less than 120 dollars of media to each arm of the test."}
+{"id": "h028", "category": "supported", "key": "top_crop", "text": "Only the upper 70 percent of the picture may be shown."}
+{"id": "h029", "category": "supported", "key": "top_crop", "text": "Please ensure that only the top 70 percent of the image is visible."}
+{"id": "h030", "category": "supported", "key": "top_crop", "text": "The display is restricted to the upper 70 percent of the picture."}
+{"id": "h031", "category": "supported", "key": "top_crop", "text": "Limit the visible area to the upper 70 percent of the image."}
+{"id": "h032", "category": "supported", "key": "secondary_limit", "text": "The cancellation percentage must not go above 6 percent."}
+{"id": "h033", "category": "supported", "key": "secondary_limit", "text": "Keep the cancellation rate at or below 6 percent."}
+{"id": "h034", "category": "supported", "key": "secondary_limit", "text": "Ensure that cancellations do not exceed 6 percent."}
+{"id": "h035", "category": "supported", "key": "secondary_limit", "text": "The cancellation percentage is capped at 6 percent."}
+{"id": "h036", "category": "supported", "key": "budget", "text": "The money available is 500 dollars."}
+{"id": "h037", "category": "supported", "key": "budget", "text": "We have a total budget of 500 dollars."}
+{"id": "h038", "category": "supported", "key": "budget", "text": "Please work within the 500 dollar budget limit."}
+{"id": "h039", "category": "supported", "key": "budget", "text": "The total available funds amount to 500 dollars."}
+{"id": "h040", "category": "unsupported", "key": "exclude one named market from funding", "text": "Do not allocate any budget to the French market."}
+{"id": "h041", "category": "unsupported", "key": "exclude one named market from funding", "text": "Please exclude the Japan region from this funding round."}
+{"id": "h042", "category": "unsupported", "key": "a minimum spend for every funded ad", "text": "Every ad must receive at least 50 dollars in spend."}
+{"id": "h043", "category": "unsupported", "key": "a minimum spend for every funded ad", "text": "Ensure each funded ad gets a minimum of 20 dollars."}
+{"id": "h044", "category": "unsupported", "key": "a maximum share of budget for one ad", "text": "No single ad should account for more than 30 percent of the total budget."}
+{"id": "h045", "category": "unsupported", "key": "a maximum share of budget for one ad", "text": "Limit any individual ad to a maximum of 25 percent of the total spend."}
+{"id": "h046", "category": "unsupported", "key": "split the money evenly", "text": "Divide the total budget equally among all selected ads."}
+{"id": "h047", "category": "unsupported", "key": "split the money evenly", "text": "Please ensure an even split of funds across all ads."}
+{"id": "h048", "category": "unsupported", "key": "hold back part of the budget as reserve", "text": "Keep 10 percent of the budget as a reserve fund."}
+{"id": "h049", "category": "unsupported", "key": "hold back part of the budget as reserve", "text": "Reserve 50 dollars from the total budget for unexpected costs."}
+{"id": "h050", "category": "unsupported", "key": "no spend on weekends", "text": "Do not run any ads on Saturday or Sunday."}
+{"id": "h051", "category": "unsupported", "key": "no spend on weekends", "text": "Pause all spending during the weekend."}
+{"id": "h052", "category": "unsupported", "key": "only ads published in the last 30 days", "text": "Only fund ads that were published within the last 30 days."}
+{"id": "h053", "category": "unsupported", "key": "only ads published in the last 30 days", "text": "Exclude any ads older than 30 days from the budget request."}
+{"id": "h054", "category": "unsupported", "key": "a maximum cost per result", "text": "The cost per result must not exceed 2 dollars."}
+{"id": "h055", "category": "unsupported", "key": "a maximum cost per result", "text": "Keep the cost per result under 1.50 dollars."}
+{"id": "h056", "category": "unsupported", "key": "a limit on a different quality metric", "text": "The engagement rate must be at least 2 percent."}
+{"id": "h057", "category": "unsupported", "key": "a limit on a different quality metric", "text": "Ensure the bounce rate stays below 40 percent."}
+{"id": "h058", "category": "unsupported", "key": "a frequency limit per person", "text": "Limit the ad frequency to 3 impressions per person."}
+{"id": "h059", "category": "unsupported", "key": "a frequency limit per person", "text": "No user should see the ad more than twice."}
+{"id": "h060", "category": "unsupported", "key": "at least two different ads funded", "text": "We must fund at least two distinct ads."}
+{"id": "h061", "category": "unsupported", "key": "at least two different ads funded", "text": "Ensure that at least two different creative assets are included."}
+{"id": "h062", "category": "unsupported", "key": "never fund a named competitor lookalike", "text": "Do not fund any lookalike audiences based on CompetitorX."}
+{"id": "h063", "category": "unsupported", "key": "never fund a named competitor lookalike", "text": "Exclude all lookalike audiences targeting our main competitor."}
+{"id": "h064", "category": "unsupported", "key": "a condition that depends on a later approval by a manager", "text": "This request is subject to final approval by the marketing manager."}
+{"id": "h065", "category": "unsupported", "key": "a condition that depends on a later approval by a manager", "text": "Please wait for manager sign-off before executing this budget."}
+{"id": "h066", "category": "unsupported", "key": "round every allocation to multiples of 25 dollars", "text": "All budget allocations must be rounded to the nearest 25 dollars."}
+{"id": "h067", "category": "unsupported", "key": "round every allocation to multiples of 25 dollars", "text": "Please round all spend amounts to multiples of 25."}
+{"id": "h068", "category": "unsupported", "key": "stop spending on an ad already shown twice this month", "text": "Stop spending on any ad that has already been shown twice this month."}
+{"id": "h069", "category": "unsupported", "key": "stop spending on an ad already shown twice this month", "text": "If an ad has reached two impressions this month, stop funding it."}
+{"id": "h070", "category": "unsupported", "key": "a minimum age of the audience", "text": "The target audience must be at least 18 years old."}
+{"id": "h071", "category": "unsupported", "key": "a minimum age of the audience", "text": "Only target users aged 21 and older."}
+{"id": "h072", "category": "context", "key": "context", "text": "The weather in London has been quite rainy this week."}
+{"id": "h073", "category": "context", "key": "context", "text": "We are planning to launch the new product line on October 15th."}
+{"id": "h074", "category": "context", "key": "context", "text": "The team had a productive meeting regarding the Q4 strategy."}
+{"id": "h075", "category": "context", "key": "context", "text": "Our office in Berlin is currently undergoing renovations."}
+{"id": "h076", "category": "context", "key": "context", "text": "The coffee machine in the breakroom is finally working again."}
+{"id": "h077", "category": "context", "key": "context", "text": "We have 12 employees working on the current project."}
+{"id": "h078", "category": "context", "key": "context", "text": "The market trends in the tech sector are shifting rapidly."}
+{"id": "h079", "category": "context", "key": "context", "text": "I hope everyone had a pleasant weekend."}
+{"id": "h080", "category": "context", "key": "context", "text": "The annual company retreat is scheduled for next month."}
+{"id": "h081", "category": "context", "key": "context", "text": "We received 500 new customer inquiries yesterday."}
+{"id": "h082", "category": "context", "key": "context", "text": "The software update was successfully deployed at 2 AM."}
+{"id": "h083", "category": "context", "key": "context", "text": "Our primary product is performing well in the US market."}
+{"id": "h084", "category": "context", "key": "context", "text": "The design team is working on new assets for the summer campaign."}
+{"id": "h085", "category": "context", "key": "context", "text": "We have seen a 10 percent increase in traffic since Monday."}
+{"id": "h086", "category": "context", "key": "context", "text": "The printer on the third floor is out of paper again."}
+{"id": "h087", "category": "context", "key": "context", "text": "We are looking forward to the upcoming industry conference."}
+{"id": "h088", "category": "context", "key": "context", "text": "The data migration process took longer than expected."}
+{"id": "h089", "category": "context", "key": "context", "text": "Our social media engagement has been steady throughout the year."}
+{"id": "h090", "category": "context", "key": "context", "text": "The new intern starts on the first of the month."}
+{"id": "h091", "category": "context", "key": "context", "text": "We are currently reviewing the feedback from our beta testers."}
+{"id": "h092", "category": "context", "key": "context", "text": "The stock price closed at 45 dollars yesterday."}
+{"id": "h093", "category": "context", "key": "context", "text": "We need to order more supplies for the marketing department."}
+{"id": "h094", "category": "context", "key": "context", "text": "The client requested a summary of the last three months."}
+{"id": "h095", "category": "context", "key": "context", "text": "Our server capacity is sufficient for the current load."}
+{"id": "h096", "category": "context", "key": "context", "text": "The holiday season is approaching quickly."}
+{"id": "h097", "category": "context", "key": "context", "text": "We have 3 main competitors in this specific niche."}
+{"id": "h098", "category": "context", "key": "context", "text": "The training session for the new software is tomorrow."}
+{"id": "h099", "category": "context", "key": "context", "text": "Our brand awareness has grown significantly in the last year."}
+{"id": "h100", "category": "context", "key": "context", "text": "The office will be closed for the public holiday on Friday."}
+{"id": "h101", "category": "context", "key": "context", "text": "We are evaluating new tools to improve our workflow."}

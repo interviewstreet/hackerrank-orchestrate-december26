@@ -1,0 +1,79 @@
+{
+ "first_freeze": {
+  "sentences": 771,
+  "with_comma": [
+   5003,
+   9252
+  ],
+  "without_comma": [
+   5003,
+   9252
+  ]
+ },
+ "current_without_wording_gate": {
+  "sentences": 771,
+  "with_comma": [
+   4277,
+   9252
+  ],
+  "without_comma": [
+   4277,
+   9252
+  ]
+ },
+ "current": {
+  "sentences": 771,
+  "with_comma": [
+   0,
+   9252
+  ],
+  "without_comma": [
+   699,
+   9252
+  ]
+ },
+ "strict": {
+  "sentences": 771,
+  "with_comma": [
+   0,
+   9252
+  ],
+  "without_comma": [
+   211,
+   9252
+  ]
+ },
+ "round3_rules_only": {
+  "sentences": 771,
+  "with_comma": [
+   0,
+   9252
+  ],
+  "without_comma": [
+   0,
+   9252
+  ]
+ },
+ "round3_with_decision_1_every_20th_sentence": {
+  "sentences": 39,
+  "with_comma": [
+   4,
+   468
+  ],
+  "without_comma": [
+   14,
+   468
+  ]
+ },
+ "round4_rules_only": {
+  "sentences": 771,
+  "with_comma": [
+   0,
+   9252
+  ],
+  "without_comma": [
+   0,
+   9252
+  ]
+ }
+}

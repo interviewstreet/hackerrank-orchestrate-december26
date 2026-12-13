@@ -8,8 +8,10 @@ import re
 import time
 from pathlib import Path
 
-from . import advisor, agentic, comparisons, compose, config, creative, guard, provenance, screen, solvers, timing
+from . import (advisor, agentic, comparisons, compose, config, creative, guard, integrity, provenance, quality,
+               records, recovery, screen, solvers, timing)
 from .data import Case, Pair, Store, build_case
+from .decide import Decisions
 from .llm import LLM, BudgetExceeded, LLMUnavailable
 from .solvers import key
 
@@ -146,12 +148,15 @@ def _keep_tested(store: Store, case: Case, lead: Pair, line: str, others: list) 
                                    "not established." if others else ""), "source_id": lead.ad_id}
 
 
-def _no_supported_change(store: Store, lead: Pair, peer: str | None) -> dict:
+def _no_supported_change(store: Store, lead: Pair, peer: str | None, condition: str = "") -> dict:
     return {"ad_variant_id": lead.ad_id, "element": "no change",
             "proposed_change": "Keep the current creative as delivered; no single change could be supported from the "
                                "footage and records reviewed.",
             "reference": f"Delivered creative of {lead.ad_id}",
-            "reason": "Drafts that added unsupported wording or could not be tied to the footage were rejected.",
+            "reason": ("The signed condition fixes the wording this ad was approved with, and no record or footage "
+                       "supports a change to anything else, so no edit or test is proposed." if quality.fixes_wording(
+                           condition) else
+                       "Drafts that added unsupported wording or could not be tied to the footage were rejected."),
             "source_id": peer or lead.ad_id}
 
 
@@ -196,8 +201,40 @@ def _what_would_change(case: Case, worst: dict) -> str:
             "checkouts turned out to be correctly routed.")
 
 
+def _request_step(request: dict) -> dict:
+    return {"step": "request", "as_of": request["as_of"], "fields": dict(request)}
+
+
+def abstain(store: Store, request: dict, report: integrity.Report, started: float) -> tuple[dict, dict]:
+    """No money, no test and no creative advice while a binding condition is unresolved."""
+    quoted = [f"‘{i.text}’ ({i.code.replace('_', ' ')})" if i.text else i.detail for i in report.issues]
+    try:
+        budget = float(request["budget_usd"])
+        left = str(compose.num(budget)) if budget >= 0 else "0"
+    except (KeyError, TypeError, ValueError):
+        left = "0"
+    rationale = ("Manual review required: no money is allocated because this request could not be fully and safely "
+                 f"interpreted ({report.status}). Unresolved: " + "; ".join(quoted[:5]) + ". The plan can be made once "
+                 "each item is confirmed in a supported form or removed.")
+    output = {"case_id": request["case_id"], "allocations_json": "[]", "unallocated_budget_usd": left,
+              "decision_metrics_json": "[]", "creative_recommendations_json": "[]", "comparisons_json": "[]",
+              "evidence_refs_json": "[]", "rationale": rationale}
+    steps = [_request_step(request), {"step": "constraint_integrity", **report.record()},
+             {"step": "execution_path", "path": "manual_review",
+              "fallback": {"rule": "unresolved_mandatory_constraint", "status": report.status,
+                           "reasons": sorted({i.code for i in report.issues})}}]
+    trace = {"case_id": request["case_id"], "as_of": request["as_of"], "code_version": code_version(),
+             "complete": True, "abstained": True, "errors": [], "steps": steps, "model_calls": [],
+             "seconds": round(time.time() - started, 2), "output": output}
+    return output, trace
+
+
 def run_case(store: Store, llm: LLM, request: dict) -> tuple[dict, dict]:
     started = time.time()
+    resolver = recovery.resolver(Decisions(enabled=llm.enabled)) if config.SEMANTIC_RECOVERY else None
+    report = integrity.assess(request, resolver, config.SEMANTIC_ESCALATE)
+    if not report.ok:
+        return abstain(store, request, report, started)
     case = build_case(store, request)
     spec = case.spec
     if any(a["ad_source"] == "peer" and a["campaign_id"] == request["campaign_id"] and a["brand"]
@@ -205,7 +242,8 @@ def run_case(store: Store, llm: LLM, request: dict) -> tuple[dict, dict]:
         spec["peer_idea"] = True
     first_key = len(llm.used_keys)
     errors: list[str] = []
-    steps: list[dict] = [{"step": "parse_request", "spec": spec},
+    steps: list[dict] = [_request_step(request), {"step": "constraint_integrity", **report.record()},
+                         {"step": "parse_request", "spec": spec},
                          {"step": "retrieve", "scopes": [s["scope_id"] for s in case.scopes],
                           "eligible_pairs": [list(key(p)) for p in case.pairs]}]
 
@@ -231,6 +269,8 @@ def run_case(store: Store, llm: LLM, request: dict) -> tuple[dict, dict]:
     steps.append({"step": "solve", "family": spec["family"], "excluded": {"|".join(k): v for k, v in decision.excluded.items()},
                   "bundle": decision.bundle, "worst_case": decision.worst_case})
 
+    steps.append({"step": "optimization", "order_taken": decision.trail})
+    steps.append({"step": "evidence", **records.evidence(store, case)})
     completed = comparisons.analyze(store, case) if (spec["asks_completed_test"] or spec["asks_test"]
                                                      or spec["asks_creative"]) else []
     recommendations: list[dict] = []
@@ -327,6 +367,34 @@ def run_case(store: Store, llm: LLM, request: dict) -> tuple[dict, dict]:
             idea, narrowed = timing.reconcile(lead.ad_id, idea)
             if narrowed:
                 steps.append({"step": "timestamp_reconcile", "ad": lead.ad_id, "changes": narrowed})
+        if idea and not spec["new_brief"]:
+            served = store.ads[lead.ad_id]
+            copy, button = served["ad_copy"] or "", served["cta"] or ""
+            condition = gate["condition"] if gate else ""
+            idea = quality.repair_button(idea, button)
+            fault = quality.faults(idea, copy, button, condition)
+            if fault:
+                try:
+                    second = quality.rewrite(llm, idea, fault, copy, button, condition)
+                    still = quality.faults(second, copy, button, condition) + screen.check(
+                        store, case, lead, peer, {**second, "existing": second["reference"]}, rules)
+                except (LLMUnavailable, BudgetExceeded, ValueError) as err:
+                    still = [f"no rewrite: {err}"[:120]]
+                steps.append({"step": "creative_quality_rewrite", "rejected": idea["proposed_change"], "reasons": fault,
+                              "rewrite": None if still else second["proposed_change"], "still_failing": still})
+                if not still:
+                    idea, fault = {**second, "reason": quality.describe_rewrite(idea, second, fault, copy, button)}, []
+            if fault:
+                plain = quality.reorder(lead.ad_id, copy, request, completed[0].get("varied") if completed else None)
+                # Built from the served caption itself, so there is nothing for screen.py to fact-check.
+                if plain and not rules["caption_locked"] and not quality.faults(plain, copy, button, condition):
+                    steps.append({"step": "creative_quality_fallback", "draft": idea["proposed_change"],
+                                  "reasons": fault, "used": plain["proposed_change"]})
+                    idea, fault = plain, []
+            if fault:
+                steps.append({"step": "creative_quality_rejected", "draft": idea, "reasons": fault})
+                recommendations.append(_no_supported_change(store, lead, peer, condition))
+                idea = None  # a requested test is still sized and timed; its creative change is left open
         steps.append({"step": "creative_idea", "lead": lead.ad_id, "peer": peer, "result": idea})
     if idea:
         recommendations.append({
@@ -335,7 +403,10 @@ def run_case(store: Store, llm: LLM, request: dict) -> tuple[dict, dict]:
             "source_id": peer or _segment_source(store, lead, request["as_of"], idea["reference"])})
 
     if wants_test and lead:
-        change = idea["short_change"] if idea else "one revised creative element"
+        unnamed = "one revised creative element"
+        if any(s["step"] == "creative_quality_rejected" for s in steps):
+            unnamed = "one creative element still to be chosen, since no drafted change passed the quality rules"
+        change = idea["short_change"] if idea else unnamed
         entry = comparisons.propose(case, decision, lead, change, idea["element"] if idea else "one creative element")
         comps.append(entry)
         extra.append(compose.test_note(case, entry))
@@ -398,7 +469,8 @@ def run_case(store: Store, llm: LLM, request: dict) -> tuple[dict, dict]:
         "creative_recommendations_json": compose.cell(recommendations),
         "comparisons_json": compose.cell(public),
         "evidence_refs_json": compose.cell(compose.evidence(store, case, decision, gates, comps, recommendations)),
-        "rationale": compose.rationale(store, case, decision, gates, comps, extra),
+        "rationale": compose.rationale(store, case, decision, gates, comps, extra + [
+            f"Read as an optional suggestion and not applied: ‘{text}’" for text in report.preferences]),
     }
     steps.append({"step": "provenance", "claims": _provenance(store, lead, peer, idea, recommendations)})
     steps.append({"step": "claim_provenance", "claims": provenance.trace_claims(
@@ -407,13 +479,23 @@ def run_case(store: Store, llm: LLM, request: dict) -> tuple[dict, dict]:
             "detail": f"{output['allocations_json']} {output['unallocated_budget_usd']}"}])})
     missing = screen.unanswered(case, output["rationale"], recommendations, public, needs_idea)
     steps.append({"step": "completeness", "needs_creative": bool(needs_idea), "missing": missing})
-    errors += missing
-    records = {r["key"]: r for r in llm.records()}
+    warnings = []
+    if any(s["step"] == "creative_quality_rejected" for s in steps):
+        # Saying that no change could be supported is the intended answer once every draft failed the quality rules.
+        warnings = [m for m in missing if "creative" in m]
+    errors += [m for m in missing if m not in warnings]
+    steps.append({"step": "creative_records", "records": records.creative(
+        recommendations, completed, gate["condition"] if gate else "", public)})
+    steps.append({"step": "decision_records", "placements": records.placements(store, case, decision, gates)})
+    modelled = [s["step"] for s in steps if s["step"] in ("creative_gate", "creative_advice", "creative_idea")]
+    steps.append({"step": "execution_path", "path": "deterministic+model" if modelled else "deterministic",
+                  "model_stages": modelled, "fallback": None})
+    ledger = {r["key"]: r for r in llm.records()}
     used = llm.used_keys[first_key:]
     agent_calls = [c for s in steps if s["step"] == "creative_advice" for c in (s.get("agent") or {}).get("model_calls", [])]
     trace = {"case_id": request["case_id"], "as_of": request["as_of"], "code_version": code_version(),
-             "complete": not errors, "errors": errors, "steps": steps,
-             "model_calls": [records[k] for k in used if k in records] + agent_calls,
+             "complete": not errors, "errors": errors, "warnings": warnings, "steps": steps,
+             "model_calls": [ledger[k] for k in used if k in ledger] + agent_calls,
              "seconds": round(time.time() - started, 2), "output": output}
     return output, trace
 

@@ -112,6 +112,8 @@ class Pair:
 
 
 def meets(rate: float | None, operator: str, limit: float) -> bool | None:
+    if operator not in ("<=", ">="):
+        raise ValueError(f"unsupported secondary operator {operator!r}")
     if rate is None:
         return None
     return rate <= limit + 1e-9 if operator == "<=" else rate >= limit - 1e-9

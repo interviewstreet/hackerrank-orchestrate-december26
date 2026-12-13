@@ -1,0 +1,17 @@
+{
+ "development campaigns": {
+  "requests": 334,
+  "stopped": 0,
+  "reasons": {}
+ },
+ "held-out campaigns": {
+  "requests": 166,
+  "stopped": 0,
+  "reasons": {}
+ },
+ "sample requests": {
+  "requests": 37,
+  "stopped": 0,
+  "reasons": {}
+ }
+}

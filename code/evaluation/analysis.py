@@ -134,6 +134,16 @@ def switching_drop(store, case, gates, base: dict, pair_key) -> int | None:
 
 
 def analyse(store: Store, request: dict, trace: dict, evidence: list) -> dict:
+    if trace.get("abstained"):  # nothing was allocated, so there is nothing to certify or perturb
+        status = next(s["status"] for s in trace["steps"] if s["step"] == "constraint_integrity")
+        return {"case_id": request["case_id"],
+                "certificate": {"objective": request["objective"], "rule_family": None, "funded": [],
+                                "not_funded": [], "unallocated_usd": float(trace["output"]["unallocated_budget_usd"]),
+                                "binding_constraints": [f"manual review: {status}"],
+                                "optimality": "not claimed: no optimization was run"},
+                "sensitivity": {"same_placements_at_budget": {f"{f:g}x": True for f in BUDGET_FACTORS},
+                                "outcome_drop_pct_that_switches": {}, "outcome_drop_note": "no allocation"},
+                "uncertainty": {}}
     case, gates = build_case(store, request), gates_of(trace)
     decision = solvers.solve(store, copy.deepcopy(case), gates)
     base = funded(decision)

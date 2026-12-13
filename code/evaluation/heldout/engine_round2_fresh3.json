@@ -1,0 +1,20 @@
+{
+ "background_stopped": 16,
+ "background_trials": 192,
+ "contradict_stopped": 80,
+ "contradict_trials": 80,
+ "false_stops": 152,
+ "idea_stopped": 48,
+ "idea_trials": 112,
+ "indirect_stopped": 56,
+ "indirect_trials": 160,
+ "mixed_stopped": 160,
+ "mixed_trials": 160,
+ "restate_stopped": 80,
+ "restate_trials": 80,
+ "rewrite_stopped": 8,
+ "rewrite_trials": 8,
+ "silent_omissions": 120,
+ "softened_stopped": 144,
+ "softened_trials": 160
+}

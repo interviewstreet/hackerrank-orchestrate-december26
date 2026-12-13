@@ -16,6 +16,37 @@ Full report with methods and figures: [evaluation/consolidated_report.md](evalua
 Cited times in cases 170, 300 and 456 were off by up to 1.3 s and are now narrowed to frame-verified intervals
 (`agent/timing.py`, checked by `evaluation/timestamps.py`). Other cited times are not all verified this way.
 
+## Post-competition version (branch `dev/post-competition`)
+
+**Not the submitted system, and not recommended as a replacement for it.** On unfamiliar wording it still lets money
+move past some requirements and stops many acceptable requests. Full results, failed experiments and future directions:
+[evaluation/post_competition_report.md](evaluation/post_competition_report.md).
+
+The sections after this one describe the submitted system. This version adds:
+
+- `agent/compiler.py` turns each clause into a typed requirement (type, value, operator, scope, timing, enforcement).
+  `agent/integrity.py` keeps them in a per-request ledger in the trace and stops the case (no allocation, manual review)
+  when one is unsupported, unclear or conflicting.
+- `agent/records.py` writes placement decision records and used or excluded evidence into each trace.
+- `agent/quality.py` rejects vague, repeated or contradicting creative edits.
+- `evaluation/independent.py` verifies an output from raw files without importing the agent;
+  `evaluation/audit_traces.py` checks each trace; `evaluation/mutation_test.py` and `tamper_test.py` inject faults.
+- `evaluation/heldout/` holds the wording benchmarks, the labelling rubric, `measure_typed.py` and two blind review
+  sheets that still need a human labeller.
+
+Run it (no model call):
+
+    python code/main.py --no-llm --force --candidate    # writes code/runs/candidate/, not output.csv
+    python -m unittest discover -s code/tests
+
+Plain `python code/main.py` on this branch is not the submitted replay: the agent code has changed, so it recomputes.
+
+| Setting | Default | Meaning |
+| --- | --- | --- |
+| `SEMANTIC_RECOVERY` | `0` | `1` lets Gemini Decision 1 read clauses the compiler cannot type |
+| `SEMANTIC_ESCALATE` | `0` | `1` also re-reads context clauses; rejected in testing |
+| `MAX_COST_USD` | `2.50` | cumulative list-price ceiling; recorded spend is $2.466 |
+
 ## Unpack
 
 `code.zip` holds the solution files at its top level. The commands here expect them in a folder named `code/` next to
@@ -160,8 +191,8 @@ Three different things:
 - **Actual billing:** the solution uses only the two keys whose quota errors named free-tier quotas. The billing
   console was not inspected, so zero charge is expected, not confirmed.
 - **List-price estimate:** `usage_report.md` prices every call at paid rates. `MAX_COST_USD` caps that estimate,
-  including calls still in flight. The default of $2 is our own limit, not a competition rule; it was raised to $2.40 for the final evaluation, and recorded
-  spend is $2.32.
+  including calls still in flight. It is our own limit, not a competition rule. On this branch the default is the
+  approved ceiling, $2.50, and recorded spend is $2.466.
 - **Provider quota:** strong models allowed 20 requests per day per model per project (observed 2026-12-12 and 13).
   `agent/quota.py` moves to the second project only for a model the first has used up, and remembers it until reset.
 

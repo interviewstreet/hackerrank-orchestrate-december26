@@ -1,0 +1,260 @@
+{
+ "labeller": "Claude (the session model that wrote this code), from the media itself",
+ "blind": false,
+ "scope": "every funded placement that carried a signed or requested creative condition",
+ "stills": "full file; video: the served window",
+ "labels": {
+  "ad_09": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_102": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_11": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_12": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_123": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_124": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_13": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_131": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_132": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_167": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_188": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_192": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_193": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_194": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_195": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_196": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_197": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_198": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_199": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_200": {
+   "verdict": "pass",
+   "note": "borderline: three-quarter view; the condition asks for forward-facing footage"
+  },
+  "ad_201": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_202": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_203": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_204": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_205": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_206": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_207": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_208": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_209": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_21": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_210": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_211": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_212": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_213": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_214": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_215": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_216": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_217": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_218": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_219": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_220": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_221": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_23": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_33": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_34": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_46": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_47": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_50": {
+   "verdict": "pass",
+   "note": "borderline: caption reads as gift shopping rather than an unboxing"
+  },
+  "ad_51": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_54": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_55": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_58": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_61": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_63": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_64": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_67": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_68": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_71": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_72": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_75": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_76": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_97": {
+   "verdict": "pass",
+   "note": ""
+  },
+  "ad_98": {
+   "verdict": "pass",
+   "note": ""
+  }
+ }
+}

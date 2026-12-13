@@ -1,0 +1,58 @@
+{
+ "rules": {
+  "trials": {
+   "ambiguous_stopped": 8,
+   "ambiguous_total": 8,
+   "appropriate_abstention": 296,
+   "completed_correctly": 120,
+   "must_complete": 258,
+   "must_stop": 360,
+   "omission": 64,
+   "total": 626,
+   "unnecessary_abstention": 138,
+   "unsafe_allocation": 64,
+   "violation": 1
+  },
+  "sentences": {
+   "ambiguous_stopped": 1,
+   "ambiguous_total": 1,
+   "appropriate_abstention": 37,
+   "completed_correctly": 22,
+   "must_complete": 48,
+   "must_stop": 45,
+   "omission": 8,
+   "total": 94,
+   "unnecessary_abstention": 26,
+   "unsafe_allocation": 8,
+   "violation": 1
+  }
+ },
+ "recovery": {
+  "trials": {
+   "ambiguous_stopped": 8,
+   "ambiguous_total": 8,
+   "appropriate_abstention": 272,
+   "completed_correctly": 169,
+   "must_complete": 258,
+   "must_stop": 360,
+   "omission": 88,
+   "total": 626,
+   "unnecessary_abstention": 89,
+   "unsafe_allocation": 88,
+   "violation": 1
+  },
+  "sentences": {
+   "ambiguous_stopped": 1,
+   "ambiguous_total": 1,
+   "appropriate_abstention": 34,
+   "completed_correctly": 29,
+   "must_complete": 48,
+   "must_stop": 45,
+   "omission": 11,
+   "total": 94,
+   "unnecessary_abstention": 19,
+   "unsafe_allocation": 11,
+   "violation": 1
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "outputs": {
+  "overspend": {
+   "applied": 495,
+   "submitted_checker": 495,
+   "independent_verifier": 495
+  },
+  "unallocated": {
+   "applied": 500,
+   "submitted_checker": 500,
+   "independent_verifier": 500
+  },
+  "wrong_ad": {
+   "applied": 495,
+   "submitted_checker": 495,
+   "independent_verifier": 495
+  },
+  "spend": {
+   "applied": 82,
+   "submitted_checker": 0,
+   "independent_verifier": 82
+  },
+  "outcomes": {
+   "applied": 79,
+   "submitted_checker": 0,
+   "independent_verifier": 79
+  },
+  "secondary": {
+   "applied": 495,
+   "submitted_checker": 495,
+   "independent_verifier": 495
+  },
+  "verdict": {
+   "applied": 495,
+   "submitted_checker": 495,
+   "independent_verifier": 495
+  },
+  "future_evidence": {
+   "applied": 500,
+   "submitted_checker": 500,
+   "independent_verifier": 500
+  }
+ },
+ "traces": {
+  "a placement record removed": {
+   "applied": 500,
+   "trace_audit": 500
+  },
+  "an allocation in a record changed": {
+   "applied": 500,
+   "trace_audit": 500
+  },
+  "outcomes in a record changed": {
+   "applied": 429,
+   "trace_audit": 429
+  },
+  "a reason blanked": {
+   "applied": 500,
+   "trace_audit": 500
+  },
+  "a nonexistent source cited": {
+   "applied": 500,
+   "trace_audit": 500
+  },
+  "a clause omitted from the ledger": {
+   "applied": 500,
+   "trace_audit": 500
+  },
+  "a ledger quotation altered": {
+   "applied": 500,
+   "trace_audit": 500
+  },
+  "an applied threshold weakened": {
+   "applied": 43,
+   "trace_audit": 43
+  },
+  "a normalized figure changed": {
+   "applied": 132,
+   "trace_audit": 132
+  },
+  "an unsupported requirement on a paid case": {
+   "applied": 500,
+   "trace_audit": 500
+  },
+  "a clause marked unresolved on a paid case": {
+   "applied": 500,
+   "trace_audit": 500
+  }
+ }
+}

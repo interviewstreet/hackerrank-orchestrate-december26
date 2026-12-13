@@ -1,0 +1,50 @@
+{
+ "rules": {
+  "trials": {
+   "ambiguous_completed": 40,
+   "ambiguous_stopped": 16,
+   "ambiguous_total": 56,
+   "appropriate_abstention": 416,
+   "completed_correctly": 360,
+   "must_complete": 480,
+   "must_stop": 416,
+   "total": 952,
+   "unnecessary_abstention": 120
+  },
+  "sentences": {
+   "ambiguous_completed": 5,
+   "ambiguous_stopped": 2,
+   "ambiguous_total": 7,
+   "appropriate_abstention": 52,
+   "completed_correctly": 52,
+   "must_complete": 67,
+   "must_stop": 52,
+   "total": 126,
+   "unnecessary_abstention": 15
+  }
+ },
+ "recovery": {
+  "trials": {
+   "ambiguous_completed": 40,
+   "ambiguous_stopped": 16,
+   "ambiguous_total": 56,
+   "appropriate_abstention": 416,
+   "completed_correctly": 368,
+   "must_complete": 480,
+   "must_stop": 416,
+   "total": 952,
+   "unnecessary_abstention": 112
+  },
+  "sentences": {
+   "ambiguous_completed": 5,
+   "ambiguous_stopped": 2,
+   "ambiguous_total": 7,
+   "appropriate_abstention": 52,
+   "completed_correctly": 53,
+   "must_complete": 67,
+   "must_stop": 52,
+   "total": 126,
+   "unnecessary_abstention": 14
+  }
+ }
+}

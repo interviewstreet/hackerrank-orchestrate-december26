@@ -1,0 +1,10 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "items": 94,
+ "sha256": "90b25d9d5fc7869aeea95e04479ee9b4eb214d18a0d311661be3a26cb0d955cf",
+ "cost_usd_list": [
+  0.0029175,
+  0.003058
+ ],
+ "generated_at": "2026-12-13T23:39:49"
+}

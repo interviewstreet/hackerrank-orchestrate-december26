@@ -1,0 +1,6 @@
+test stopped 7 of 166 distinct wordings 5
+2 unrecognized_condition | Use the Nashik receipt pilot to reserve the next slot. | unresolved: not one of the typed instructions
+2 unrecognized_condition | Buy each option at most once. | restricts the allocation (‘at most’) and no rule applies it
+1 unrecognized_condition | Starbucks needs to turn one Seattle placement booking into as many fulfilled first orders as possible. | states a requirement that no rule applies
+1 unrecognized_condition | Can we fill Seattle’s pickup placement without commissioning a new asset? | a question or request for analysis that also restricts the decision (‘without’)
+1 unrecognized_condition | Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits? | a question or request for analysis that also restricts the decision (‘without’)

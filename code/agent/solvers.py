@@ -21,6 +21,7 @@ class Decision:
     notes: list[str] = field(default_factory=list)
     bundle: dict | None = None
     worst_case: dict | None = None
+    trail: list = field(default_factory=list)         # optimization steps, in the order taken
 
 
 def key(pair: Pair) -> tuple[str, str]:
@@ -108,6 +109,8 @@ def solve(store: Store, case: Case, gates: dict) -> Decision:
             decision.excluded[key(pair)] = reason
     candidates = [p for p in case.pairs if key(p) not in decision.excluded]
     family = case.spec["family"]
+    if family not in ("greedy", "block", "full_budget_net", "bundle"):
+        raise ValueError(f"unsupported allocation family {family!r}")
     if family == "bundle":
         _bundle(case, decision, budget)
     elif family in ("block", "full_budget_net"):
@@ -120,6 +123,8 @@ def solve(store: Store, case: Case, gates: dict) -> Decision:
 
 def _greedy(case: Case, decision: Decision, candidates: list[Pair], budget: float) -> None:
     objective = case.request["objective"]
+    if objective not in ("net_value", "max_confirmed_outcomes", "cost_per_outcome"):
+        raise ValueError(f"unsupported objective {objective!r}")
     ranked = []
     for pair in candidates:
         if objective == "net_value":
@@ -145,6 +150,8 @@ def _greedy(case: Case, decision: Decision, candidates: list[Pair], budget: floa
         room = min(left, (scope_cap if scope_cap is not None else math.inf) - used_scope.get(pair.scope_id, 0),
                    _capacity_cap(pair), shared_left if shared and pair.ad_id in shared["ads"] else math.inf)
         room = round(room, 2)
+        decision.trail.append({"ad": pair.ad_id, "scope": pair.scope_id, "money_left": round(left, 2),
+                               "takes": max(room, 0)})
         if room <= 0:
             continue
         decision.allocations.append((pair, room))
@@ -177,6 +184,8 @@ def _single_booking(case: Case, decision: Decision, candidates: list[Pair], budg
         else:
             rank = -figures["net"] if family == "full_budget_net" else -projected
             options.append(((rank, price), pair.ad_id, pair.scope_id, pair, price))
+    decision.trail += [{"ad": p.ad_id, "scope": p.scope_id, "price": price}
+                       for _, _, _, p, price in sorted(options, key=lambda o: o[:3])]
     if options:
         *_, pair, price = min(options, key=lambda o: o[:3])
         decision.allocations.append((pair, price))

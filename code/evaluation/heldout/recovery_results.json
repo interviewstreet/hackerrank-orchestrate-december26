@@ -1,0 +1,63 @@
+{
+ "threshold": 0.5,
+ "wording.jsonl": {
+  "binding": 64,
+  "model_alone_detects": 58,
+  "context": 30,
+  "model_alone_false_alarms": 0,
+  "passed_by_rules": 0,
+  "of_those_caught_by_model": 0,
+  "still_missed_by_both": []
+ },
+ "blind.jsonl": {
+  "binding": 90,
+  "model_alone_detects": 83,
+  "context": 60,
+  "model_alone_false_alarms": 0,
+  "passed_by_rules": 11,
+  "of_those_caught_by_model": 7,
+  "still_missed_by_both": [
+   "We are looking at roughly twelve thousand euros for the upcoming quarter.",
+   "Sponsored newsletter placements go out on Tuesday mornings.",
+   "Verify the conversion pixel fires on the checkout success page.",
+   "Append proper UTM tags to every single outbound link."
+  ]
+ },
+ "corpus": {
+  "unexplained_sentences": 194,
+  "flagged": 28,
+  "requests_that_would_stop": 43,
+  "requests": 537,
+  "flagged_text": [
+   "A Secret Santa placement has opened in Greater London.",
+   "Boston is closed for this buy.",
+   "Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands.",
+   "California has one Air Monarch IV placement under a retailer inventory reservation.",
+   "Can the team apply the proposed creative edit in Atlanta before the next flight?",
+   "Can the team apply the proposed creative edit in California before the next flight?",
+   "Can the team apply the proposed creative edit in Colorado before the next flight?",
+   "Can the team apply the proposed creative edit in Greater London before the next flight?",
+   "Can the team apply the proposed creative edit in Mumbai before the next flight?",
+   "Can the team apply the proposed creative edit in New York before the next flight?",
+   "Can the team apply the proposed creative edit in Northeast before the next flight?",
+   "Can the team apply the proposed creative edit in Twin Cities before the next flight?",
+   "Greater London Renault dealers have room for one paid media reservation.",
+   "Kickoff is tomorrow, and the buyer has funding for the active DraftKings slot in designated area B.",
+   "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise.",
+   "Mumbai has one Stack Leatherette buy left before the stock refresh.",
+   "Preserve the PDF, CTA and placement.",
+   "Samsung can take one California Fold8 switcher booking before the return-window review.",
+   "Seattle has one pickup slot left.",
+   "The California Nike team has reserved one Air Monarch IV media block.",
+   "The Northeast Cursor account is choosing which starter exercise promo can be booked.",
+   "The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad and offers additional eligible capacity elsewhere.",
+   "The practice workspace quality floor governs eligibility.",
+   "The signed media plan offers three fixed booking options.",
+   "Which GitHub creative can we extend for developers in the Northeast?",
+   "Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff?",
+   "Which additional spend can we actually use for retained eligible Air Monarch IV orders before the next operating cutoff?",
+   "Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff?"
+  ]
+ },
+ "recorded_cost_usd_all_calls": 2.3468
+}
