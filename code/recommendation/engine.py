@@ -11,6 +11,7 @@ from metric_registry import load_registry
 from phase3c.allocation import ExecutableCandidate, allocate_budget
 
 from .candidates import CandidateFilter
+from .calculators import build_default_calculators
 from .creative import VideoSegmentDiagnostic
 from .executable import build_executable_candidates
 from .metrics import MetricExecutor
@@ -29,7 +30,7 @@ class RecommendationEngine:
         self.evidence = EvidenceEngine(self.root)
         self.repo: Repository = self.evidence.repo
         self.registry = registry or load_registry(self.root / "code/metric_registry/registries/registry-v1.0.0.json", project_root=self.root)
-        self.metrics = MetricExecutor(self.registry, calculators, secondary_calculators)
+        self.metrics = MetricExecutor(self.registry, calculators or build_default_calculators(self.registry), secondary_calculators)
         # The production configuration has no factory until a real, reviewed
         # candidate-level contract exists. Tests may inject an isolated fixture
         # factory to prove the ordinary request/evidence/output path end to end.
