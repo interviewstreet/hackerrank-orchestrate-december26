@@ -1,0 +1,6954 @@
+{
+ "052d6b4667e99385acd1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "01b007386ccbb0292141": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "e4c5272c367401b5b4f6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "a5c1f04e103caf49856a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "32676e7c18c291fda3f9": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The stated cost per outcome ($10.35) is arithmetically inconsistent with the provided facts ($4.14).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "cde5d773f46aa214f427": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "c609275b0b8808b5db69": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "9561388088bfaa61f06b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "c7b6891b6a7c202ab130": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "49d9a9ad35a06ecf926b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "84cffacbc68fa53c7fa8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "46cdc6027762615a583b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "37eae35f2e9b840f886b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "0c8bbb2b7c5cab756298": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "f3d957fcc528377c8f55": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "2389d5bfbd443b5a0615": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "e858d1135ebe9b8e1f89": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "ee56ee9ccd8e6366a490": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "6c9eaf3c52912ab35fbf": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation discusses completely different ad campaigns and regions not present in the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "77740615a666ffa71070": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "a3c2eadb810bb795f39b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "4f19d93f24868425a9f1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 496
+ },
+ "7e0c761b9de161b862bb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "4da994dea7f1f3c4d043": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "97b15d12b760f2ff524e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "e548148a05ca3ec16cdd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "2181da5170a28d59bf08": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "9b1c98a6553a33e1019a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "a8b74ae94caa24422053": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "3f81f3174ca222402e1c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "e7c051b1a5ddcae50059": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "c61c6722fb0255c1d094": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "4811cac621c2d8ec4142": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "a9654668f9bf129cdfa0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "1d433224aca83a375ed1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "6b92bccaa64c12567822": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "The explanation incorrectly attributes ad_97's performance metrics and outcomes to ad_174.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "ec07492320b667b326dc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "750f27e91405bd19f331": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "671f3be55d8c6dedcabd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "8bcc8181a5233ba88fbb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "b15623b0364aa477a25f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "9290d778220168902ff0": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "The explanation incorrectly attributes ad_85's performance metrics and outcomes to ad_86.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "c85a50b37e8718fa0ed2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "84380f33639f05bb1ecc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 497
+ },
+ "61203116860b1e8bba6b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "3a916f8b0931c77a66d5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "c769f0e8f198c6484301": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "9c21f255a7889b98d59f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "7be3fa6fe526b591b122": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "86e40dce412f6fb0586a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "8f32eb62ea2108cf2d69": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "0f735ab5551c56b07338": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "f3ff52bcba5be637e0b5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "ce6242fbe427bb42f5b3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "27c092ec8f78186c0bf3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "41aa53bc5a9bead4f250": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "df31b0040b88c3ee1c8b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "76249b66d3c82a806785": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "beff24b0fef6d2d2c0b4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "70484df511aa7c5c19d2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "02db8b8e3341d7846ab2": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The cost per outcome calculation contradicts the spend and outcome figures in the facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "ece164db41a9d3ffb044": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation discusses Ford Pro UK instead of the Soundgear Clips requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "424ec45440d64f61dc57": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "7093dae3f3d6cb86e25e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "3677cbf3dcad762285ef": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "a0733331a63d2370cb28": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 498
+ },
+ "6855c43461e9d5a571b7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "eed85c48f59acba88024": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "8175a5acdec8879fb925": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "3f1053d6ccc755cf009e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "da058d6599c00468feaf": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "e9efd66feb509408ca46": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "0c1986573ac8c08c77fb": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Ignores the fact that the entire budget is already funded and allocated to a different ad.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "23af09e73131f2ca4a2a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "1b1fa492ab9021a50f7e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "ede2d5118cb8a12a4e61": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Explanation references ads and locations (ad_170/ad_81, Atlanta) completely absent from the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "a931b8f618fe6dceb671": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "70d457733e44e68f7d24": {
+  "answers": 1,
+  "supported": 1,
+  "clear": 1,
+  "problem": "Fails to acknowledge that the budget is fully funded and no funds remain for further investment.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "0ff6979b30ed0a4ac120": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "fa1c0282a0de23d3c1ab": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "0138c26ad8c5c8482b2b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "b1bb365d8b3d35a1ebaf": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "162ae9fcd093b8a76653": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "26915ad340575fa46563": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "0d542f89964327f79c79": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "f305ade50957b9ec4805": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "9c7920c7e83789098f33": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "362e8313c431f40a87e7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 499
+ },
+ "b7afc92cab01492eaa40": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "7087517c88c53e628077": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "c464280bcf242f907f73": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "fad6e36101490f28e73e": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Did not include the requested creative idea and the detail that inspired it.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "9a3cb2b05c902770b74a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "e3ae583c7f81bb255987": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "e790b19d5dfaf2ce1495": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "6e15b8c3a98417648d51": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "dc98d3b1dd06442eefc2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "ab983285acbb7f470e68": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "93aa9cd53679336c2109": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "219756f4332952563b4f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "a017a7fd90850d27343e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "c5c73392bcc720eb53f7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "8ddeeb4aa81367868bb7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "31298063f73133115677": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "eb6d7d32c3262df19ad5": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Explanation is completely irrelevant and unrelated to the provided facts and question.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "155478ee6b9958d23955": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "bdc9bb95da0b6eec5960": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "9abce615df601a01e5da": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "cddb2f62bff624c9eeda": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "1dc5a06713cf676a45aa": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 500
+ },
+ "3f906485ffbff1c83e4d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "3155cb66c64d7aa14168": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "82268be4366c4a11e60f": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Mentions a 2.22% click-through rate for ad_107 which is not supported by the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "cbc190c8cbb3091f40c3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "ed75914512977ec87274": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Mentions a 2.22% click-through rate for ad_108 which is not supported by the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "5e96ba3022dec94a61f7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "2efbb8e6ff650472c122": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "0a1283acab1d1ef2f2eb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "ca22117b6551335f8b6e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "e5fd712ac5b7087c7f87": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "Claims the Google Pixel data covers 14 days, a detail not present in the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "2f735c88a445ad217c7a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "5971ef2db0ed6bb92507": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "0ac1b8f06a8200ecaac5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "5684c822d3502cecdc93": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "ac0585b4e12b5c5ad618": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "45b81909066484f1b7d6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "e63411e907e32a989bd3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "d6687ac4e51795d33bb9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "bfefdb0148df0cd36c25": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "Incorrectly compares ad_179 to itself instead of ad_113.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "287ddc91da6e5f2f31b4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "889df3623ae21f072208": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "8e44c8805b1e4583060b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 501
+ },
+ "ac3f6e0b3ad15dbb06c3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "a0f42833ede3b5ccf811": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "9cece2f56b2f725fe288": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "6f4f5983b570724e76af": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Arithmetic error: stated cost per outcome for ad_127 contradicts the facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "bc7c6f360ab295dc3e57": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "b1fa56d26b6a843e9c2a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "aa510b98de60083dfba7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "926aeca547df81b44171": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation recommends spending on ad_164, which exceeds the eligibility rejection limit.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "445d42f7e5056e06f129": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "2fb0ae8ee7f9806dac0e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "5bcfd8967f5ec6660cfe": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "62efd0d2adc64297f112": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "fde33b86ab0267337970": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "9c4786d2c006c30229d7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "53e2e3d7bd430b3c33db": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "b46e69f0cf97f79c7934": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "e318e783bf1012dc775f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "2aa64f6d4d59aaba8229": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "401e12a4c0321bf5548e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "3d08759ca9498cdc1216": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "74ee7e749eb131fe943b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "0cae6e8466dcf7a5740e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 502
+ },
+ "223af93fa179ae426420": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to advise on applying the creative edit, as requested by the client.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "73d5c7b4b561ee2c73cb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "38091025cd7ba4d05161": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "1bbce580ac5b6a00db0d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "f8ee5545d770dc42e87f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "f8bd181f4c07434c7e12": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "61c7e345966b0dd17396": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "8a26d0e08aad64405bcd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "23585223e0962122822c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "7709b63d366ce1fad7a6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "74fbe74a414990d21150": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation proposes funding ad_54, which contradicts the facts regarding its pending review status.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "f4cb347a0d9208e3a249": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "5d4a43a32e05298f3cd7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "5b8426a4698891169902": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "fd9f046cfa40fa839319": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "bbb22c61f3589bcfd21d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "bd9eeb6ac4ea3feb004b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "d356aa8b60e17bfba58e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "5eefa7aa51e00fd6e354": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "17b2c1fe20b87a780ba9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "d7494f819b16384fafa9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "61a5ba18f1a20c2e4eb3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 503
+ },
+ "d03feaa48283f2fdcf42": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The cost per outcome mentioned ($9.25) is incorrect according to the facts provided ($3.70).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "a43f6e26dcafca889a83": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "33c8b64d1d02b482159c": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 1,
+  "problem": "Explanation cites figures ($10.50, $0.75) not supported by the facts and the provided math is incorrect.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "dd37cdec3974b3bc17ac": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "c1d9f130ac7ffa409751": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "20dfb6c833210c803d31": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "b2bdd41f7cd3baa9f8d2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "5d5529464489a2ae8735": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Explanation describes an entirely different request (New York coastal orders) than the Seattle question.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "f6884cab28641c64aad1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "ac2cf6bcd8ed970ded62": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "ec9b7e3b001990a118b8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "289fa2a588a9b205fadb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "9d64509bbad06cefa1e3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "1dd783dbde09f386f172": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "9752d0b74c1e9ffaf2b9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "983c7c2cb8d0c4b9f0c5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "74965fcee051d82a7d35": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "663f6c27cc5f68d75488": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "8eaa37b166f0c136f173": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "4c7e1e39f01edb518de8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "c9dd4d6e3ebd4a278225": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "2297e92b87ef042fa551": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 504
+ },
+ "487b3277cfd859391d48": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "07fcf68e5a0866124d92": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "6732e98ffb0f2c6f3f1e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "f2b62a8e09ed29af18a6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "4fb96d7e26717c8dba4a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "9d55dda35e849cc4617b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "dc6a619d582d79a37ac4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "84b55768dfc66749ae89": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "dee0e6b05eea688fb51a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "88b2143b3a09f491463b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "18778fc5c86b7bc0286b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "729fae72d4c4dd91178a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "f4e99e7553ed3327f93d": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The calculation for cost per outcome ($11.12) is mathematically incorrect based on the facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "dbb0e56e18726e6bfd37": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "79b8190824dbc23c4bd5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "a46e7f94816822498865": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "930e1837aeb078a10991": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "64c0812afa1d007bafbd": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation incorrectly attributes ad_127 to the Midwest, contradicting the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "e64a1659d454dffc9357": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "14b3ebd1c6fdace18959": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "03007a1926ed6f56509f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "6eda58e29485bbcc8d05": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 505
+ },
+ "6850fcba5229d949ef86": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "c5b1f555712f62509d1a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "32157a692a5d96ac507f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "66ef432568dcc4e9c459": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "733661bb09fd4a860266": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "131f75bc391200764366": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "622a9a2141327020f1d5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "854ae68a4aa5b7dbf656": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "f82a2aaefffe1a142ba4": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation references ads and metrics unrelated to the facts provided.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "2c05e6c80085569dcd77": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "3d0c3c261ffbf0ce0e8a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "59d32d38557f016ee8e1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "65993ef4d55e83cf2069": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "f5164b4d13ed27dac869": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "bd7e95b7f1737d16632a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "f4d20c12afaf581a4dc6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "e9ff028db8401b500871": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "6740db458eee96a3b7a9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "7156983de78bb83e5a94": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "4c9627a6b4ac8c160281": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "826caca96958aeb1366f": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation describes an entirely different campaign than the one presented.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "b5d044df35272256081a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 506
+ },
+ "ad9ece5c7d3388143428": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "4566bdd5c3ea1ff080f3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "c506323b6e7bd7d3743c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "9b5abe22ea85c5b89e05": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "15018b0aa40679cdda22": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "13a91d00139c7e1dc4b3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "4b1b64c0ab94f9ac1d1d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "554ab026b5bde95a583b": {
+  "answers": 1,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation recommends the more expensive ad (ad_86) instead of the better performing ad (ad_85).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "dbf12745c2c12e65c976": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "cffb70c13b0b286f0b72": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "40df10fc53b06765422b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "93a27ebc163a5ebd8a7e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "2321bb999b4527e9ec86": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "bc27caa2ec69679aae94": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "cca1295cf0562a3b9cb2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "7927a8e6cd1b6183adf7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "771dc633b9696d63a000": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "9305e0f240c91cb42bc1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "8a6092b7580a5de16a40": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "68639ed471ae9bc7ffe9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "54c26ed5d24c1ac5c0e5": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Explanation answers for a different product and campaign not present in the facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "ff4887d5d5cd50e8bd49": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 507
+ },
+ "c85861ab1c6842ab6d8b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "1dce468f6c794090502c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "bbdb9c1424a9ae33bc26": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "Incorrect cost per outcome stated for ad_38 ($9.78 instead of $3.91).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "00272270a7ab780bb753": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "Incorrect cost per outcome stated for ad_68 ($7.97 instead of $3.19).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "737f66f80698d3228b5f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "7edabcdccc05309d87d3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "f782edbd5fc2a0085a52": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "5f7cd62fef8a52bb1979": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "aae235a9677a7961a95a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "34235060c2b5cebea4d6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "7dcc423da7b36f1d844c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "d10b16e0e29f035e3d55": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "be69cca7c1ae8ff32439": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "35a86c01975cf16e4b38": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "642a6f4231fdd04ed39f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "27dec7aea32dc616bc7c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "c6d31bef55feaafa4975": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "37b0c3f84fb74a8e4f33": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "d4ef26d002257b1cf46d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "f4a4fc39129a5504f026": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "04cc8c967af9918edcca": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "485c94b5ab9e620c6a46": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 508
+ },
+ "8885c3523685e3bb2845": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "b92f2a2b2cd9823d3a53": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Incorrectly states 'only California desktop web is approved'; facts do not support this restriction.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "fd2d29abb67fd4340821": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "06ca620a179c58bfbf76": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "f11a3932b858b7979a82": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Explanation failed to suggest a peer creative idea or cite the detail that inspired it.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "1ba4ab6a7d38a479bb08": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "bd51aa51e9ddcb8b9d7f": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation references incorrect budget and ad_63; facts specify budget $130 and ad_13.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "ece7d9b7c116b7a3ed87": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "4391568c53cdeb4bbd9a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "5561235210c99613b246": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "3c11d2dff17aff7fff19": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "72d5b72f00bc7e4bdf58": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "9a65db195822c299d73f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "b06dc0688cfbe8eb5996": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "1b7082b8c424a3dbfb12": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "ee528db20c9f02757dfb": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Explanation failed to suggest a peer creative idea or cite the detail that inspired it.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "d36791e91a5c8899d0de": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Explanation failed to suggest a peer creative idea or cite the detail that inspired it.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "7114faa1907aefa5edd8": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation hallucinates data and ads (ad_33/34) instead of addressing ad_85/86 from facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "ee887cf1b428168a1320": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "5d6263a0f4793105f81f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "76be19fa2b88ff742d62": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "50af3d769c5376d90434": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 509
+ },
+ "8c1a86c3847eefdc6dcd": {
+  "answers": 0,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation recommends ad_54 despite ad_55 having a lower cost per attended qualifying demo.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "cdf6e081123d1877cf00": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "7ee1eb34b364991ffd2f": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation discusses ad_12 and ad_13, which are not in the facts, instead of ad_81/82.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "439d8b8dd24bea4bf4d7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "27f2d08ffc059c022f24": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "547be749ea12230a14c9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "9eb4db2c89e6f2660144": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "6c4e7af4a99004244484": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "ae1b940d7d0521a71965": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "f1fd45a361861a58e82f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "172f842eb0fe0288bc45": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "d4323663a291c71e9bc6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "c37d5dbeaf571dc67e1b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "977a1f9db21ebd363bba": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "b8e04adedabf7afa2911": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "2d915befb3259e41ecc9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "5e5f340521005397f975": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "f1c61b0f73d1b00afa44": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "16a0bdf3b1cded4ca7b2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "f646b95086d9ecfb8865": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation incorrectly recommends ad_220 and contains logical errors regarding ad_220's compliance.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "c99b0fa626230567656e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "81c994bdcf1262ce2f6b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 510
+ },
+ "2debc73402666000cda8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "16809374dbd74540e9b4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "c5d038a1080668d4616c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "9bbb0ca6de6da3a6b010": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "2678d3fae33014db57eb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "589fb7152bd654709f4b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "05ad629be523c925495f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "f9881b3afd991acf5365": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "Comparison error: explanation claims ad_166 performed better than itself.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "62936b460483241010fd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "ad74113faf3d4ea69732": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "6e48ccf6089b73adee91": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "ac5d7f2afe21c6849b7c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "f9ee3e6c082474c87bb4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "ca6e38d892db2595899a": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "Comparison error: explanation claims ad_166 performed better than itself.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "4cd084f07f11ecca795b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "7004a37c445606b75716": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "b7ea4dcf977ae9507329": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "25bf911337a04147313d": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Explanation references entirely wrong facts, campaign data, and budget.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "8874419b11479a4f44b6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "11a6b52eac1c198dc8e2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "9e0381bf2d9ab29550c6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "fa4322a2911c138c44be": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 511
+ },
+ "429e4c388436e963c647": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "7f469feb0c84465ea34e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "bcf44d4fe5df85e822da": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "b9e46474edfe7c3eceed": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "eb903364cebbbd519f28": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "064aceb6b54646b50e85": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "c52d3db82c6ee1652450": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "b11c1f41d8f5fcf69b6e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "122b63b30ef24e1504a7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "0962d8605f1196ad6a92": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "ce038eb29b2c87239afd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "52fc842061b6d8ae5719": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "6978e05f7b47c7f60eab": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation is entirely irrelevant to the facts and answers a different campaign's question.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "fce38226c7a367069f95": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "8d14cea539c4babec736": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "0b132445efa163652557": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "4f28646d2158a418d4cb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "de125f9e3c36f4dd91fd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "3a22b705efff688e0762": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "a34dd65a9d7af630fd40": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "099ce4c63b93cb809632": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation describes an unrelated app install campaign instead of the requested playset campaign.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "ee88038df1a501dd6480": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 512
+ },
+ "bb00ffde163496171295": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "b8e59336f03bfb482374": {
+  "answers": 0,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Failed to propose the requested follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "6e30d339915bb1c87ffa": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "0bdf0f64daa4d51f04e2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "37b977b6d25fe5a80cb2": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Failed to propose the requested follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "14c0b6d7156261dc8d19": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "fef40d7d097ac4d2c8c6": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 1,
+  "problem": "Incorrectly attributed financial statistics from ad_123 to ad_124.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "d04b26d3d281bd65c4be": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "9236083e32bacbfc6129": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "d52c76e05d51e6e513c3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "2f25281951e552bdae5d": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 1,
+  "problem": "Incorrectly attributed financial statistics from ad_123 to ad_124.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "f2ca95f5f53a59304a21": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Failed to propose the requested follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "9b008beae3311f8924f7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "bcf6a47ac1741e1a8c8e": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Explanation answers an entirely unrelated question about Hyderabad/Pune instead of Northeast playsets.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "88e2cd2658ae5551330e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "b013f4788b23d55de160": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "b40020b7c4e30053d716": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "a0bdf03fea7fdb3cc6e8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "d44db9a80ab0770911dd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "eb13064192d074b0599c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "7dc2197a46feb8d1c985": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "6c26cdc4365b3de93f4c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 513
+ },
+ "975b4cd5e1475634659f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "9ce5060375fd8d5c427b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "fc0f5a7c973cf78db771": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "42cc1be229df48cac307": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "3c7840322866bfc93a44": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "03564d4a813ae9f422e9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "118db6153e3d3bb0e757": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "4c5f14b693312e046d21": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "73aba0f006016840c5d6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "6e5137dba8c8bcb8d712": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "8a623806eac6e5364256": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "3fd2c714fd71ec0d7c85": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "abe2eae35a957e0fa21d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "5698f4c174b3ad6c756f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "3c65483527b2abb07b70": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "f3e4cc0b51f85f3659e0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "7a8e7993d7144d781894": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "9ab6a8cc9d02da91da7b": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation discusses a different client (Coastal Collection) than the one requested (Renault).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "9977271ec4bf594ec90f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "2a73e634324e1b211066": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "bd0ada6dda1c809b608f": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation attributes ad_132's performance to ad_131 and recommends the wrong ad.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "2f15690c2268d9c19b35": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 514
+ },
+ "fcdb8bacd005043dcb2d": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation discusses irrelevant drink orders instead of Air Monarch IV orders.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "9d3c202daa949a5862bd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "06ce9f0fcb612f419ea1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "b946e5ddbf88cd144a3d": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation recommends an entirely different campaign unrelated to the LA pickup slot request.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "4e51c8d965d1028b22f6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "cf6e78f889dba47d6ce9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "1f4b19c95700a12adca6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "2d44d053bddaf6d46cab": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "697b78c3005b16303542": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "53caec09f7d4225cae95": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "6957f8d80188a42f4014": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "555625e7c06933d6fcf9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "0042ff85fd0247e377b8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "67653aa81cc886c98b52": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "ccba0d46d80bf22ec473": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "73f1d89b00c9382d86d1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "9eb73009c955289b0307": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "c04438cb917e25ac7ea4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "b12c804d7000939fb56c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "c252221a75ac5f1c8d86": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "7efd9229f9bd74a31c01": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "c2aa1789fa722e3791c0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 515
+ },
+ "654dc4d6a27c95227d8c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "4bdaf734d2c4fbd47de8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "c402c16f55595ae743c7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "bb4323aa68053bf248fa": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "a2b3b8cfec00aa94b52e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "9b07089091c9ab69042a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "b4aba60d39433498db18": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "c965a35776424f5de77c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "45d3337697f41573de9b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "edd9471e26a855876c2b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "3b8fbf457e850f11967d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "cd30469c53d243ace591": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "700fa5a983c90e3bfcdd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "b70c158db00519398ccc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "b649e9c2d32c0430710f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "82730de917dffd410504": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "0114b71b657d77dd9284": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "02b5662c09e36b1e92f1": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation uses facts belonging to a different scenario not provided in the input.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "a4095429b777617ea38a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "ca3fcc967331525b73c8": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation uses facts belonging to a different scenario not provided in the input.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "98e45e74562966aa6993": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "1e53a23249e219b820fc": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Incorrectly claims $150 is available before the cutoff, contradicting the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 516
+ },
+ "6f04277483cbea745fc9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "8a71d7b37e32a8407bd4": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Did not suggest a wording change for the test as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "1f473381d12621184c89": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "a4c9e104b33c11f46aa8": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation discusses a completely different ad (ad_167) not mentioned in the facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "8a6dd9e09c728638c0a6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "63d5ea7a86f9923f4f1c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "22e03eea9e144e367562": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "a08a4980ec1d556d22c1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "823e43803dd2e294c7f6": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Arithmetic error in the explanation; states $15.08 cost instead of $6.03.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "6c6a936b87a821409d80": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "eaf72e74667ceb555972": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "25bb566d66ebc44eed89": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "36ab5e80c00e12da0920": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "4b08e6592ec3a5912db9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "214ea255d5aebec2370f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "4babb2bd8de3843775af": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "d7e425faec22771470bc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "7b7d8354e256b674a5eb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "588bc1029ff76dd61d35": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "03a45b0f2c24b00a05ec": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "ad86337d44fdd9a4a393": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "3a82414e96e2c28a9c18": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 517
+ },
+ "55082531897ad3662796": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "a332b4795c580b650c26": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "c31cdb4eac88522ffd70": {
+  "answers": 1,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation selects ad_72 for Nashik, but ad_71 is the only ad that meets the creative requirement.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "02cf1d0b29c6b5aa8a65": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "f9a43c704ad4e0714d39": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "a9df07aa17ee71ec9004": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "42bb820b7e86450253d2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "dc9531787f1dd2173fc8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "4af37617df923fb3186a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "5ee0b5f028718e66666f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "ea6ad1457aed89de7296": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "1223c2b4f251caaaf69b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "a1206bd268cc6bcda0ca": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "1a8b2cbe97eca54a0af7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "48d65e040fd0a1d67f4f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "392e6fd0c239d01d60fd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "b907db3617efd35e2b47": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "4492d17e1a68a0d1b9be": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "d960aca48ab0ed334e5a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "e7df71620e64e23ed8e8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "9e8c4d0dd5ae144eba08": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "4e7406b81beb3ea69985": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 518
+ },
+ "8256846772a9b8a867b5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "2ccfddeb866b1f9e59e5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "540604f007820b6bbbfc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "5549c638fcaaf75e0ca8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "2a6b78902a8205a5fe4c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "5660aab41c146fa4bc53": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "c4d85a70c80d4b37b6f1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "e0d1fa17121432317285": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest a creative idea inspired by the peer creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "79bec21f1b589fcffd69": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation does not propose the required follow-up A/B test on the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "c15c1ff9d2466ed4743e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "315eb9823bdebb96cef0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "259afe3776679d7171c4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "cff6d00fbd261048b1f5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "c4c1f4aba4058d9275b4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "ae1c5a8aa6b44262b0dc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "92e75b500a722ad8a99d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "c082f005e579215d4e39": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "b6fceb8d88e64ba6a2a0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "55889f3fc0a47574af79": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "65da9511270d482d3b8a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "de3fe8dd0adfce46a144": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "5922c244ffefa1dcea21": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 519
+ },
+ "f2922c8d18299b8fae1f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "9032bcf43562b3a2738b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "33929518da46de185cea": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "c18d0645e05679da5111": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "211f9a5b499051d9a2d1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "f13489f067196fe03fe4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "50e0235a777dc114d9de": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "aeef719cf88da4c3564a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "5a12a708b636d90a890b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "ceda9be2662ee6f3278f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "301723edd4b508a8bd13": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "38d94784377cbe8c6fd3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "cf6fe0aa1863416bffdd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "e19d292b4cbdeacf62ce": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "2d8a0e7000dd5f46c9b9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "642a7a6c5f80279a6750": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "4c744243b92aefd93c82": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "ae4ff6dcb9e3cafe2f3e": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation describes completely different ads and markets than the facts provided.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "971fae30a20d3a37ff43": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "0cbc77c2055d9c16d5d6": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The calculated cost per outcome ($9.03) is mathematically incorrect based on the facts provided ($3.61).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "15af00acefacb42d6c09": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "0eb934f8addd5dc18173": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 520
+ },
+ "c682fe5d3e6a71f68c55": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 948
+ },
+ "2ff36a8689e9dd2f3dbb": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "The explanation introduces specific cost figures ($50, $22, $6) that are not supported by the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 948
+ },
+ "bb8d2cda9db2f08d0735": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 948
+ },
+ "5e2624a83c1cac0034c5": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest a creative idea inspired by the peer creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "553e393e62b42412eb90": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation does not propose the required follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "a0fa26097e3b7f5d3478": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation does not propose the required follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "57b2715b7a5d0c6bb3b8": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation does not propose the required follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "92e1fd24d72853528407": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "daa3e5bb911ddfa34746": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest an idea from the peer creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "7b240171092b4c67da11": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "93976a3f17b19cc1e47a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "0e2cf5f4d17d7129760d": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation incorrectly recommends ad_86 instead of ad_85 and cites incorrect performance stats.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 949
+ },
+ "fece7a693408a77aa3a9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "f4b2693460b210e7f4f8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "dafa9a2805ad88935e21": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Did not suggest an idea from the peer creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "e6ce2f8675a682838efd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "368bed0a1441b02e42ac": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "f55a11b9c11ed2a9cc8b": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Failed to propose a follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "2c3851ab956f09472262": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "Explanation is hallucinated; it discusses Ford Pro UK instead of the provided Soundgear Clips facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "60b4267d410e8687f0ae": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "e13985278281a80cf0fe": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 950
+ },
+ "57daccefbdcee7ddb3ed": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "3f6d95ef5f24696addac": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "d2f99a1ce3e6ec9320ef": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "63ccc30891278c6510e5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "4091c95ab6c8fd3fbb62": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Missing the requested suggestion for an idea from the peer creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "b7292c20923d70a02353": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "261c3be21a2a4a5c83c7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "433451d2497036dd412c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "8b4468f51685a32dcb69": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 951
+ },
+ "592e5093ee5701000416": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Failed to suggest a creative idea as requested by the client.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 952
+ },
+ "270ff52a0b33a0009a93": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Explanation failed to design the requested comparison.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 952
+ },
+ "8c598526dfbf9983c3db": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 952
+ },
+ "72f5de225ef033704312": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 952
+ },
+ "674b2a7d383569d76e37": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation is entirely unrelated to the question and provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 952
+ },
+ "7f39d1f0819f27f653f2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 952
+ },
+ "70f353c0a14e0c560bf8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 952
+ },
+ "5b3a0a16e82a38c92276": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Failed to suggest one idea from the peer creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 953
+ },
+ "ffb8147bdcd6a54be244": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Failed to suggest one idea from the peer creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 953
+ },
+ "06571f1197972136b6c6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 953
+ },
+ "fa194c988eaf6effbd66": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "Recommends less efficient ad, contradicts goal, and fails to suggest a creative idea.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 953
+ },
+ "88273bd5c0e0a6e9bf45": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Failed to suggest one idea from the peer creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 953
+ },
+ "71015bd79d18fa9d7411": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 953
+ },
+ "ec458b10fc42623186b6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 953
+ },
+ "1ef5d8910708e217c7a1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 953
+ },
+ "2510a8660d0b0435a427": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "Arithmetic error: cost per outcome for ad_127 is stated as $4.98 but calculated cost in prompt explanation is incorrect.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 954
+ },
+ "202ae12ccb1279bc722a": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Arithmetic error: the explanation calculates ad_127 cost as $12.45 per outcome while the facts confirm $4.98.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 954
+ },
+ "eeaad30c6fbcd8dc6651": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Explanation contradicts the facts by recommending ad_164 despite citing it fails the limit.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 954
+ },
+ "83aaf9cef6c5bc88a66c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 954
+ },
+ "dc3b1cdd808777c2fb6d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 954
+ },
+ "49128181be51c20b1ddc": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The answer misses the request to propose one follow-up A/B test on the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 954
+ },
+ "d9429a726336d380b5eb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 954
+ },
+ "ba4be43aebe9182062c4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 955
+ },
+ "48879e69c170bc25f884": {
+  "answers": 0,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest an idea from the peer creative as requested by the client.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 955
+ },
+ "7917c0ae275670dbfc2e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 955
+ },
+ "322bd3e13ba2af62ee21": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation does not propose the requested follow-up A/B test on the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 955
+ },
+ "cd9ef264251f2db27fba": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation does not propose the requested follow-up A/B test on the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 955
+ },
+ "4dc4796aa5cb9a844458": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 955
+ },
+ "745784fa15cd73fe5e4c": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation does not recommend what content to bring into the opening of a later test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 955
+ },
+ "0c2df0553c2ffd783d0a": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation failed to propose the required follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 956
+ },
+ "e8399bf5cbe2a57a4c89": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation uses data for different ads and locations not included in the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 956
+ },
+ "4c11839ab3226267feb6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 956
+ },
+ "9b92debe17f239345625": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation failed to propose the required follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 956
+ },
+ "7ffd7fc8a219fe7afbed": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation missed the requests to propose an audience-message test and a follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 956
+ },
+ "a9e2f804d1814dc8351c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 956
+ },
+ "b3c03b6908a5bd19cbbb": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Missing the proposed follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 957
+ },
+ "b54e0da08af1f59ca435": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Missing the suggested idea from the peer creative and the detail that inspired it.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 957
+ },
+ "38b9b1f213a9d2dc7477": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 957
+ },
+ "8f3e935be72193ab6d25": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Incorrect cost per outcome calculation ($11.12 stated instead of $4.45).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 957
+ },
+ "ec5a91053c083dd9e273": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 957
+ },
+ "505414b08bdac6190f18": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 957
+ },
+ "a4d8d09277e53550b80f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 957
+ },
+ "c17ece4093a2e8569ab0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 957
+ },
+ "c4d38c3d9b4a8cc35690": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 958
+ },
+ "cd373791bddb06d76964": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 958
+ },
+ "0825a2ab206e5ef2dd55": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 958
+ },
+ "31386ae866078cb22332": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest an idea derived from the peer creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 958
+ },
+ "b733f952f3b4748d7256": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "The explanation references ad_123's creative status, which is not supported by the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 958
+ },
+ "3a5d83d71b50fce3b30a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 959
+ },
+ "ebba34235a27900dcab4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 959
+ },
+ "bc0800c3d5b7e5219bdd": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest an idea from the peer creative as requested by the client.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 959
+ },
+ "d9b85a59d859a073f09a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 959
+ },
+ "4ce512f4a138a120e1bb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 959
+ },
+ "6ccf08940330b432b419": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 959
+ },
+ "74bbd2bf3ee8322da5cd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 959
+ },
+ "bd18093909af83fc4f6e": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest an idea from the peer creative as requested by the client.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 959
+ },
+ "3e4f1481451fc6cfb328": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 960
+ },
+ "6e2c78e94631e497fff8": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest an idea from the peer creative or cite the detail that inspired it.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 960
+ },
+ "1275beb7a2cf3bc07533": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "9d3c6c5a25c04f49cd81": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "f71f3419300d66beb699": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "3e5b9bf196929da70535": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Explanation content is entirely unrelated to the provided facts and the specific Dunkin' question.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "0031a74b8d10687c942b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "4812607e65ae9217fcec": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "e7a242419ce67c167d7c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "d2b5ed3743bfeee43c7f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "90fed75f0541e9457b79": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Explanation details contradictory budget allocations and ad IDs not present in the facts for this item.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "469756c3a396bd9015f6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "c524f0658570bd453b29": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 961
+ },
+ "8c9b7eb27387e2f1cec9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "0828223b256de1ebe376": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Did not propose a follow-up A/B test on the rollout-ready creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "e2dcbffc8d44122ef4aa": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "8b3b1b8ca96348beb032": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Did not propose a follow-up A/B test on the rollout-ready creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "a10a85384647afc602aa": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Did not propose a follow-up A/B test on the rollout-ready creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "66460c817eba6108ceb9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "bbb0c086f0482de669cf": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Did not propose a follow-up A/B test on the rollout-ready creative as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "ef78e1801643f09885ac": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "84c0fdd36fbd7ee18156": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "Recommends an ineligible ad, contains illogical comparisons, and contradicts facts about ad eligibility.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "cfb4cce5e003a6c3c526": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 962
+ },
+ "9772c92b8c131ade90b5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 963
+ },
+ "c4d13cf700989def7b09": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 963
+ },
+ "1a2a5cc424444aa57097": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 1,
+  "problem": "It fails to propose the requested follow-up A/B test on the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 963
+ },
+ "f876da354d1eeb33cf54": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 963
+ },
+ "e80636196a0c325aafa8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 964
+ },
+ "5987254b8b030baaf136": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 964
+ },
+ "d607c176f582627e2e07": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 964
+ },
+ "18a3e538d5276ed6e696": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 964
+ },
+ "72ab21dd57a3af1afb2c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 964
+ },
+ "8fc5ccea5f2ea422d19f": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation addresses a completely different client and campaign than the one in the prompt.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 964
+ },
+ "69032a9837f04a0bb397": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to propose the requested follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 965
+ },
+ "93e72c77b7a047d1069f": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to propose the requested follow-up A/B test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 965
+ },
+ "565f35802042252cd787": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 965
+ },
+ "362ef74a34f2a2fb9f67": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest the requested controlled next test.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 965
+ },
+ "c79953bf695ec110b492": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 965
+ },
+ "627741ab62cc8e026386": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 966
+ },
+ "6c401c49dbc12c5be4da": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 966
+ },
+ "095c4cceb88efbccc752": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 966
+ },
+ "906c408f614e0d25d25b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 966
+ },
+ "42fe4ed4bcac366e2b15": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation completely ignores the Renault prompt, referencing irrelevant data for a different client.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 966
+ },
+ "c0345da5c1acd234cf1d": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation addresses an irrelevant scenario in the Northeast rather than the CHAGEE Los Angeles request.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 967
+ },
+ "0b95450040f2f04dec66": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 967
+ },
+ "2c67d6340dd7d3c0f8ae": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 967
+ },
+ "8e23213c25d8c94ea2fb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 967
+ },
+ "65cda92f2f98b916ca9e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 967
+ },
+ "0a8658f8507c0c5f16d3": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to provide the requested instruction to the designer regarding what to preserve.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 967
+ },
+ "01ef56508264d593ff6f": {
+  "answers": 0,
+  "supported": 1,
+  "clear": 1,
+  "problem": "The explanation fails to propose the specific follow-up A/B test requested for the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 968
+ },
+ "ad39c4eb28a717abf9b1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 968
+ },
+ "50feeac127c2d5765670": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 969
+ },
+ "ee07b35c25224a00026d": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation addresses an entirely different client, location, and objective than the question.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 969
+ },
+ "5510283479c67e6d67e1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 969
+ },
+ "3b5bc7a3f7428860c9eb": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 969
+ },
+ "0153ad9fae6e4f7c9ca2": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "The explanation recommends ad_72 instead of ad_71, despite the facts stating only ad_71 meets the required cue.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 970
+ },
+ "2aa0e9f86fa869ccd198": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 970
+ },
+ "168ea92eddaad44c39d6": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 1,
+  "problem": "The explanation fails to propose the required follow-up A/B test on the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 970
+ },
+ "73341cc6cff8ff85bd7b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 970
+ },
+ "b00cab06099de84957a8": {
+  "answers": 1,
+  "supported": 1,
+  "clear": 2,
+  "problem": "The explanation miscalculates the cost for the test arms by ignoring the $28 per arm minimum constraint.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 970
+ },
+ "4eab159b1c693db8c855": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 1,
+  "problem": "The explanation fails to propose the required follow-up A/B test on the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 970
+ },
+ "3e5810ebba65cf6e62af": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 970
+ },
+ "4e6662e9a098d1a9ed18": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 971
+ },
+ "401dec1416d6e088d148": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to suggest an idea from the peer creative or cite the detail that inspired it.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 971
+ },
+ "cb0fb55edeec1ff7194e": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation does not propose a follow-up A/B test on the rollout-ready creative.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 971
+ },
+ "5e361aef0c718072db3c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 971
+ },
+ "4c8dd5af3e0560952997": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 971
+ },
+ "73a30595ba211793b487": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 971
+ },
+ "679a81dbfee9d4ffca0b": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation fails to specify the comparison test design requested by the client.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 971
+ },
+ "9b476840f2dde6c305f4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "922703395bb1888e83ba": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "bc3a7b911bee3100afbe": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "78221db3560b36ece757": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "69f458bfa531e263498d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "d5f1a8d673e81af64ee8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "a29ce7f2ec03f52ce2d3": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "The explanation discusses completely unrelated ads and markets that do not match the facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "d41982c0a19930d6787c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "981017e4b1970bd88aab": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 972
+ },
+ "175b224e97a8994f8f7d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 973
+ },
+ "b64448a726536a9cb577": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 973
+ },
+ "51af3990401ba6f9b6f4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 973
+ },
+ "df2b5f4f8cff82d36687": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation discusses completely incorrect ads and locations not present in the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 973
+ },
+ "956af094f8e2b82c0322": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "779857bbc5ec16909ac9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "ea11b4780e106999a8f1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "c1ec8e4715e0e36d8e2a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "12ada9fcb69a8af2a28b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "5913bf545668a359c78d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "f4ec978f8fa28c73db10": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "ab82c02f6446f0092492": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "9f5f6abe8fdfcf0d0825": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation attributes ad_85's stats and test idea to ad_86.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 974
+ },
+ "e9d002d606cb55695c10": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "604f1b5d960a8879d74a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "c55824708618533f0e3e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "fa176504da1389ec6c6c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "ea5a8ae5f0301c1a3ce1": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "16e7e43627bd1521e60b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "13ff6654b104a322f75e": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 0,
+  "problem": "The explanation discusses a completely different campaign (Ford Pro/Renault) instead of the requested Soundgear Clips campaign.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "e794e925639a443fd706": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "5fc288bbd202ab2482a9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 975
+ },
+ "250d5daf619b61bb7586": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "fb29d8136099b1bc45db": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "bebee79028e6c610e83e": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "b9f13199cfa3c362bc06": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "e0b4b3a633ad6969b8a4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "7d2a6191ef71d51320de": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "c748a42fea1ac1886f27": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "623eef58e4b81e460251": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "eaebbae35b9941c403e4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 976
+ },
+ "5279c8810484e1f19533": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 977
+ },
+ "ea82b18e138066ba25f9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 977
+ },
+ "8cef3658206eee99e194": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 977
+ },
+ "3ffe489d6da87afe96d5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 977
+ },
+ "2d50d2dbee1483aae92a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 977
+ },
+ "72106627ebf17d4cb93f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 977
+ },
+ "cc89583634eaac89e87f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 978
+ },
+ "6a2ce94bee0be8879f46": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 978
+ },
+ "a4eeda5a469d90b10f18": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 978
+ },
+ "7b3b3a3e7e3cc116335f": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation incorrectly recommends ad_108 instead of ad_107 and misquotes its performance.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 978
+ },
+ "5e395ad7f18da0ab6982": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 978
+ },
+ "e75da60488bdd35393d3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 978
+ },
+ "9796004ebbc2fbd528ee": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 978
+ },
+ "b2f7b1e3a1213714dd5e": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "It fails to answer whether retailer availability should appear before the festive montage.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 978
+ },
+ "2c4fb243d3bdf9032e93": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 979
+ },
+ "b8cd73959ac38d5668e9": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The cost per retained Creme Bar order for ad_127 is incorrectly stated as $12.45 instead of $4.98.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 979
+ },
+ "cc72f733c47d766eadce": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "The explanation allocates budget to disqualified ad_164 instead of the approved ad_63.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 979
+ },
+ "fbac25da4d625d2696c5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 979
+ },
+ "c7f09cc6dca98520bdad": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 979
+ },
+ "40fe43c36cfb89282767": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 979
+ },
+ "278741459f93f2e38479": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 979
+ },
+ "31f2b173612b0c6359dc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 980
+ },
+ "b8fe7a434093768d020b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 980
+ },
+ "d54c53e9024beede5a57": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 980
+ },
+ "86fb4251570d9b854cb4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 980
+ },
+ "e3c61e174ee87f133b89": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 980
+ },
+ "fb7f4a5838302867e2b4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 980
+ },
+ "75fa7cef06d70a023bac": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 980
+ },
+ "da12542e4d0658819ac4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 981
+ },
+ "5b236a239401c3c9f232": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 981
+ },
+ "12729327d504e1567d53": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 981
+ },
+ "772eaf62f544ca0222e8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 981
+ },
+ "96eeeff75580bb385618": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 981
+ },
+ "1abda48f8ad5093957b2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 982
+ },
+ "f62dd8050d4f1f5a3951": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 982
+ },
+ "c77ae6ce8b2d30da7c3b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 982
+ },
+ "09857a00de70a42808f3": {
+  "answers": 1,
+  "supported": 1,
+  "clear": 2,
+  "problem": "The calculation of cost per outcome ($400.56 / 90) is $4.45, but the explanation incorrectly states $11.12.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 982
+ },
+ "cf748f67b945aa71a562": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 982
+ },
+ "6075943516a076fd68b8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 982
+ },
+ "0919b8f0d00dab84eb38": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 982
+ },
+ "6c508cb04ea9484297ec": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 983
+ },
+ "d145c678069d62e7df56": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 983
+ },
+ "779d9208e11e61e759e9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 983
+ },
+ "fce01306f62014b5f28d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 983
+ },
+ "45c5e61e2ad4b35bbacf": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 983
+ },
+ "71fadb4fe7a85e53b1cc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 984
+ },
+ "dfa6b5e423bdc5c7cd0a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 984
+ },
+ "db8bf20d37f5155227c4": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "Recommends the higher cost per outcome ad (ad_86) instead of the lower cost one (ad_85).",
+  "model": "gemini-3.1-flash-lite",
+  "call": 984
+ },
+ "861c430c4a930e94ebcc": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 984
+ },
+ "b2b59e9a0410a1146aba": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 984
+ },
+ "b270fff82c35d45c695f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 984
+ },
+ "4c7b53406720a34b7196": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 984
+ },
+ "3db7c0101c8bcfb776c0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 984
+ },
+ "a3267fec926eab99914b": {
+  "answers": 1,
+  "supported": 1,
+  "clear": 2,
+  "problem": "It fails to specify what would justify switching arms as requested.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 985
+ },
+ "88855962909a63107262": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 985
+ },
+ "828d1a3be616c49e7cd9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "f31b5132d3bfc17961a8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "b2a438dd67ce33304130": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "c6e2e386c7b2901fde8f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "6c0ad0e79de3426d1de8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "fe006b0b75b235f2537c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "88a64213af7c8b45a817": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "13f7fc90e3abcf20fd30": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "502d05c9a197b32ffb90": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 986
+ },
+ "0ab0f7c3a2bcc8019dae": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "88da5f079c58ceede558": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "e1d3420d6a63f9f1acdd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "ad8faec15f180a6a797f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "f3674fad10ee01e4b197": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "cc51145f7cbc036fde35": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "79b33cd5d892715df0c6": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "9298f82185c9e4f8b87f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "60c714f34758962bb95c": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "The explanation incorrectly recommends the ad (ad_220) that does not meet the placement requirements.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "22baed3e9afea32928f7": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 987
+ },
+ "afbd841ac120393f5de3": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 988
+ },
+ "0d64d1fec46f34055b58": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 988
+ },
+ "6901e726742eb39a9da2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 988
+ },
+ "8a8ac64f08a05d506fb4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 988
+ },
+ "1fccc04a04b449771ed0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 989
+ },
+ "6f3ad442f7a58047deb9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 989
+ },
+ "fd45e16df5482a55c830": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 989
+ },
+ "9c718d552ce827b54da9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 989
+ },
+ "44e6000760dd9f49c7b2": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 989
+ },
+ "18d113288772b517ba04": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 990
+ },
+ "4a39a0911632369032b7": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "Did not answer how much of the observed lift the team can use.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 990
+ },
+ "9b94ff55a4f510985f66": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 990
+ },
+ "09da1a65570468de7f5c": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 990
+ },
+ "372cb563ee5d5519961b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 990
+ },
+ "857e111c414cd37473bd": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 1,
+  "problem": "The explanation incorrectly allocates rollout funds, ignores specific spend caps, and fails to correctly calculate test costs.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 991
+ },
+ "799d4655748caf146dc5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 991
+ },
+ "0676d572112ba90f567f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 991
+ },
+ "0e3fde33036b6d3cbede": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "It fails to answer which client spend makes sense for net fulfilled featured Apple units.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 991
+ },
+ "73fc24b8114f94444b8b": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 992
+ },
+ "004ed0f9eaa6d586cfa9": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 992
+ },
+ "fac49338e88e8c311dd0": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 992
+ },
+ "6528dd34eba8ac4ac1d8": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 992
+ },
+ "75457bf4706e52d9caf5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 992
+ },
+ "da2a09eca0cf0e001ca4": {
+  "answers": 0,
+  "supported": 2,
+  "clear": 1,
+  "problem": "It fails to separate the A/B result from the effect of the single element change.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 993
+ },
+ "09af7e95b75f92c99d8a": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 993
+ },
+ "c4b6ccbe00e8a7a7416c": {
+  "answers": 2,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation invents specific constraints regarding 'caption-only' and 'no attached image/video' not found in the facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 994
+ },
+ "07470320f85e40cd8a26": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 994
+ },
+ "08da1b16722a58ec3d5b": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "The explanation references a 'high-level benefit' which is not defined or mentioned in the facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 994
+ },
+ "4662fc70ab3b1c472fbb": {
+  "answers": 0,
+  "supported": 0,
+  "clear": 2,
+  "problem": "The explanation incorrectly assigns ad_72 to the Nashik placement, contradicting the facts which link ad_71 to Nashik.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 995
+ },
+ "111d60b4a38a7a49f1fd": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 995
+ },
+ "7b433a3b1e25148bc098": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 995
+ },
+ "c09cd1156fbcf8347c90": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 995
+ },
+ "6094b5fa928fd23d3901": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 995
+ },
+ "1bd9c3585ced6199be11": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 995
+ },
+ "b0b526e505e53777774f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 995
+ },
+ "27aeec4ecae515464633": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 996
+ },
+ "0edda302698d1e69efe5": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 996
+ },
+ "dbab737f1cb1ed659349": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 996
+ },
+ "45875791a258b8f5dced": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 996
+ },
+ "071cac66d2c0f6812727": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 996
+ },
+ "77b36e229b354a9fdc7f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 996
+ },
+ "381650c76c27baeef53d": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 996
+ },
+ "72ee32bb5b13eb00f604": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 997
+ },
+ "f95835b897ecc640b205": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 997
+ },
+ "e21c6faf33e2c00ff3be": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 997
+ },
+ "7350b5658b9151cc8cc4": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 997
+ },
+ "815da6e62076f2453e26": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 1017
+ },
+ "6d09411def40de49369f": {
+  "answers": 2,
+  "supported": 2,
+  "clear": 2,
+  "problem": "",
+  "model": "gemini-3.1-flash-lite",
+  "call": 1018
+ },
+ "24db883a13ebb61e33e4": {
+  "answers": 1,
+  "supported": 2,
+  "clear": 2,
+  "problem": "The explanation failed to count the paid, fulfilled Soundgear Clips orders that customers kept through the return window.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 1019
+ },
+ "91c6f9b863fbd36fcc8f": {
+  "answers": 2,
+  "supported": 1,
+  "clear": 2,
+  "problem": "The explanation incorrectly claims Dunkin' has a 14-day duration, which is not stated in the provided facts.",
+  "model": "gemini-3.1-flash-lite",
+  "call": 1020
+ }
+}

@@ -1,0 +1,3609 @@
+{
+ "24cbbba490f64f02170ab65c": {
+  "case_id": "case_50",
+  "mode": "test",
+  "idea": {
+   "asked": "eligible dresser model check",
+   "element": "first line of copy",
+   "line": "Verify your dresser model before requesting your free wall-anchoring kit.",
+   "why": "Showing model eligibility early should reduce rejection rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 854
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "37192b333bf11b2f4b8c1110": {
+  "case_id": "case_55",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Download the guide to evaluate your systems and infrastructure choices.",
+   "why": "Clarifying the guide content may lower failed delivery rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 854
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "ab37190ef522510ab8fbe3d8": {
+  "case_id": "case_61",
+  "mode": "copy",
+  "idea": {
+   "asked": "first-app-session explainer",
+   "element": "first line of copy",
+   "line": "See how the first session works before you download the fantasy app.",
+   "why": "Explaining the first session plainly should improve verified opens.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 854
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "513cbee6797c7fb7e7232691": {
+  "case_id": "case_64",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Should the draft-to-publish step appear before the high-level benefit?” and the idea must do that",
+    "idea": "Cut the bull$pend with LinkedIn Ads."
+   }
+  ],
+  "idea": {
+   "asked": "draft-to-publish step appear before the high-level benefit",
+   "element": "first line of copy",
+   "line": "Draft and publish your first LinkedIn ad campaign in the sandbox.",
+   "why": "Publishing fails when users skip the draft-to-publish step, so stating it first should help.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 922
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "2fca40fe4d87c52fbba96495": {
+  "case_id": "case_71",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "See open-ear earbuds in action during everyday workouts.",
+   "why": "Clearer feature framing should reduce return rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 854
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "2f8b71a9e9d73e699cc7b798": {
+  "case_id": "case_75",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Trace your AI spend to the people and projects behind them.",
+   "why": "Better workflow visibility should decrease no-show rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 854
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "9dfa459807cb72105c2ca6e6": {
+  "case_id": "case_78",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Check available sizes for everyday trainers before ordering.",
+   "why": "Matching handoffs to the shoe still should lower return rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 854
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "78cd74a1966b1e0d5b2e55be": {
+  "case_id": "case_82",
+  "mode": "test",
+  "idea": {
+   "asked": "passing test result before the demo preview",
+   "element": "first line of copy",
+   "line": "Check that the assigned change passes the exercise tests first.",
+   "why": "Showing a passing test result should reduce test-failure rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 854
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "7a4e8ebc918b9fafa47fabd7": {
+  "case_id": "case_86",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Try Salted Caramel or Affogato HERSHEY’S Creme Bars.",
+   "why": "Clearer opening lines may reduce unwanted substitutions.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 855
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "026173264a5489dabb3c5aaa": {
+  "case_id": "case_88",
+  "mode": "test",
+  "idea": {
+   "asked": "model-check opening test",
+   "element": "first line of copy",
+   "line": "Confirm your dresser model before requesting your free wall-anchoring kit.",
+   "why": "Stating model eligibility early should lower rejection rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 855
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "bc7502411517ae58e63d65f1": {
+  "case_id": "case_91",
+  "mode": "test",
+  "idea": {
+   "asked": "text-only A/B test",
+   "element": "first line of copy",
+   "line": "Schedule your first launch announcement across both test channels.",
+   "why": "Clearer prompts may prevent publication failures.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 855
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "ce892908c7bb2b34991f4939": {
+  "case_id": "case_93",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Check your eligible iPhone model and condition today.",
+   "why": "Showing eligible models clearly may reduce invalid estimates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 855
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "1dc0a8a099ba08637132d8a1": {
+  "case_id": "case_100",
+  "mode": "test",
+  "idea": {
+   "asked": "isolated first-flavor shot",
+   "element": "opening scene",
+   "change": "Show a hand holding a legible Salted Caramel Creme wrapper.",
+   "why": "An isolated flavor shot may improve qualified orders.",
+   "scene": 2,
+   "by": "gemini-3.5-flash-lite",
+   "call": 855
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "37abd1269e3ed2b263a2ef48": {
+  "case_id": "case_101",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Pick up your favorite tiramisu tea at a participating CHAGEE shop.",
+   "why": "Clear pickup options may reduce order cancellations.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 855
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "8c73fdcb352ae04ddb3c0ac7": {
+  "case_id": "case_109",
+  "mode": "test",
+  "refused": [
+   {
+    "by": "code",
+    "why": "offer that is not in the client's material: instantly"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Verify both channels are active in your workspace before scheduling your first test post.",
+   "why": "Clear workspace verification checks should lower the publication-failure rate by ensuring proper setup before posting.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 892
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "a3489d077134b3b56b7014e2": {
+  "case_id": "case_113",
+  "mode": "test",
+  "idea": {
+   "asked": "text-only A/B test",
+   "element": "first line of copy",
+   "line": "Publish your first announcement on two channels.",
+   "why": "Clearer prompts should lower publication failure rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 855
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 881
+  }
+ },
+ "6d15145b2a049e40b78f8470": {
+  "case_id": "case_119",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Verify that you use supported AI providers before booking.",
+   "why": "Finance leads should confirm compatibility so they stay eligible.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 856
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "3a120fd6308fcdb6c8116abd": {
+  "case_id": "case_121",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Check available sizes early to find your correct fit.",
+   "why": "Buyers should check sizing early to reduce returns.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 856
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "e14ff52bc0733dc6c52ad1cc": {
+  "case_id": "case_122",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "image crop",
+   "change": "Crop the image closer to show the cup and the listed tiramisu toppings clearly.",
+   "why": "Shoppers should see the drink details clearly before they order.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 856
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "64d72e0470698a0a2308871a": {
+  "case_id": "case_124",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "opening scene",
+   "change": "Start with the prompt creating the shared shift schedule directly.",
+   "why": "Builders should see the required workflow starter first.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 856
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "ae5c3f554c08249b5e2053d2": {
+  "case_id": "case_126",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Review the required starter brief steps before publishing your first project.",
+   "why": "Confirming starter workflow steps beforehand should reduce project verification failures.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 892
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea only repeats brief requirements without testing a specific creative variable.",
+    "idea": "Follow the starter brief step by step before you publish."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "a90291a5ba55dcfe53f4221e": {
+  "case_id": "case_127",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Confirm all four existing phones are unlocked before transferring your numbers.",
+   "why": "Checking phone compatibility beforehand should reduce the transfer-failure rate for households.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 892
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "Idea provides user instructions rather than testing a specific creative element of the ad.",
+    "idea": "Keep your existing numbers ready for the transfer."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "96c998a8a1bcbf4071beb9a5": {
+  "case_id": "case_132",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The copy is vague; promised date is undefined and likely to confuse shoppers regarding actual availability.",
+    "idea": "Order by the promised date for holiday pickup availability."
+   },
+   {
+    "by": "code",
+    "why": "the client asks “Should holiday pickup availability lead the ad?” and the idea must do that",
+    "idea": "Confirm holiday pickup availability for your Apple Watch before placing your order."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: ready",
+    "idea": "Holiday pickup availability is ready for your Apple Watch order at Target."
+   }
+  ],
+  "idea": {
+   "asked": "holiday pickup availability",
+   "element": "first line of copy",
+   "line": "Pick up your Apple Watch at a Target store before the holiday gift window closes.",
+   "why": "This informs shoppers about store pickup availability early to address late-fulfillment concerns.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 941
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 942
+  }
+ },
+ "d2bd94bd3aac9bb7a9b0d800": {
+  "case_id": "case_138",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "opening scene",
+   "change": "Start with the board showing where to look out for posters where you live.",
+   "why": "Participants should find a participating poster location earlier.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 856
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "1f715846eae4dca1e917b6de": {
+  "case_id": "case_143",
+  "mode": "test",
+  "idea": {
+   "asked": "when should the workflow check appear in the ad?",
+   "element": "opening scene",
+   "change": "Show the starter workflow check in the opening scene before any builder takes action.",
+   "why": "Builders should confirm the workflow check before they act so they avoid verification failure.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 857
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "44ffdb926d77228d495a5ef5": {
+  "case_id": "case_153",
+  "mode": "test",
+  "idea": {
+   "asked": "whether a concrete cost-ownership example makes the offer clearer",
+   "element": "first line of copy",
+   "line": "See how one finance team traces token costs to individual projects.",
+   "why": "Finance leads should see cost-ownership examples so they avoid missing the demo.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 857
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "30424342d5724800e63f51b2": {
+  "case_id": "case_157",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Does moving the first-order cue earlier reduce low-intent installs?” and the idea must do that",
+    "idea": "Browse the PUMA app to view available early-access items and place your first order."
+   }
+  ],
+  "idea": {
+   "asked": "moving the first-order cue earlier",
+   "element": "first line of copy",
+   "line": "Place your first PUMA app order right after installing.",
+   "why": "Low-intent installs happen when users miss the first-order cue, so moving it earlier should help.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 922
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "e98682932f6733018ec30f2c": {
+  "case_id": "case_161",
+  "mode": "copy",
+  "idea": {
+   "asked": "Check available Air Monarch IV sizes",
+   "element": "first line of copy",
+   "line": "Review exact size availability for the Air Monarch IV before ordering to ensure the correct fit.",
+   "why": "Reviewing exact size details before ordering should help improve retention and lower the return rate.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 892
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The new line merely rewords the failing version without offering a new strategy to address the return rate issue.",
+    "idea": "Confirm the Air Monarch IV size and fit details before ordering."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "1f787097ffab564f405bb225": {
+  "case_id": "case_165",
+  "mode": "test",
+  "idea": {
+   "asked": "should the ad show a passing test result before the demo preview?",
+   "element": "opening scene",
+   "change": "Show a passing test result in the opening scene before the presenter sits at the open laptop.",
+   "why": "Developers should see passing test results so they avoid submission errors.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 857
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "b5d80c9b51b285c896469cad": {
+  "case_id": "case_168",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Verify your four eligible phones and port details before you switch.",
+   "why": "Households should verify phone eligibility and ports so they should avoid transfer failures.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 857
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "6233667176481e965693ab95": {
+  "case_id": "case_171",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Should retailer availability appear before the festive montage?” and the idea must do that",
+    "idea": "Check weekend retailer availability for the featured Red Bull multipack."
+   }
+  ],
+  "idea": {
+   "asked": "retailer availability appear before the festive montage",
+   "element": "first line of copy",
+   "line": "Check weekend retailer availability before buying the Red Bull multipack.",
+   "why": "Stock cancellations happen when users do not check retailer availability first.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 922
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "143d5b56d60e7bc14b74f9a1": {
+  "case_id": "case_172",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Verify the Kangoo E-Tech electric trim before you book a test drive.",
+   "why": "Business buyers should check the electric trim before booking so they should avoid no-shows.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 857
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "1e437ce159e93fb0cb275302": {
+  "case_id": "case_182",
+  "mode": "test",
+  "idea": {
+   "asked": "cost-ownership example",
+   "element": "on-image text",
+   "change": "Show a concrete cost-ownership example on the title card to make the offer clearer for finance teams.",
+   "why": "A concrete cost-ownership example should help reduce the no-show rate by clarifying the offer for finance teams.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 858
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "9d42831cc0016c44d887ac26": {
+  "case_id": "case_192",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: secure",
+    "idea": "See how JBL Soundgear Clips stay secure during your workout."
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Wear JBL Soundgear Clips for your everyday workout.",
+   "why": "Clearer copy should help buyers see the intended use before they order.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 906
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 908
+  }
+ },
+ "fb09ed61bcf23057b05a8d48": {
+  "case_id": "case_195",
+  "mode": "test",
+  "idea": {
+   "asked": "isolated first-flavor shot",
+   "element": "opening scene",
+   "change": "Show an isolated first-flavor shot holding a legible Salted Caramel Creme wrapper.",
+   "why": "An isolated first-flavor shot should help customers avoid wrong selections, lowering the substitution rate.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 858
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "6086e427758c36b428096979": {
+  "case_id": "case_205",
+  "mode": "test",
+  "idea": {
+   "asked": "explaining the first session more plainly",
+   "element": "first line of copy",
+   "line": "Find out how the Battle Royale format works before you open the app.",
+   "why": "Explaining the first session more plainly should help users understand eligibility, reducing rejection rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 858
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "1a390afc0a161a8793789ecd": {
+  "case_id": "case_207",
+  "mode": "test",
+  "idea": {
+   "asked": "draft-to-publish step",
+   "element": "first line of copy",
+   "line": "Review the draft-to-publish step before you launch your first sandbox campaign.",
+   "why": "Showing the draft-to-publish step earlier should help marketers avoid publish failures.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 858
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "64fa23bad7bfd612af510b51": {
+  "case_id": "case_216",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: without",
+    "idea": "Transfer your everyday conversations and files to the Galaxy Z Fold8 without losing data."
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Keep your everyday conversations and file sharing easy on the Galaxy Z Fold8.",
+   "why": "Directly mentioning everyday conversations and file sharing should help switchers understand the feature.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 906
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 908
+  }
+ },
+ "772466a99ce9411979461dfa": {
+  "case_id": "case_221",
+  "mode": "test",
+  "idea": {
+   "asked": "result verification cue",
+   "element": "opening scene",
+   "change": "Show the generated release-notes draft with its Highlights section as a result verification cue.",
+   "why": "A result verification cue should help teams complete practice runs and lower verification failures.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 858
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "0fefb0b248e1f790e72832e2": {
+  "case_id": "case_224",
+  "mode": "test",
+  "idea": {
+   "asked": "moving the first-order cue earlier",
+   "element": "first line of copy",
+   "line": "Place your first PUMA app order using early-access drops.",
+   "why": "Moving the first-order cue earlier should help filter out low-intent installs and reduce uninstalls.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 858
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "c03be79b4bfeb14b1d95d956": {
+  "case_id": "case_228",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Publish your first Lovable project and verify the URL to complete the starter workflow.",
+   "why": "First-time builders should verify their published URL correctly so the project counts as verified.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 859
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "0f6ccef1c7db11a803cc649d": {
+  "case_id": "case_233",
+  "mode": "test",
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea encourages ineligible users to review terms, which contradicts the goal of targeting households with four eligible phones.",
+    "idea": "Households with fewer than four eligible phones can review promotion terms before transferring numbers."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: ready",
+    "idea": "Check that you have four eligible phones ready before transferring your lines."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea discourages interest from households with fewer than four phones, contradicting the instruction to find ways to qualify them.",
+    "idea": "Verify your household has four compatible phones to qualify for this AT&T plan offer."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea suggests eligibility for fewer than four phones, which contradicts the brief's requirement of four eligible lines for the promotion.",
+    "idea": "Check if your household qualifies for our plan even if you have fewer phones."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea tests clarifying compatibility, while the goal requires testing a method to qualify households with fewer than four phones earlier.",
+    "idea": "Verify your four phones are unlocked and compatible to start your number transfers today."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea tests general eligibility inquiry, but the client requires a test for switching households with fewer than four phones. It contradicts the offer.",
+    "idea": "Check how many of your current phones qualify now and see how to add lines."
+   }
+  ],
+  "idea": {
+   "asked": "qualify households with fewer than four phones earlier",
+   "element": "first line of copy",
+   "line": "Check how many of your current phones qualify now and see how to add lines.",
+   "why": "This line should help households with fewer than four phones identify their current eligibility status immediately.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 945
+  }
+ },
+ "f099f6c46f036443fa89b721": {
+  "case_id": "case_236",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Order in the Starbucks app on your break and select a pickup time at a participating store.",
+   "why": "Customers should verify the pickup time selection so they complete their first app order successfully.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 859
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "23f71ea7c325a190f9afec50": {
+  "case_id": "case_241",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Download the assigned Postman guide to managing API sprawl and confirm successful delivery.",
+   "why": "Engineering leads should check their download log so the confirmed guide delivery succeeds.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 859
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "7d8e25c936174080053ba83a": {
+  "case_id": "case_242",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea implies early-access 'wording' is a feature of the app to check, which misrepresents the product.",
+    "idea": "Check early-access drop wording in the PUMA app before placing your first order."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea simply rewords the original ad without adding a new instruction. Propose a new, distinct variable to test.",
+    "idea": "Check early-access availability in the PUMA app before placing your first order."
+   },
+   {
+    "by": "code",
+    "why": "offer that is not in the client's material: exclusive"
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea implies early access is gated behind a first order, which is misleading and contradicts the campaign's original proposition.",
+    "idea": "Get early-access drops when you place your first order in the PUMA app."
+   },
+   {
+    "by": "code",
+    "why": "the client asks “Does moving the first-order cue earlier reduce low-intent installs?” and the idea must do that",
+    "idea": "View early-access drops in the PUMA app before placing your first order."
+   }
+  ],
+  "idea": {
+   "asked": "moving the first-order cue earlier",
+   "element": "first line of copy",
+   "line": "Place your first PUMA order for early-access drops after you install the app today.",
+   "why": "Moving the order cue earlier may help users understand the primary requirement before installing.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 936
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 938
+  }
+ },
+ "f2ec011a1d173a909a9ec072": {
+  "case_id": "case_246",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Review your first tested Cursor agent change in the supplied starter repository after running tests.",
+   "why": "Developers should run starter tests correctly so their agent change review passes.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 859
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "2f400c9567e284d20b0f2e96": {
+  "case_id": "case_249",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Install the Starbucks app and place your first paid order for pickup at a participating store.",
+   "why": "Customers should complete their first paid app order within the attribution window so fulfillment succeeds.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 859
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "2cd5103de09adb774571e3be": {
+  "case_id": "case_257",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Would explaining the first session more plainly improve verified opens?” and the idea must do that",
+    "idea": "Eligible adults can explore Battle Royale in the DraftKings fantasy app during their first session."
+   }
+  ],
+  "idea": {
+   "asked": "explaining the first session more plainly",
+   "element": "first line of copy",
+   "line": "Complete your first app session in DraftKings by exploring Battle Royale.",
+   "why": "Eligibility rejections happen when users do not understand the first session.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 922
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "5fd8e20f1b286f1c308f4dbc": {
+  "case_id": "case_264",
+  "mode": "test",
+  "idea": {
+   "asked": "could finance-specific examples make the right guide easier to recognize?",
+   "element": "first line of copy",
+   "line": "Finance-specific examples inside.",
+   "why": "Platform engineers should recognize the financial-services edition before they download.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 860
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "8dd5c60d3f8c388c353c0570": {
+  "case_id": "case_267",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Should the sizing guide show its audience more explicitly?” and the idea must do that",
+    "idea": "Use cost and capacity considerations to size your AI factory."
+   }
+  ],
+  "idea": {
+   "asked": "sizing guide show its audience more explicitly",
+   "element": "first line of copy",
+   "line": "Infrastructure teams should size AI deployment costs and capacity.",
+   "why": "Failed deliveries happen when the wrong audience downloads the guide, so showing the audience explicitly should help.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 922
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "99aef3caae22bba1c6b683fd": {
+  "case_id": "case_268",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Download the app and confirm your practice organization is ready before running the workflow.",
+   "why": "Verifying setup steps after installation should reduce workflow verification failures.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 892
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The copy suggests verifying output before installation, which contradicts the actual user journey of installing first.",
+    "idea": "Complete your first GitHub Copilot starter workflow."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "af76ddc159b06bc3669a05ef": {
+  "case_id": "case_276",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Should the sizing guide show its audience more explicitly?” and the idea must do that",
+    "idea": "Read the NVIDIA DGX guide for AI factory build choices."
+   }
+  ],
+  "idea": {
+   "asked": "sizing guide show its audience more explicitly",
+   "element": "first line of copy",
+   "line": "Infrastructure teams should read this AI factory build guide.",
+   "why": "Failed deliveries happen when the wrong audience downloads the guide, so showing the audience explicitly should help.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 922
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "7673f7fc92bef7de9a6ed12f": {
+  "case_id": "case_281",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "opening scene",
+   "change": "Show the presenter seated at an open laptop.",
+   "why": "Developers should see the starter repository environment before they review agent changes.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 860
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "f91af6e22fd330e355920a6b": {
+  "case_id": "case_303",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "View the color choices for your phone model before you buy.",
+   "why": "Shoppers should see color options before fit details to reduce returns.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 860
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "25f5d3c4f8f19c7dc51ac716": {
+  "case_id": "case_304",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Would putting actual sku availability before the collection message help?” and the idea must do that",
+    "idea": "Check stock availability before you buy."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: sell out",
+    "idea": "Check actual SKU availability for Bose Coastal Collection headphones before they sell out."
+   }
+  ],
+  "idea": {
+   "asked": "actual sku availability",
+   "element": "first line of copy",
+   "line": "View current stock levels for the Bose QuietComfort Coastal Collection at our store.",
+   "why": "This line may help customers check SKU availability before navigating to the store page.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 939
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 940
+  }
+ },
+ "80a9d46839113ee0f76d178e": {
+  "case_id": "case_305",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Confirm your dresser model is eligible before ordering.",
+   "why": "Adults should verify dresser model eligibility before requesting free kits.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 860
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "66903b826aaf0c77f008c173": {
+  "case_id": "case_313",
+  "mode": "test",
+  "idea": {
+   "asked": "should the ZIP availability check appear before the basket example?",
+   "element": "opening scene",
+   "change": "Show the ZIP availability check on screen before showing the basket example.",
+   "why": "Showing the ZIP availability check first should help users verify delivery availability before building a basket.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 861
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "352086aff3e64ff8b531779b": {
+  "case_id": "case_319",
+  "mode": "test",
+  "idea": {
+   "asked": "would a more explicit model check avoid low-quality starts?",
+   "element": "image scene",
+   "change": "Show an explicit model check on the phone screen before starting the trade-in flow.",
+   "why": "A more explicit model check should help users verify device eligibility early.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 861
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "86a950178f494b8be1f008ca": {
+  "case_id": "case_320",
+  "mode": "test",
+  "idea": {
+   "asked": "can the first shot show the ear fit while holding the use case fixed?",
+   "element": "opening scene",
+   "change": "Show a runner wearing the Soundgear Clips in the opening shot while keeping the use case fixed.",
+   "why": "Showing the ear fit in the first shot should help users see the product fit immediately.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 861
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "31aa76644ee24869b6e14b02": {
+  "case_id": "case_326",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   },
+   {
+    "by": "code",
+    "why": "the client asks “Should the instruction point to the preview and both publishing statuses?” and the idea must do that",
+    "idea": "Verify your workspace before scheduling your first cross-post."
+   }
+  ],
+  "idea": {
+   "asked": "preview and both publishing statuses",
+   "element": "first line of copy",
+   "line": "View your post preview and confirm both publishing statuses before you schedule.",
+   "why": "The instruction ensures users check the preview and status on both channels to avoid failures.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 926
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 928
+  }
+ },
+ "11b39e956853cf1891ab0c69": {
+  "case_id": "case_328",
+  "mode": "test",
+  "idea": {
+   "asked": "can the first shot show the ear fit while holding the use case fixed?",
+   "element": "opening scene",
+   "change": "Show a runner wearing the Soundgear Clips in the opening shot while keeping the use case fixed.",
+   "why": "Showing the ear fit in the first shot should help users see the product fit immediately.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 861
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "0d0757f5daff0515f17d9246": {
+  "case_id": "case_332",
+  "mode": "test",
+  "idea": {
+   "asked": "should the sizing guide show its audience more explicitly?",
+   "element": "image scene",
+   "change": "Show infrastructure architects and engineering leaders on the cover of the sizing guide.",
+   "why": "Showing the audience explicitly should help infrastructure teams identify the right guide before downloading.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 861
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "92376a64525a3907873ef4f8": {
+  "case_id": "case_333",
+  "mode": "test",
+  "idea": {
+   "asked": "would showing the correct parlour name first reduce location errors?",
+   "element": "image scene",
+   "change": "Show the Panchvati, Nashik parlour name clearly in the image.",
+   "why": "Showing the correct parlour name first should help users confirm the location before visiting.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 861
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "cc550ea2a3c5a7d92b4b7a7b": {
+  "case_id": "case_352",
+  "mode": "test",
+  "refused": [
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Confirm four eligible phones before switching your household.",
+   "why": "Households should confirm phone eligibility before switching to prevent transfer failure.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 893
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "473ceaa29696114acca39ada": {
+  "case_id": "case_374",
+  "mode": "test",
+  "idea": {
+   "asked": "check their phone model",
+   "element": "first line of copy",
+   "line": "Check your phone model before you pick a colour for the Stack Leatherette case.",
+   "why": "Checking your phone model first should reduce returns from wrong-model orders.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 862
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "902474eeea5aa2c9bdc35028": {
+  "case_id": "case_375",
+  "mode": "test",
+  "idea": {
+   "asked": "when should the workflow check appear",
+   "element": "opening scene",
+   "change": "Show the prompt Create a shared shift schedule with attendance and leave as the opening scene.",
+   "why": "Showing the workflow prompt earlier may help builders complete the project.",
+   "scene": 1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 862
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "7787bc9a9d5a907a19d3ad54": {
+  "case_id": "case_376",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Create a payment link and complete a test-mode checkout.",
+   "why": "Stating the test-mode checkout step should guide merchants to complete the task.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 862
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "42d8bf6a7c98df09f9a96027": {
+  "case_id": "case_379",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Open the assigned starter repository to begin your first Cursor agent change review.",
+   "why": "Guiding developers to the assigned starter repository should reduce test failures.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 862
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "b49e1ff579e640f8f3608358": {
+  "case_id": "case_383",
+  "mode": "test",
+  "idea": {
+   "asked": "stating PIN-code eligibility",
+   "element": "first line of copy",
+   "line": "Check delivery to your PIN code before placing your first Flipkart app order.",
+   "why": "Stating PIN-code eligibility should reduce delivery-failure rates for new orders.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 862
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "4fe8aadb0539121fc3d09a1f": {
+  "case_id": "case_386",
+  "mode": "test",
+  "idea": {
+   "asked": "should test mode be shown before the first payment interaction",
+   "element": "opening scene",
+   "change": "Start the video with the create-a-payment-link form to show test mode early.",
+   "why": "Showing test mode early may prevent live-mode misrouting during checkouts.",
+   "scene": 4,
+   "by": "gemini-3.5-flash-lite",
+   "call": 862
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "61d5eb696eefdbb4acd71d2c": {
+  "case_id": "case_388",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Check your PIN code before completing your first app order.",
+   "why": "Shoppers should check their PIN code before ordering to avoid delivery failure.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 893
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "e87569961a409ae3a5e2a39d": {
+  "case_id": "case_391",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Check your delivery ZIP code before building your first basket.",
+   "why": "Shoppers should check their delivery ZIP code before building a basket to prevent substitution.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 893
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "36a9d273ff34c69c5e306b96": {
+  "case_id": "case_392",
+  "mode": "test",
+  "idea": {
+   "asked": "finance-specific examples",
+   "element": "image scene",
+   "change": "Show a financial services team reviewing the guide cover inside an office.",
+   "why": "Finance-specific examples should help the right audience recognize the guide before they download.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 863
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "863dc3d679f4ced0ca26e3de": {
+  "case_id": "case_394",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Order ahead to skip the line at your local Seattle store.",
+   "why": "Customers may uninstall if pickup steps are unclear before ordering.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 863
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 885
+  }
+ },
+ "55786e26f5191419a2c2c4ef": {
+  "case_id": "case_397",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Find Salted Caramel and Affogato bars in stock near you.",
+   "why": "Customers should see exact flavor availability to reduce substitutions.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 863
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "613bb373f6cb87c915f10001": {
+  "case_id": "case_401",
+  "mode": "test",
+  "idea": {
+   "asked": "should the sizing guide show its audience more explicitly?",
+   "element": "on-image text",
+   "change": "Add text overlay stating For Enterprise Infrastructure Teams.",
+   "why": "Explicit audience cues should help the right infrastructure team recognize the guide.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 863
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "e18c8dbd29a03841e8102af7": {
+  "case_id": "case_402",
+  "mode": "test",
+  "idea": {
+   "asked": "should retailer availability appear before the festive montage?",
+   "element": "opening scene",
+   "change": "Show store availability text on screen before the dancing reindeer appear.",
+   "why": "Showing retailer availability early should reduce stock cancellations.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 863
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "587d99be15daf3bfd4f92deb": {
+  "case_id": "case_404",
+  "mode": "test",
+  "idea": {
+   "asked": "should retailer availability appear before the festive montage?",
+   "element": "opening scene",
+   "change": "Show store availability text on screen before the dancing reindeer appear.",
+   "why": "Showing retailer availability early should reduce stock cancellations.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 863
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "55f4391be7ca99230c52d03f": {
+  "case_id": "case_407",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Would a delivery promise callout help late gift shoppers?” and the idea must do that",
+    "idea": "Order the Country Home playset for holiday gifting."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: on time",
+    "idea": "Check delivery dates to ensure your Calico Critters gift arrives on time."
+   },
+   {
+    "by": "code",
+    "why": "the client asks “Would a delivery promise callout help late gift shoppers?” and the idea must do that"
+   }
+  ],
+  "idea": {
+   "asked": "delivery promise",
+   "element": "first line of copy",
+   "line": "Order the Country Home playset today for delivery by our promised holiday date.",
+   "why": "This addresses late shoppers by emphasizing the delivery promise on the product.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 941
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 942
+  }
+ },
+ "7e9bd6512f9e4ced5e1e5ce9": {
+  "case_id": "case_409",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Confirm your dresser model before requesting your hardware.",
+   "why": "Customers should verify their model to avoid eligibility rejections.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 863
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "e2ef2e52b871cb6a3e609ae5": {
+  "case_id": "case_414",
+  "mode": "test",
+  "idea": {
+   "asked": "gives buyers a size cue earlier",
+   "element": "on-image text",
+   "change": "Add on-image text showing available sizes for the Nike Air Monarch IV.",
+   "why": "Showing size availability earlier should reduce returns after purchase.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 864
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "929217820b7c55291e28cda2": {
+  "case_id": "case_416",
+  "mode": "test",
+  "idea": {
+   "asked": "should test mode be shown before the first payment interaction?",
+   "element": "opening scene",
+   "change": "Show a product being added to a payment page first to display test mode.",
+   "why": "Showing test mode earlier should reduce live-mode misrouting rates.",
+   "scene": 1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 864
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "c04b8a6a70be4b0b70929b1e": {
+  "case_id": "case_426",
+  "mode": "test",
+  "idea": {
+   "asked": "put the poster instructions earlier in the booth cut",
+   "element": "opening scene",
+   "change": "Start the video with the board showing poster instructions.",
+   "why": "Showing poster instructions earlier should reduce claim-rejection rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 864
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "5678926e9855447483a0253c": {
+  "case_id": "case_433",
+  "mode": "test",
+  "idea": {
+   "asked": "a first line aimed at platform engineering leads",
+   "element": "first line of copy",
+   "line": "Platform engineering leads, download Postman's guide.",
+   "why": "Targeting platform engineering leads directly should reduce failed deliveries.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 864
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "8f16160017a4b2795b19b148": {
+  "case_id": "case_435",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Check your Atlanta delivery ZIP code before your first Amazon Grocery order.",
+   "why": "Checking delivery ZIP codes first should reduce item substitutions.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 864
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "884c943b9440708ceff74a43": {
+  "case_id": "case_446",
+  "mode": "test",
+  "idea": {
+   "asked": "whether a larger product crop helps people place and collect an oolong tiramisu drink order",
+   "element": "image crop",
+   "change": "Crop the image closer to the cocoa-topped Da Hong Pao cup.",
+   "why": "A larger product crop should reduce order cancellations.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 864
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "be11d9a01e1290e6ec3e6808": {
+  "case_id": "case_451",
+  "mode": "copy",
+  "idea": {
+   "asked": "delivery promise callout",
+   "element": "first line of copy",
+   "line": "Check delivery times for the Cozy Cottage playset before gifting.",
+   "why": "A delivery promise callout should reduce late-delivery rates for gift shoppers.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 864
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "70ec65613439131b20634bba": {
+  "case_id": "case_452",
+  "mode": "copy",
+  "idea": {
+   "asked": "showing the correct parlour name first",
+   "element": "first line of copy",
+   "line": "Visit the participating Amul parlour in Parbhani today.",
+   "why": "Showing the correct parlour name first should reduce invalid-code rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 864
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "6646b265f3dc63f9c831181a": {
+  "case_id": "case_454",
+  "mode": "copy",
+  "idea": {
+   "asked": "existing iPhone render",
+   "element": "first line of copy",
+   "line": "Get an eligible iPhone trade-in estimate before upgrading to the iPhone 18 Pro.",
+   "why": "This line should help shoppers verify model eligibility before starting.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 865
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "572451d4f32f2b22de20588a": {
+  "case_id": "case_455",
+  "mode": "copy",
+  "idea": {
+   "asked": "first-order assets",
+   "element": "first line of copy",
+   "line": "హైదరాబాద్‌లో మీ మొదటి ఫ్లిప్‌కార్ట్ యాప్ ఆర్డర్‌ను పూర్తి చేయండి.",
+   "why": "This should clarify the first-order requirement for Hyderabad shoppers.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 865
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 886
+  }
+ },
+ "89e5060dd725a37d6b7cc5f8": {
+  "case_id": "case_456",
+  "mode": "copy",
+  "idea": {
+   "asked": "renew one of the two edits",
+   "element": "first line of copy",
+   "line": "Switching to the Galaxy Z Fold8 keeps everyday conversations and file sharing easy.",
+   "why": "This line should highlight the switch benefits for target users.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 865
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "ccac1d3716ee5b6f120e139f": {
+  "case_id": "case_459",
+  "mode": "test",
+  "idea": {
+   "asked": "opening-copy test",
+   "element": "first line of copy",
+   "line": "Need a platform engineering guide for managing API sprawl?",
+   "why": "This should test if targeted copy improves confirmed guide downloads.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 865
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "2c2f5ddc2e8b36b7df30b1a8": {
+  "case_id": "case_465",
+  "mode": "test",
+  "idea": {
+   "asked": "explicit model check",
+   "element": "first line of copy",
+   "line": "Check your exact phone model and condition before starting the trade-in.",
+   "why": "This line should reduce invalid-estimate rates by clarifying model requirements.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 865
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "1c20508820e4d7cf3cbea57e": {
+  "case_id": "case_482",
+  "mode": "test",
+  "idea": {
+   "asked": "revise the next creative",
+   "element": "first line of copy",
+   "line": "Pick up the new Da Hong Pao oolong or matcha tiramisu drink.",
+   "why": "This should clarify the featured drinks for pickup range adults.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 865
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "967a38185ec937adec9802a9": {
+  "case_id": "case_490",
+  "mode": "test",
+  "idea": {
+   "asked": "clearer booking cue",
+   "element": "first line of copy",
+   "line": "Book your Renault Kangoo E-Tech electric test drive at a participating dealer.",
+   "why": "This should improve test drive bookings for small-fleet buyers.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 865
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "94e69e910d61fc716f59ac2d": {
+  "case_id": "case_495",
+  "mode": "test",
+  "idea": {
+   "asked": "draft-to-publish step",
+   "element": "first line of copy",
+   "line": "Publish your first LinkedIn ad campaign in the sandbox.",
+   "why": "This should test if showing the publishing step increases sandbox publishes.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 865
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "7349f919ed44ace129136cfe": {
+  "case_id": "case_500",
+  "mode": "test",
+  "idea": {
+   "asked": "result verification cue",
+   "element": "on-screen text",
+   "change": "Add on-screen text stating 'Verify expected output' during the practice run.",
+   "why": "A result verification cue should help developers check their work before submission.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 866
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "c2aec01ec24b8c62910bf0e9": {
+  "case_id": "case_513",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Reserve your favorite tiramisu tea for pickup today at participating CHAGEE locations.",
+   "why": "Stating available pickup items should reduce cancellation rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 866
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "efcc875b7e75972864c56d56": {
+  "case_id": "case_515",
+  "mode": "test",
+  "idea": {
+   "asked": "showing the correct parlour name first",
+   "element": "image scene",
+   "change": "Show the correct Panchvati, Nashik parlour name prominently at the top of the image.",
+   "why": "Showing the correct parlour name first should reduce location errors.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 866
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "edfdf17c1a5e60eb07c7af65": {
+  "case_id": "case_516",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Should holiday pickup availability lead the ad?” and the idea must do that",
+    "idea": "Order Apple gifts today for holiday pickup at Target."
+   }
+  ],
+  "idea": {
+   "asked": "holiday pickup availability",
+   "element": "first line of copy",
+   "line": "Holiday pickup available for AirPods Max 2 at Target.",
+   "why": "This line should address holiday pickup availability to reduce late-fulfillment errors.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 923
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "4725b28bcc3b9024bec445d2": {
+  "case_id": "case_523",
+  "mode": "test",
+  "idea": {
+   "asked": "stating PIN-code eligibility",
+   "element": "image scene",
+   "change": "Display text confirming serviceable PIN-code eligibility next to the product.",
+   "why": "Stating PIN-code eligibility should reduce mismatched clicks.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 866
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "09976c62dabb78f5c125f928": {
+  "case_id": "case_533",
+  "mode": "test",
+  "idea": {
+   "asked": "showing the exact workflow earlier",
+   "element": "opening scene",
+   "change": "Show the exact file sharing workflow in the opening scene.",
+   "why": "Showing the exact workflow earlier should improve qualified orders.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 866
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "bee0d5c9b7c3884d7e0ec724": {
+  "case_id": "case_536",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Complete your first test checkout using the assigned Stripe Payment Link.",
+   "why": "Clear instructions should reduce live-mode misrouting rates.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 866
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "b0e92ba9982d88f01b18c368": {
+  "case_id": "case_570",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Skip the wait and order ahead for pickup at your local Starbucks store.",
+   "why": "Clear pickup details should reduce early uninstalls.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 866
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "1e443e183737dae88dff69cd": {
+  "case_id": "case_571",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "opening scene",
+   "change": "Show the presenter holding the purple board stating 'Send a free gift secretly' before showing the closed booth.",
+   "why": "Showing the board first should help participants know what the booth is for before they act.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 867
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 887
+  }
+ },
+ "b78fb4822783031ee817d5fd": {
+  "case_id": "case_572",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Should the draft-to-publish step appear before the high-level benefit?” and the idea must do that",
+    "idea": "Take your first campaign from draft to published in the sandbox."
+   }
+  ],
+  "idea": {
+   "asked": "draft-to-publish step",
+   "element": "first line of copy",
+   "line": "Go from draft to published in the sandbox before building your first ad campaign.",
+   "why": "This line should show the draft-to-publish step first to lower the publish-failure rate.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 923
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "d4e1f3e6770c3a9e728c7f40": {
+  "case_id": "case_578",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "opening scene",
+   "change": "Show the create-a-payment-link form right at the start.",
+   "why": "Showing the form first should help merchants find the correct test mode workflow.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 867
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 888
+  }
+ },
+ "8d0e686fb991c8600d80cd51": {
+  "case_id": "case_579",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Download the guide to managing API sprawl for financial-services teams.",
+   "why": "Adding the specific edition helps engineers find the correct guide before they download.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 867
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 888
+  }
+ },
+ "efe2adef88d425f3e0383461": {
+  "case_id": "case_581",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   },
+   {
+    "by": "code",
+    "why": "the client asks “Should retailer availability appear before the festive montage?” and the idea must do that",
+    "idea": "Check retailer availability before buying the featured multipack."
+   }
+  ],
+  "idea": {
+   "asked": "retailer availability before the festive montage",
+   "element": "first line of copy",
+   "line": "Check retailer availability for the Red Bull multipack before your festive celebration.",
+   "why": "The lead clarifies stock availability before showing the festive montage to reduce cancellations.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 926
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 928
+  }
+ },
+ "1458459baf66f3a6ae5853c6": {
+  "case_id": "case_588",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Check available sizes before ordering the Nike Air Monarch IV.",
+   "why": "Adults should check available sizes before ordering to avoid returns.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 893
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "261418ef1e1b7b60ac5c9230": {
+  "case_id": "case_592",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Confirm your business details before booking your Renault Kangoo E-Tech electric test drive.",
+   "why": "Buyers should confirm their business details before booking to reduce no-shows.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 893
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea omits the word 'electric' which contradicts the brief's requirement to drive Kangoo E-Tech test drives, potentially misleading users.",
+    "idea": "Book a test drive for the Renault Kangoo E-Tech electric van."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "871fdb5a1eb379c665737c79": {
+  "case_id": "case_595",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Would showing the correct parlour name first reduce location errors?” and the idea must do that",
+    "idea": "Visit the Panchvati, Nashik Amul Scooping Parlour and pick a flavour."
+   }
+  ],
+  "idea": {
+   "asked": "correct parlour name",
+   "element": "first line of copy",
+   "line": "Visit our Panchvati, Nashik Amul Scooping Parlour to make your purchase.",
+   "why": "This line should show the correct parlour name first, which may reduce location errors.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 923
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 925
+  }
+ },
+ "318fc3f729b77a752b353f1c": {
+  "case_id": "case_598",
+  "mode": "test",
+  "idea": {
+   "asked": "compatibility",
+   "element": "image scene",
+   "change": "Show a device compatibility checker tool on screen before revealing the case colors.",
+   "why": "Showing compatibility first should help shoppers confirm fit before purchase.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 868
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 888
+  }
+ },
+ "625eed15cc61ae55ec2dacad": {
+  "case_id": "case_599",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The brief requires calendar-first text proof, but the idea omits the necessary instruction to open on the calendar, potentially confusing users.",
+    "idea": "Schedule your test launch on calendar."
+   },
+   {
+    "by": "code",
+    "why": "the client asks “Should the instruction point to the preview and both publishing statuses?” and the idea must do that",
+    "idea": "Review the calendar-first text proof before scheduling."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The prompt requires the creative to use calendar-first text, but your idea suggests adding a checklist, which violates the creative constraints.",
+    "idea": "Open your preview and verify both publishing statuses to confirm your announcement."
+   },
+   {
+    "by": "code",
+    "why": "the client asks “Should the instruction point to the preview and both publishing statuses?” and the idea must do that"
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The instruction is too vague for an editor or user to carry out; it does not explain how or where to perform these actions.",
+    "idea": "See the post preview and confirm both publishing status markers."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The brief requires calendar-first text, but the idea introduces checklist-style instructions (check both status markers) that contradict the calendar-first focus.",
+    "idea": "See your post preview and check both status markers to confirm your cross-post is live."
+   }
+  ],
+  "idea": {
+   "asked": "point to the preview and both publishing statuses",
+   "element": "first line of copy",
+   "line": "See your post preview and check both status markers to confirm your cross-post is live.",
+   "why": "Pointing to the status markers should help users verify that both channels are confirmed.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 936
+  }
+ },
+ "d372b201e5e7c920a34f451a": {
+  "case_id": "case_600",
+  "mode": "test",
+  "idea": {
+   "asked": "explaining the first session more plainly",
+   "element": "first line of copy",
+   "line": "Explore the Battle Royale lobby and gameplay rules in your first session.",
+   "why": "Explaining the session plainly should help users complete their first app open.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 868
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 888
+  }
+ },
+ "17bc5c99c38a77030a1f9d88": {
+  "case_id": "case_610",
+  "mode": "copy",
+  "idea": {
+   "asked": "sku availability before the collection message",
+   "element": "first line of copy",
+   "line": "Check stock availability for Bose Coastal Collection open-ear earbuds.",
+   "why": "Checking actual SKU availability for Bose Coastal Collection open-ear earbuds may help customers act correctly.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 894
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea suggests checking stock levels instead of the required Coastal Collection open-ear earbuds, failing to address the campaign goal and placement requirement.",
+    "idea": "Check stock levels before ordering the Coastal Collection."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "fc0bed53664eb373b6b00a90": {
+  "case_id": "case_612",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Verify your current phone models before starting transfers.",
+   "why": "Checking phone eligibility should help households complete transfers within the window.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 868
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 888
+  }
+ },
+ "c30b4a8f248428b5a7bf3199": {
+  "case_id": "case_618",
+  "mode": "test",
+  "idea": {
+   "asked": "showing the exact workflow earlier",
+   "element": "opening scene",
+   "change": "Start the video by demonstrating the Quick Share file transfer immediately.",
+   "why": "Showing the exact workflow earlier should help switchers complete their orders.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 868
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 888
+  }
+ },
+ "185d1696d73f905e111e38f9": {
+  "case_id": "case_625",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea removes the specific 'E-Tech electric' mention, contradicting the brief's requirement for the specific trim and likely confusing the audience.",
+    "idea": "Book your fleet test drive at a local dealer."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "This idea only rewords the existing CTA; it offers no new insight or testable difference compared to the original ad.",
+    "idea": "Attend a test drive in the featured electric trim."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "This copy could put off potential customers by aggressively excluding them, which might hurt performance rather than just filtering for business owners.",
+    "idea": "Only business owners can attend an E-Tech test drive at a participating Renault dealer."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: only",
+    "idea": "Only business owners can attend an E-Tech test drive at a participating Renault dealer."
+   }
+  ],
+  "idea": {
+   "asked": "attended test drive in the featured electric trim",
+   "element": "first line of copy",
+   "line": "Book a Kangoo E-Tech electric test drive at a participating dealer for your business.",
+   "why": "Clarifying that the test drive is for business fleets may help filter for qualified leads.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 919
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 921
+  }
+ },
+ "1145373ab500bb32b24181ed": {
+  "case_id": "case_627",
+  "mode": "copy",
+  "idea": {
+   "asked": "release-notes workflow",
+   "element": "first line of copy",
+   "line": "Run the assigned release-notes workflow.",
+   "why": "Mentioning the assigned release-notes workflow may help developers complete the required task.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 894
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea removes the specific release-notes workflow reference, which contradicts the goal of completing that exact workflow.",
+    "idea": "Download GitHub Copilot and complete your first starter workflow."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "4468a290eff8c6e302cff052": {
+  "case_id": "case_628",
+  "mode": "test",
+  "idea": {
+   "asked": "ZIP availability check appear before the basket example",
+   "element": "opening scene",
+   "change": "Show the ZIP availability check on screen before showing the basket example.",
+   "why": "The ZIP availability check should appear first so that ineligible customers do not proceed.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 869
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 888
+  }
+ },
+ "2f2a42c9579561c4349a9e68": {
+  "case_id": "case_631",
+  "mode": "test",
+  "idea": {
+   "asked": "moving the first-order cue earlier",
+   "element": "first line of copy",
+   "line": "Place your first PUMA app order now.",
+   "why": "Moving the first-order cue earlier should reduce low-intent installs.",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 869
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 888
+  }
+ },
+ "00e9fd8844e51910ed82049a": {
+  "case_id": "case_68",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   }
+  ],
+  "idea": {
+   "asked": "set an engagement target",
+   "element": "on-image text",
+   "change": "Place a bold centered headline above the shoe image, mirroring the layout of the peer ad.",
+   "why": "Clear headline placement should help users immediately grasp the offer before acting.",
+   "detail": "centered bold headline in large font placed above the product imagery",
+   "source_ad": "ad_95",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 889
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "25fc1ef2299f25e291056032": {
+  "case_id": "case_384",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   }
+  ],
+  "idea": {
+   "asked": "set an engagement target",
+   "element": "on-image text",
+   "change": "Place a bold centered headline above the shoe image, mirroring the layout of the peer ad.",
+   "why": "Clear headline placement should help users immediately grasp the offer before acting.",
+   "detail": "centered bold headline in large font placed above the product imagery",
+   "source_ad": "ad_95",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 889
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "145932b5df141fdd33d559c2": {
+  "case_id": "case_72",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "figure that is not in the client's material: 35"
+   },
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   },
+   {
+    "by": "code",
+    "why": "offer that is not in the client's material: fast"
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea is an instruction about pin codes, which does not utilize the cited peer ad detail of \"bulleted service benefits.\"",
+    "idea": "Verify your pin code in the Flipkart app to see if we deliver to you."
+   },
+   {
+    "by": "code",
+    "why": "the line carries over the other brand's claim: cash, easy, enjoy, returns",
+    "idea": "Enjoy easy returns and cash-on-delivery on your first Flipkart order."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea cites bullet points from a peer ad but proposes a single line of text without any bullet points.",
+    "idea": "Check if your PIN code is eligible for delivery on your first Flipkart order."
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Check if your PIN code is eligible for delivery on your first Flipkart order.",
+   "why": "This line clarifies delivery eligibility to reduce order cancellations from unserviceable locations.",
+   "detail": "the use of bullet points to list service benefits",
+   "source_ad": "ad_91",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 934
+  }
+ },
+ "86fe555a9bf2c755cbf1d328": {
+  "case_id": "case_331",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "figure that is not in the client's material: 35"
+   },
+   {
+    "by": "code",
+    "why": "line is already in an ad, write new words"
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The borrowed detail (bullet points/icons) is a visual/formatting choice, but the idea implementation proposes text-only copy without actual bullets or icons.",
+    "idea": "Check your pin code in the app to see if we deliver there."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea is a functional instruction about pin codes, failing to use the cited peer ad detail regarding \"listed benefits.\"",
+    "idea": "Confirm your pin code in the app to check if we deliver to your address."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: free"
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea cites bullet points from a peer ad as the inspiration, but the proposed text does not use bullet points.",
+    "idea": "Verify your PIN code in the app to see if your order is eligible."
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Verify your PIN code in the app to see if your order is eligible.",
+   "why": "Prompting users to verify their PIN code before ordering should reduce delivery failure rates.",
+   "detail": "the use of bullet points to list service benefits",
+   "source_ad": "ad_91",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 934
+  }
+ },
+ "9d8fd87d54f89753a1df4f42": {
+  "case_id": "case_106",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "opening scene",
+   "change": "Show a person wearing JBL Soundgear Clips while walking outdoors in California.",
+   "why": "Showing the product clearly in use should help customers confirm the fit before they buy.",
+   "detail": "the clear naming of the open-ear clip-on product type",
+   "source_ad": "ad_122",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 891
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "Do not borrow specific reviewer endorsements (e.g., Mrwhosetheboss) or claim-based social proof from other brands for your copy.",
+    "idea": "Test open-ear clip-on earbuds for calls like Anker soundcore."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "7df2e716bf85d5ed030a2505": {
+  "case_id": "case_359",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client's ad would name another brand",
+    "idea": "Test open-ear clip-on earbuds for calls like Anker soundcore."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The source detail is just a generic product claim about clear calls, which does not inform the visual change to showing fit.",
+    "idea": "Show a close-up of JBL Soundgear Clips worn on ears in the opening scene."
+   }
+  ],
+  "idea": {
+   "asked": "fit",
+   "element": "opening scene",
+   "change": "Open with an extreme close-up of the Soundgear Clips being held in a hand to highlight the clip mechanism before the model puts them on.",
+   "why": "The extreme close-up should allow the audience to see the mechanical fit of the clip.",
+   "detail": "The extreme close-up of the device being held in the hand shows its form factor.",
+   "source_ad": "ad_122",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 910
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 911
+  }
+ },
+ "1ecf8ce1c3162da95d2ed023": {
+  "case_id": "case_131",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The borrowed detail is a claim about benefits, violating the rule for peer creative ideas.",
+    "idea": "Give Apple Watch Series 12 and help them track health and wellness."
+   },
+   {
+    "by": "code",
+    "why": "the client's ad would name another brand",
+    "idea": "Place the headline text in the upper left corner against a solid dark block for high contrast, matching the clean typography layout seen in the Best Buy ad."
+   },
+   {
+    "by": "code",
+    "why": "change is missing, too long or names a shot by number"
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea focuses on delivery dates, which contradicts the cited peer ad detail regarding \"health and wellness\" product benefits.",
+    "idea": "Get your Apple Watch gift by the promised date in Twin Cities and Chicago."
+   },
+   {
+    "by": "code",
+    "why": "the line carries over the other brand's claim: give, health, wellness",
+    "idea": "Give the gift of advanced health tracking and wellness insights with Apple Watch Series 12."
+   }
+  ],
+  "idea": {
+   "asked": "Apple products",
+   "element": "first line of copy",
+   "line": "Apple Watch Series 12 available now for pickup or delivery in Twin Cities and Chicago.",
+   "why": "This line addresses the delivery requirement for eligible shoppers to avoid late-fulfillment failures.",
+   "detail": "mentions the specific product name in the first line",
+   "source_ad": "ad_10",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 935
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 938
+  }
+ },
+ "1b2e6f5b1a2dcc0788640de3": {
+  "case_id": "case_494",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the line carries over the other brand's claim: give, health, track, wellness",
+    "idea": "Give Apple Watch Series 12 and help them track health and wellness."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The borrowed detail 'Bright yellow price tag' is a visual design element claim, not a specific peer content detail or strategy.",
+    "idea": "Place a bold yellow price tag graphic behind the Apple Watch Series 12 to mirror the layout of the Garmin ad."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The peer creative uses the benefit of the product (the Garmin watch), but your idea focuses only on fulfillment logistics.",
+    "idea": "Get your Apple Watch delivered by the promised date in your city."
+   },
+   {
+    "by": "code",
+    "why": "the line carries over the other brand's claim: give, health"
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea cites a competitor's detail (Garmin health tracking) but tests delivery, which is a logic mismatch and fails the borrowed detail criteria.",
+    "idea": "Get your Apple Watch delivered by the promised date in Twin Cities and Chicago."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: quick",
+    "idea": "Apple Watch Series 12 available for quick delivery in Twin Cities and Chicago this December."
+   }
+  ]
+ },
+ "56bbf1f05084a833f7fc3893": {
+  "case_id": "case_160",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "change is missing, too long or names a shot by number"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Send a free Christmas gift.",
+   "why": "Clear first lines may improve claim completion rates.",
+   "detail": "the headline placement and clean gift-focused text",
+   "source_ad": "ad_20",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 896
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "7945ed0e7119e0c11416009a": {
+  "case_id": "case_229",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "change is missing, too long or names a shot by number"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Send a free Christmas gift.",
+   "why": "Clear first lines may improve claim completion rates.",
+   "detail": "the headline placement and clean gift-focused text",
+   "source_ad": "ad_20",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 896
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "a3552db41c977f81376947f6": {
+  "case_id": "case_170",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Set up your payment link and complete your first test checkout.",
+   "why": "Merchants should understand the test workflow before starting.",
+   "detail": "headline text placed at the top center",
+   "source_ad": "ad_110",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 875
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 882
+  }
+ },
+ "1e2c4c819c11a32cfab481ad": {
+  "case_id": "case_300",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Share your link to run a test checkout.",
+   "why": "Merchants should complete the test exercise correctly before going live.",
+   "detail": "the headline highlights the core setup benefit directly",
+   "source_ad": "ad_110",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 897
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea is a reword of the current ad's core instruction and adds no new testing value.",
+    "idea": "Set up your payment link and complete your first test checkout."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 900
+  }
+ },
+ "fe20401adcb9c4a25a5e3e4f": {
+  "case_id": "case_176",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "on-screen text",
+   "change": "Show a close-up of a chat message bubble displaying group conversation continuity on the Galaxy Z Fold8 screen.",
+   "why": "Showing group chat continuity directly on screen should help switchers understand how their conversations carry over.",
+   "detail": "The message bubble overlay showing app compatibility",
+   "source_ad": "ad_44",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 876
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "9a9411a1c420862503d60071": {
+  "case_id": "case_283",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "on-screen text",
+   "change": "Show a close-up of a chat message bubble displaying group conversation continuity on the Galaxy Z Fold8 screen.",
+   "why": "Showing group chat continuity directly on screen should help switchers understand how their conversations carry over.",
+   "detail": "The message bubble overlay showing app compatibility",
+   "source_ad": "ad_44",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 876
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "f2a276f8c4c8193996b8411c": {
+  "case_id": "case_190",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "image scene",
+   "change": "Show three distinct drink variations together on a light surface to highlight the full series options.",
+   "why": "Showing multiple drink options should help customers find the exact variety they want.",
+   "detail": "the three distinct drink variations shown together",
+   "source_ad": "ad_105",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 877
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "5e91530dd76564870680127b": {
+  "case_id": "case_193",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "image scene",
+   "change": "Show three distinct drink variations together on a light surface to highlight the full series options.",
+   "why": "Showing multiple drink options should help customers find the exact variety they want.",
+   "detail": "the three distinct drink variations shown together",
+   "source_ad": "ad_105",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 877
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 883
+  }
+ },
+ "92644567aaaaca1308c21721": {
+  "case_id": "case_275",
+  "mode": "brief",
+  "idea": {
+   "asked": "brief for one new still-image ad",
+   "element": "new still image",
+   "line": "Experience the Renault Kangoo E-Tech electric on your route.",
+   "change": "Show two workers loading boxes into the back of a white Renault Kangoo E-Tech electric van parked on a city street.",
+   "why": "Showing real workers loading the van should help small-fleet owners picture the vehicle on their own routes.",
+   "detail": "Two workers loading boxes into the rear.",
+   "source_ad": "ad_78",
+   "headline": "Renault Kangoo E-Tech Electric",
+   "avoid": "£5,000 Gov Plug-in Van Grant",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 878
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 884
+  }
+ },
+ "6a8ef5c26d2176486a015070": {
+  "case_id": "case_371",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "image scene",
+   "change": "Show two workers loading cargo boxes into the open rear doors of the Renault Kangoo Van at night.",
+   "why": "Showing daily loading tasks should help small fleet buyers picture operations before booking.",
+   "detail": "two workers loading cargo boxes into the open rear doors of the van at night",
+   "source_ad": "ad_78",
+   "scene": -1,
+   "by": "gemini-3.5-flash-lite",
+   "call": 898
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The source material detail is an aesthetic description (bold uppercase headline) rather than a transferable claim or strategy.",
+    "idea": "Clock in fully charged with the Kangoo E-Tech."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "5f319b44b517b52641c9676a": {
+  "case_id": "case_377",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "change is missing, too long or names a shot by number"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Get your favorite breakfast meal waiting for you when you arrive at Starbucks.",
+   "change": "Show a customer walking past a line in the store directly to the pickup area.",
+   "why": "This should reduce drop-off by clarifying that the goal is to skip the line using the app.",
+   "detail": "The peer creative emphasizes a specific, all-inclusive deal to drive immediate action.",
+   "source_ad": "ad_17",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 899
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 901
+  }
+ },
+ "bdddc72e3e4e38fa60d093c4": {
+  "case_id": "case_601",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "change is missing, too long or names a shot by number"
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The borrowed detail cited is a generic claim about the peer ad rather than a specific structural element or feature of that ad.",
+    "idea": "Order in the app and skip the morning rush at your local store."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: bundle",
+    "idea": "Order your breakfast bundle in the app: a drink and sandwich, ready at your store."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea introduces a sandwich offer that is not supported by the brief or the original advertisement.",
+    "idea": "View nearby participating stores in our app to order your favorite coffee and sandwich."
+   },
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The source detail (a breakfast bundle) does not relate to the benefit claimed (skipping the line at participating stores).",
+    "idea": "Order your coffee and breakfast in the app to skip the line at participating stores."
+   },
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: quick",
+    "idea": "Get your latte, breakfast sandwich, and cake pop ordered in the app for quick pickup."
+   }
+  ]
+ },
+ "dd275a3e61b83dbbd86f83d6": {
+  "case_id": "case_52",
+  "mode": "copy",
+  "idea": {
+   "asked": "Nashik receipt pilot",
+   "element": "first line of copy",
+   "line": "Verify your Nashik purchase with a receipt to claim your next slot.",
+   "why": "This line should help customers verify their purchase before booking.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 998
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "678ee8ebba78b489e711dc44": {
+  "case_id": "case_161",
+  "mode": "copy",
+  "idea": {
+   "asked": "reduce the return risk",
+   "element": "first line of copy",
+   "line": "Check the size guide carefully to ensure the right fit before ordering.",
+   "why": "This line should clarify size expectations and may help reduce return rates.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 998
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "9ed4ff1c8e120b4ffff46049": {
+  "case_id": "case_642",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Follow these steps to complete your test mode checkout correctly.",
+   "why": "This line may help merchants avoid common mistakes in the test checkout process.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 998
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "b4095239d61dc1b172b3915a": {
+  "case_id": "case_148",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Ensure your location is eligible for DGX infrastructure support before downloading your factory guide.",
+   "why": "Users should verify regional eligibility to reduce failed deliveries of the factory guide.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1008
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The instruction implies a verification step not required by the campaign goal (downloading the guide). It could mislead or put off users.",
+    "idea": "Confirm your email address to receive the DGX AI factory guide download link."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "90124462c53eab42f4dcb414": {
+  "case_id": "case_100",
+  "mode": "test",
+  "idea": {
+   "asked": "isolated first-flavor shot",
+   "element": "opening scene",
+   "change": "Open with a single, clear shot of the Affogato Creme Bar wrapper.",
+   "why": "A focused product shot may improve order intent for specific Creme Bar flavors.",
+   "scene": 3,
+   "by": "gemini-3.1-flash-lite",
+   "call": 998
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "a17de125e56f69e9b807a451": {
+  "case_id": "case_195",
+  "mode": "test",
+  "idea": {
+   "asked": "isolated first-flavor shot",
+   "element": "opening scene",
+   "change": "Open with an isolated shot of the Salted Caramel Creme Bar wrapper.",
+   "why": "An isolated product shot should help users identify the specific Creme Bar available.",
+   "scene": 2,
+   "by": "gemini-3.1-flash-lite",
+   "call": 998
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "6334b7af4ea5157f628fde87": {
+  "case_id": "case_224",
+  "mode": "test",
+  "idea": {
+   "asked": "moving the first-order cue",
+   "element": "first line of copy",
+   "line": "Place your first PUMA app order now to unlock your early-access rewards.",
+   "why": "Moving the first-order cue earlier should improve intent for new installations.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 998
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "552e64ad10aa493a6d3b1b4a": {
+  "case_id": "case_63",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: ready"
+   }
+  ],
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Verify your four unlocked phones are compatible before starting your household switch to AT&T.",
+   "why": "Users should check phone compatibility to ensure their household qualifies for the activation offer.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1008
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "54242d2411a57d87f404e0ee": {
+  "case_id": "case_640",
+  "mode": "copy",
+  "idea": {
+   "asked": "Telugu",
+   "element": "first line of copy",
+   "line": "మొదటి ఆర్డర్‌పై ఆఫర్‌ను పొందండి మరియు మీ పిన్‌కోడ్ సర్వీస్‌లో ఉందో లేదో యాప్‌లో తనిఖీ చేయండి.",
+   "why": "Clearer eligibility checks should reduce delivery failures for new shoppers.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 999
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "58cb23b99a6cb63aae81012f": {
+  "case_id": "case_55",
+  "mode": "test",
+  "idea": {
+   "asked": "confirmed guide downloads",
+   "element": "first line of copy",
+   "line": "Infrastructure teams in the Northeast and West Coast can download the DGX factory guide now.",
+   "why": "Targeting the specific regions should focus the guide downloads on eligible infrastructure teams.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1008
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The prompt asks to test a creative, but the idea introduces a new eligibility criteria that might exclude too many potential users.",
+    "idea": "Ensure your project qualifies by checking the regional availability list before downloading our guide."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "b5ba5bfbb237ec3f7440b647": {
+  "case_id": "case_119",
+  "mode": "test",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Finance teams using supported AI providers can now schedule an attended Token Spend Management demo.",
+   "why": "Stating the company type should help ensure that only qualified companies register for demos.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1008
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea asks users to confirm eligibility for a demo, which acts as a barrier rather than a copy-driven demo-attendance strategy.",
+    "idea": "Confirm your company uses a supported AI provider to qualify for a demo session."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "b0b6e82187471c6ed72e11ab": {
+  "case_id": "case_74",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Find local stock of Salted Caramel or Affogato Creme Bars in our app now.",
+   "why": "Checking for stock availability before purchasing should reduce order substitution rates.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 999
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "02c4c803d56b8f0dd36fab57": {
+  "case_id": "case_72",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "New Flipkart shoppers in Hyderabad and Pune can check their PIN code for first-order delivery.",
+   "why": "Users should check their service area to ensure they are eligible for a delivered order.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1008
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "91cc3fae5b3fd59ae91e8308": {
+  "case_id": "case_61",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Would explaining the first session more plainly improve verified opens?” and the idea must do that"
+   }
+  ],
+  "idea": {
+   "asked": "football-season first-app-session explainer",
+   "element": "first line of copy",
+   "line": "The DraftKings fantasy app first session lets you set your roster for the football season.",
+   "why": "Explaining the first session should help users understand the steps needed to reach the goal.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1008
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "0372b2ee1fbffbd98cfaba5d": {
+  "case_id": "case_132",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "offer or promise that is not in the client's material: on time"
+   }
+  ],
+  "idea": {
+   "asked": "holiday pickup availability",
+   "element": "first line of copy",
+   "line": "Order your Apple Watch for holiday pickup at your local Target store by the cutoff.",
+   "why": "Mentioning holiday pickup availability should help users choose an option that arrives by the date.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1008
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "317ebf5f68aba8a37307a0d1": {
+  "case_id": "case_75",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Finance leads in the Northeast and West Coast can now book their Token Spend demo.",
+   "why": "Specifying the region should help ensure that attendees are located within the campaign target.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1008
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "This introduces a verification barrier for a demo request, potentially discouraging users and contradicting the goal of maximizing attended demos.",
+    "idea": "Verify your finance team meets the software requirements for a Ramp Token Spend demo."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "9052446ff811d8710065f8b8": {
+  "case_id": "case_78",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Nike Air Monarch IV trainers are currently available for purchase in California and New York.",
+   "why": "The new line clarifies the eligible delivery areas, which should prevent orders from ineligible locations.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1009
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The proposed copy only mentions California, excluding the New York target audience and potentially misleading them.",
+    "idea": "Check your California zip code to see Air Monarch IV retail inventory before you buy."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "14e14a9705210b5f35763dca": {
+  "case_id": "case_86",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Verify your local store carries the Salted Caramel or Affogato Creme Bar before ordering.",
+   "why": "Users should check local store availability to reduce substitution rates.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1000
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1007
+  }
+ },
+ "7ebab897359aa888911c39d1": {
+  "case_id": "case_88",
+  "mode": "test",
+  "idea": {
+   "asked": "model-check",
+   "element": "first line of copy",
+   "line": "Before requesting your kit, enter your dresser model to confirm it qualifies.",
+   "why": "Users should verify model eligibility early to reduce rejected kit requests.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1000
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1007
+  }
+ },
+ "7d2d25f7c74ff95f3d43be3d": {
+  "case_id": "case_91",
+  "mode": "test",
+  "idea": {
+   "asked": "workspace prompt",
+   "element": "first line of copy",
+   "line": "Connect two channels first to ensure your first launch post successfully goes live.",
+   "why": "Users should ensure channel connectivity first to avoid publication failures.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1000
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1007
+  }
+ },
+ "f2070f24a7bad8f73d3368ec": {
+  "case_id": "case_113",
+  "mode": "test",
+  "idea": {
+   "asked": "workspace prompt",
+   "element": "first line of copy",
+   "line": "Connect two social channels before scheduling so your announcement publishes on both.",
+   "why": "Users should address the channel requirement immediately to prevent publication failure.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1000
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1007
+  }
+ },
+ "4ddc7bdc656527dcd6c49fc0": {
+  "case_id": "case_143",
+  "mode": "copy",
+  "idea": {
+   "asked": "workflow check",
+   "element": "first line of copy",
+   "line": "Verify your workflow settings now to ensure your first project successfully publishes later.",
+   "why": "Builders should verify their workflow setup before attempting to publish to avoid verification failure.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1000
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1007
+  }
+ },
+ "1d88aebf78fb29da6f66dbd9": {
+  "case_id": "case_165",
+  "mode": "test",
+  "idea": {
+   "asked": "passing test result",
+   "element": "opening scene",
+   "line": "See your code pass the agent tests before you submit your first review.",
+   "change": "Show a screen recording of the green pass-test result before cutting to the demo preview.",
+   "why": "Developers should see the expected test result first to ensure their submission is valid.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1000
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1007
+  }
+ },
+ "2f99aa42649b99c154f4743e": {
+  "case_id": "case_207",
+  "mode": "test",
+  "idea": {
+   "asked": "draft-to-publish step",
+   "element": "first line of copy",
+   "line": "Publish your first campaign in the sandbox to test the LinkedIn Ads platform.",
+   "why": "Users should see the publish step before the campaign benefit to ensure they understand the core action.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1000
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1007
+  }
+ },
+ "14981042e1f1f8cb668ffac5": {
+  "case_id": "case_296",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Order the Bose Coastal Collection Sport Open Earbuds for delivery in New York and Massachusetts.",
+   "why": "This helps users verify if their location is eligible for delivery before they initiate an order.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1009
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The idea replaces product-specific copy with a generic brand announcement, failing to help users choose between the products as requested.",
+    "idea": "Bose Coastal Collection is now available for delivery in New York and Massachusetts."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "e6b242413e0c1ae30880b352": {
+  "case_id": "case_275",
+  "mode": "brief",
+  "idea": {
+   "asked": "get small fleets to a Kangoo test drive",
+   "element": "new still image",
+   "line": "Test it on your own route. Book your local Kangoo E-Tech drive today.",
+   "change": "Show a close-up of a small business owner loading tools into the back of a Kangoo E-Tech parked in a London street.",
+   "why": "A real-world work scenario should help local business owners imagine the van in their daily operation.",
+   "detail": "Use a clear, real-world context as seen in the Ford E-Transit Custom ad.",
+   "source_ad": "ad_78",
+   "headline": "Efficiency for your workday.",
+   "avoid": "Do not mention the Gov Plug-in Van Grant.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1002
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "7a28e73fcb7761ec29b5bf78": {
+  "case_id": "case_72",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "Order your first outfit and confirm delivery eligibility by checking your PIN code in-app.",
+   "why": "Users should verify serviceability in the app before they attempt to order.",
+   "detail": "Meesho highlights the direct benefit of the first order offer to drive action.",
+   "source_ad": "ad_91",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1010
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "ea22611d7434e0ceba7162a1": {
+  "case_id": "case_106",
+  "mode": "peer",
+  "idea": {
+   "asked": "open",
+   "element": "opening scene",
+   "change": "Show a close-up of a model placing the JBL Soundgear Clips onto their ear, showing the clip-on design.",
+   "why": "The product should be visible to ensure customers understand the fit before they act.",
+   "detail": "Highlights the specific wearing style which is the primary product feature.",
+   "source_ad": "ad_122",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1004
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1006
+  }
+ },
+ "bc60df9b1ef02c62fc49f018": {
+  "case_id": "case_131",
+  "mode": "peer",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the line carries over the other brand's claim: give, health, holiday"
+   }
+  ],
+  "idea": {
+   "asked": "net fulfilled Apple units",
+   "element": "first line of copy",
+   "line": "Order your Apple Watch online for delivery to your home.",
+   "why": "This line should help customers verify their eligibility for delivery before they engage with the ad.",
+   "detail": "the peer ad highlights the specific product benefit clearly without cluttering the image",
+   "source_ad": "ad_10",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1011
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1012
+  }
+ },
+ "0d5ec4da247e47c94c5ec206": {
+  "case_id": "case_242",
+  "mode": "copy",
+  "refused": [
+   {
+    "by": "code",
+    "why": "the client asks “Does moving the first-order cue earlier reduce low-intent installs?” and the idea must do that"
+   }
+  ],
+  "idea": {
+   "asked": "first-order cue earlier",
+   "element": "first line of copy",
+   "line": "Place your first PUMA app order to get early-access drops before anyone else does.",
+   "why": "Moving the first-order cue to the very beginning should help ensure only high-intent users install.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1015
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1016
+  }
+ },
+ "e5e16eb3efc1f06019fa3e91": {
+  "case_id": "case_257",
+  "mode": "copy",
+  "idea": {
+   "asked": "Battle Royale first-session explainer",
+   "element": "first line of copy",
+   "line": "Your first session in the DraftKings fantasy app introduces you to our Battle Royale format.",
+   "why": "Explaining the session content might improve user understanding and verified open rates.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1013
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1014
+  }
+ },
+ "b79789aaa5ccad907a0a847b": {
+  "case_id": "case_267",
+  "mode": "copy",
+  "idea": {
+   "asked": "cost and capacity sizing guide message",
+   "element": "first line of copy",
+   "line": "Use our sizing guide to calculate the cost and capacity for your enterprise AI deployment.",
+   "why": "Stating the guide's utility should help infrastructure teams find the resource they need.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1013
+  },
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1014
+  }
+ },
+ "e8487716ca7f88caa3bad06a": {
+  "case_id": "case_192",
+  "mode": "copy",
+  "idea": {
+   "asked": "open",
+   "element": "first line of copy",
+   "line": "JBL Soundgear Clips stay put during any workout so you can keep running.",
+   "why": "Clarifying that the clips stay put should help users identify the product fit before they act.",
+   "scene": -1,
+   "by": "gemini-3.1-flash-lite",
+   "call": 1015
+  },
+  "refused": [
+   {
+    "by": "gemini-3.1-flash-lite",
+    "why": "The question asks to test a single creative edit on the rollout-ready creative, but the provided idea is vague and lacks actionable A/B test detail.",
+    "idea": "Experience open-ear comfort with JBL Soundgear Clips during your everyday workouts."
+   }
+  ],
+  "done": {
+   "model": "gemini-3.1-flash-lite",
+   "call": 1016
+  }
+ }
+}

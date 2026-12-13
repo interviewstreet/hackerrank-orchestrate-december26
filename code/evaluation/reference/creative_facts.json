@@ -1,0 +1,1162 @@
+{
+ "provenance": "Written during development by viewing every still and timestamped video frames from dataset/media. Timeline bounds were checked frame by frame at the served windows used in video_segment_metrics. No model is called at run time.",
+ "media": {
+  "starbucks/scheduled-pickup": {
+   "kind": "video",
+   "summary": "Customer, phone shot, pickup-time selector, join card",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 1900,
+     "tags": [
+      "customer_open"
+     ],
+     "shows": "a customer holding a green iced drink under “Coffee break? We’ve got you.”"
+    },
+    {
+     "start_ms": 1900,
+     "end_ms": 4100,
+     "tags": [
+      "order_ahead_line"
+     ],
+     "shows": "a hand holding a phone under “Order ahead in the app”"
+    },
+    {
+     "start_ms": 4100,
+     "end_ms": 7200,
+     "tags": [
+      "pickup_selector"
+     ],
+     "shows": "the pickup-time selector with “3–6 mins or schedule” and 11:10–11:15 slots"
+    },
+    {
+     "start_ms": 7200,
+     "end_ms": 10000,
+     "tags": [
+      "download_card"
+     ],
+     "shows": "the “Download the app and join” card"
+    }
+   ]
+  },
+  "starbucks/payment-and-rewards": {
+   "kind": "video",
+   "summary": "Order screen, holiday cups, rewards line",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 3100,
+     "tags": [
+      "order_screen"
+     ],
+     "shows": "the Review order screen under “Order in the app & pay your way”"
+    },
+    {
+     "start_ms": 3100,
+     "end_ms": 6400,
+     "tags": [
+      "pay_line"
+     ],
+     "shows": "holiday cups under “Pay with cash, card or the app”"
+    },
+    {
+     "start_ms": 6400,
+     "end_ms": 10000,
+     "tags": [
+      "rewards_line"
+     ],
+     "shows": "“Whatever you use, earn Rewards”"
+    }
+   ]
+  },
+  "samsung/fold8-quick-share": {
+   "kind": "video",
+   "summary": "Cast-led skit, Quick Share demo, product card",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 1250,
+     "tags": [
+      "samsung_presents"
+     ],
+     "shows": "the “Samsung presents” title over the seated cast"
+    },
+    {
+     "start_ms": 1250,
+     "end_ms": 7600,
+     "tags": [
+      "cast_scene"
+     ],
+     "shows": "the cast talking on a sofa"
+    },
+    {
+     "start_ms": 7600,
+     "end_ms": 9100,
+     "tags": [
+      "fold_in_hand"
+     ],
+     "shows": "a closed Fold8 in hand"
+    },
+    {
+     "start_ms": 9100,
+     "end_ms": 11700,
+     "tags": [
+      "quick_share_screen"
+     ],
+     "shows": "the unfolded Fold8 screen labeled “Quick Share” while a photo opens"
+    },
+    {
+     "start_ms": 11700,
+     "end_ms": 15020,
+     "tags": [
+      "product_card"
+     ],
+     "shows": "the Galaxy Z Fold8 product card"
+    }
+   ]
+  },
+  "samsung/fold8-keep-group-chats": {
+   "kind": "video",
+   "summary": "Cast-led skit, product card with RCS Messaging",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 1300,
+     "tags": [
+      "samsung_presents"
+     ],
+     "shows": "the “Samsung presents” title"
+    },
+    {
+     "start_ms": 1300,
+     "end_ms": 11900,
+     "tags": [
+      "cast_scene"
+     ],
+     "shows": "switchers talking about leaving their group chats"
+    },
+    {
+     "start_ms": 11900,
+     "end_ms": 15020,
+     "tags": [
+      "product_card"
+     ],
+     "shows": "the Galaxy Z Fold8 card “with RCS Messaging”"
+    }
+   ]
+  },
+  "att/bring-your-phone-video": {
+   "kind": "video",
+   "summary": "Text line, phones, price card",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 5700,
+     "tags": [
+      "same_phones_line",
+      "unpriced"
+     ],
+     "shows": "“Same phones. New plan.” with a hand holding a fan of phones"
+    },
+    {
+     "start_ms": 7700,
+     "end_ms": 11900,
+     "tags": [
+      "price_card"
+     ],
+     "shows": "“AT&T unlimited starting at $25/mo per line for 4 lines”"
+    }
+   ]
+  },
+  "lovable/tools-that-fit-15s": {
+   "kind": "video",
+   "summary": "Group chat problem, prompt, finished schedule",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 900,
+     "tags": [
+      "group_chat_problem"
+     ],
+     "shows": "a crew group chat with “Anyone take my Thu close?” under “Still sorting shifts in the group chat?”"
+    },
+    {
+     "start_ms": 900,
+     "end_ms": 6100,
+     "tags": [
+      "prompt_box"
+     ],
+     "shows": "the prompt “Create a shared shift schedule with attendance and leave”"
+    },
+    {
+     "start_ms": 6200,
+     "end_ms": 11900,
+     "tags": [
+      "weekly_schedule"
+     ],
+     "shows": "the populated “This week” shift schedule"
+    },
+    {
+     "start_ms": 11900,
+     "end_ms": 15000,
+     "tags": [
+      "end_card"
+     ],
+     "shows": "the “Build what you need with Lovable” card"
+    }
+   ]
+  },
+  "lovable/tools-that-fit-35s": {
+   "kind": "video",
+   "summary": "Creator explains a salon booking assistant",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 6800,
+     "tags": [
+      "creator_open"
+     ],
+     "shows": "a creator speaking to camera about salon bookings"
+    },
+    {
+     "start_ms": 6800,
+     "end_ms": 20000,
+     "tags": [
+      "app_demo"
+     ],
+     "shows": "a booking assistant built in Lovable"
+    }
+   ]
+  },
+  "jbl/soundgear-sisters-training": {
+   "kind": "video",
+   "summary": "Run vlog, hotel room, race, side profile",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 4400,
+     "tags": [
+      "forward_run",
+      "training_caption"
+     ],
+     "shows": "a runner facing the camera outdoors with the caption “Signed up for a 5K with my runner sister… accidentally joined training camp”"
+    },
+    {
+     "start_ms": 4400,
+     "end_ms": 30000,
+     "tags": [
+      "hotel_room"
+     ],
+     "shows": "the sisters talking in a hotel room"
+    },
+    {
+     "start_ms": 33600,
+     "end_ms": 35500,
+     "tags": [
+      "side_profile_clip"
+     ],
+     "shows": "a side-on view of the blue open-ear clip on a moving runner"
+    }
+   ]
+  },
+  "jbl/soundgear-sisters-getaway": {
+   "kind": "video",
+   "summary": "Airport hug, trip scenes, clips shown later",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 4400,
+     "tags": [
+      "airport_open"
+     ],
+     "shows": "an airport arrival and hug, with no earbuds in view"
+    },
+    {
+     "start_ms": 15500,
+     "end_ms": 18000,
+     "tags": [
+      "clips_in_hand"
+     ],
+     "shows": "the clips held up to camera"
+    },
+    {
+     "start_ms": 33000,
+     "end_ms": 35500,
+     "tags": [
+      "high_five"
+     ],
+     "shows": "a runner wearing the clips during a high five"
+    }
+   ]
+  },
+  "github/automate-release-notes": {
+   "kind": "video",
+   "summary": "Set up automation, then read the draft",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 2900,
+     "tags": [
+      "automation_home"
+     ],
+     "shows": "the Automations start page under “Put repetitive work on auto-repeat.”"
+    },
+    {
+     "start_ms": 2900,
+     "end_ms": 6300,
+     "tags": [
+      "setup_dialog"
+     ],
+     "shows": "the New automation dialog with its trigger, time and day fields"
+    },
+    {
+     "start_ms": 8700,
+     "end_ms": 10200,
+     "tags": [
+      "run_log"
+     ],
+     "shows": "the run log before the draft appears"
+    },
+    {
+     "start_ms": 10200,
+     "end_ms": 11970,
+     "tags": [
+      "release_notes_highlights"
+     ],
+     "shows": "the generated release-notes draft with its Highlights section"
+    }
+   ]
+  },
+  "github/one-patch-every-repo": {
+   "kind": "video",
+   "summary": "Pick repositories, prompt, review changes",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 4700,
+     "tags": [
+      "repo_picker"
+     ],
+     "shows": "repositories being selected under “A single change, scaled across the stack.”"
+    },
+    {
+     "start_ms": 4700,
+     "end_ms": 7500,
+     "tags": [
+      "prompt_box"
+     ],
+     "shows": "the prompt being typed"
+    },
+    {
+     "start_ms": 12000,
+     "end_ms": 15000,
+     "tags": [
+      "code_review"
+     ],
+     "shows": "the change diff open for review"
+    }
+   ]
+  },
+  "stripe/share-a-payment-link": {
+   "kind": "video",
+   "summary": "Creator walks through a Payment Link",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 7000,
+     "tags": [
+      "creator_open"
+     ],
+     "shows": "a creator speaking to camera"
+    },
+    {
+     "start_ms": 7000,
+     "end_ms": 16500,
+     "tags": [
+      "link_setup"
+     ],
+     "shows": "the create-a-payment-link form"
+    },
+    {
+     "start_ms": 20800,
+     "end_ms": 26200,
+     "tags": [
+      "checkout_methods"
+     ],
+     "shows": "an example checkout with card, BECS Direct Debit, WeChat and Alipay listed"
+    }
+   ]
+  },
+  "stripe/get-paid-without-code": {
+   "kind": "video",
+   "summary": "Animated intro, link setup, title card",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 6300,
+     "tags": [
+      "animated_open"
+     ],
+     "shows": "animated circles under “Now that you can build faster”"
+    },
+    {
+     "start_ms": 7500,
+     "end_ms": 20000,
+     "tags": [
+      "link_setup"
+     ],
+     "shows": "a product being added to a payment page"
+    },
+    {
+     "start_ms": 20300,
+     "end_ms": 24300,
+     "tags": [
+      "title_card"
+     ],
+     "shows": "the purple card “Start selling in minutes with payment links”"
+    }
+   ]
+  },
+  "cursor/review-agent-work-faster": {
+   "kind": "video",
+   "summary": "Interview excerpt, then laptop demo",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 3700,
+     "tags": [
+      "green_sweater_discussion",
+      "laptop_out"
+     ],
+     "shows": "a person in a green sweater talking, with no laptop in frame"
+    },
+    {
+     "start_ms": 3700,
+     "end_ms": 7000,
+     "tags": [
+      "presenter_close"
+     ],
+     "shows": "the presenter close-up"
+    },
+    {
+     "start_ms": 7000,
+     "end_ms": 11000,
+     "tags": [
+      "laptop_presenter"
+     ],
+     "shows": "the presenter at an open laptop"
+    }
+   ]
+  },
+  "cursor/demo-first-review": {
+   "kind": "video",
+   "summary": "Presenter at laptop",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 3700,
+     "tags": [
+      "laptop_presenter"
+     ],
+     "shows": "the presenter seated at an open laptop"
+    },
+    {
+     "start_ms": 3700,
+     "end_ms": 12000,
+     "tags": [
+      "presenter_close"
+     ],
+     "shows": "the presenter close-up"
+    }
+   ]
+  },
+  "hersheys/creme-bars-15s": {
+   "kind": "video",
+   "summary": "Train rider eats the bar, dancers, end card",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 3500,
+     "tags": [
+      "rider_holding_bar"
+     ],
+     "shows": "a train rider in a yellow top holding and biting the bar"
+    },
+    {
+     "start_ms": 12000,
+     "end_ms": 15020,
+     "tags": [
+      "end_card"
+     ],
+     "shows": "two wrapped bars over “New HERSHEY’S Creme Bars”"
+    }
+   ]
+  },
+  "hersheys/creme-bars-6s": {
+   "kind": "video",
+   "summary": "Pack shots, dancers",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 1500,
+     "tags": [
+      "salted_caramel_wrapper",
+      "pack_shot"
+     ],
+     "shows": "a hand holding a legible Salted Caramel Creme wrapper"
+    },
+    {
+     "start_ms": 1500,
+     "end_ms": 2900,
+     "tags": [
+      "affogato_wrapper",
+      "pack_shot"
+     ],
+     "shows": "a hand holding an Affogato wrapper"
+    },
+    {
+     "start_ms": 2900,
+     "end_ms": 6050,
+     "tags": [
+      "dancers"
+     ],
+     "shows": "dancers on the train under “New HERSHEY’S Creme Bars”"
+    }
+   ]
+  },
+  "amazon/grocery-fiber-staples": {
+   "kind": "video",
+   "summary": "Porch, app screen, kitchen counter",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 2300,
+     "tags": [
+      "porch"
+     ],
+     "shows": "the host walking past Amazon Grocery bags"
+    },
+    {
+     "start_ms": 2300,
+     "end_ms": 4900,
+     "tags": [
+      "app_screen"
+     ],
+     "shows": "the “Low prices, every day.” phone screen"
+    },
+    {
+     "start_ms": 4900,
+     "end_ms": 11700,
+     "tags": [
+      "kitchen_counter"
+     ],
+     "shows": "the host with a mug at a kitchen counter, with no family table"
+    },
+    {
+     "start_ms": 11700,
+     "end_ms": 15020,
+     "tags": [
+      "end_card"
+     ],
+     "shows": "an Amazon Grocery bag under “Spend less. Smile more.”"
+    }
+   ]
+  },
+  "amazon/grocery-feeding-a-household": {
+   "kind": "video",
+   "summary": "Porch, app screen, family table",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 2300,
+     "tags": [
+      "porch"
+     ],
+     "shows": "the host walking past Amazon Grocery bags"
+    },
+    {
+     "start_ms": 2300,
+     "end_ms": 5800,
+     "tags": [
+      "app_screen"
+     ],
+     "shows": "the “Low prices, every day.” phone screen"
+    },
+    {
+     "start_ms": 5800,
+     "end_ms": 11700,
+     "tags": [
+      "meal_table"
+     ],
+     "shows": "the host and children around a full shared meal table"
+    },
+    {
+     "start_ms": 11700,
+     "end_ms": 15020,
+     "tags": [
+      "end_card"
+     ],
+     "shows": "an Amazon Grocery bag under “Spend less. Smile more.”"
+    }
+   ]
+  },
+  "cadbury/secret-santa-jeff-6s": {
+   "kind": "video",
+   "summary": "Postal booth, message board, blind closes",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 600,
+     "tags": [
+      "booth_closed",
+      "postal_sign"
+     ],
+     "shows": "the Cadbury Secret Santa Postal Service booth with the blind down"
+    },
+    {
+     "start_ms": 600,
+     "end_ms": 4700,
+     "tags": [
+      "postal_sign",
+      "message_board",
+      "live_performer"
+     ],
+     "shows": "a presenter in the booth holding the purple board “Send a free gift secretly”"
+    },
+    {
+     "start_ms": 4700,
+     "end_ms": 6040,
+     "tags": [
+      "booth_closed",
+      "postal_sign"
+     ],
+     "shows": "the Secret Santa blind"
+    }
+   ]
+  },
+  "cadbury/secret-santa-jeff-15s": {
+   "kind": "video",
+   "summary": "Postal booth with two message boards",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 1000,
+     "tags": [
+      "booth_closed",
+      "postal_sign"
+     ],
+     "shows": "the closed booth"
+    },
+    {
+     "start_ms": 1000,
+     "end_ms": 6300,
+     "tags": [
+      "postal_sign",
+      "message_board",
+      "live_performer"
+     ],
+     "shows": "the board “Send a free gift secretly”"
+    },
+    {
+     "start_ms": 7800,
+     "end_ms": 11800,
+     "tags": [
+      "postal_sign",
+      "poster_board",
+      "live_performer"
+     ],
+     "shows": "the board “Look out for posters where you live”"
+    }
+   ]
+  },
+  "cadbury/secret-santa-shushing-santa-10s": {
+   "kind": "video",
+   "summary": "Animated card, no performer",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 1000,
+     "tags": [
+      "graphic_card",
+      "gift_promise",
+      "search_line"
+     ],
+     "shows": "“Send a free gift secretly to someone special.” with “Search Cadbury Secret Santa” below"
+    },
+    {
+     "start_ms": 1000,
+     "end_ms": 10000,
+     "tags": [
+      "graphic_card",
+      "gift_promise",
+      "search_line",
+      "santa"
+     ],
+     "shows": "the shushing Santa under the same gift line and search line"
+    }
+   ]
+  },
+  "barnes-and-noble/calico-critters-country-home": {
+   "kind": "video",
+   "summary": "Playset opens, play scenes, box shot",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 5100,
+     "tags": [
+      "country_home"
+     ],
+     "shows": "the Red Roof Country Home opening to show its rooms"
+    },
+    {
+     "start_ms": 5100,
+     "end_ms": 11000,
+     "tags": [
+      "play_scene"
+     ],
+     "shows": "children moving the critters around the rooms"
+    },
+    {
+     "start_ms": 27000,
+     "end_ms": 30000,
+     "tags": [
+      "box_shot"
+     ],
+     "shows": "the boxed gift set"
+    }
+   ]
+  },
+  "barnes-and-noble/calico-critters-cozy-cottage": {
+   "kind": "video",
+   "summary": "Cottage, children playing, box shot",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 2500,
+     "tags": [
+      "cozy_cottage"
+     ],
+     "shows": "the Cozy Cottage with the critters outside"
+    },
+    {
+     "start_ms": 2500,
+     "end_ms": 5000,
+     "tags": [
+      "play_scene"
+     ],
+     "shows": "children playing with the cottage"
+    },
+    {
+     "start_ms": 12000,
+     "end_ms": 15020,
+     "tags": [
+      "box_shot"
+     ],
+     "shows": "the boxed Cozy Cottage starter set"
+    }
+   ]
+  },
+  "bose/coastal-quietcomfort-headphones": {
+   "kind": "video",
+   "summary": "Collection card, model in blue headphones",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 2100,
+     "tags": [
+      "collection_card"
+     ],
+     "shows": "the “Coastal limited-edition collection” card with headphones and earbuds"
+    },
+    {
+     "start_ms": 2100,
+     "end_ms": 8800,
+     "tags": [
+      "quietcomfort",
+      "headphones"
+     ],
+     "shows": "a model wearing light-blue QuietComfort headphones"
+    }
+   ]
+  },
+  "dailyobjects/stack-leatherette-camera-control": {
+   "kind": "video",
+   "summary": "Case assembles on screen, details",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 1000,
+     "tags": [
+      "black_open"
+     ],
+     "shows": "a dark screen with no product visible"
+    },
+    {
+     "start_ms": 1000,
+     "end_ms": 5300,
+     "tags": [
+      "case_assembles"
+     ],
+     "shows": "the dark-red case building up on screen"
+    },
+    {
+     "start_ms": 5300,
+     "end_ms": 7000,
+     "tags": [
+      "camera_cutout"
+     ],
+     "shows": "the camera cutout and side button"
+    }
+   ]
+  },
+  "red-bull/festive-plans-1": {
+   "kind": "video",
+   "summary": "Getting-together edit, vertical",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 2000,
+     "tags": [
+      "festive_montage"
+     ],
+     "shows": "two people on dancing reindeer, with no pack in view"
+    },
+    {
+     "start_ms": 2000,
+     "end_ms": 4300,
+     "tags": [
+      "can_in_hand"
+     ],
+     "shows": "a reindeer drinking from a can"
+    },
+    {
+     "start_ms": 4300,
+     "end_ms": 6000,
+     "tags": [
+      "cans_sleigh"
+     ],
+     "shows": "two cans in a sleigh under “Red Bull gives you wiiings”"
+    }
+   ]
+  },
+  "red-bull/festive-plans-2": {
+   "kind": "video",
+   "summary": "Weekend edit, 4:5",
+   "timeline": [
+    {
+     "start_ms": 0,
+     "end_ms": 2000,
+     "tags": [
+      "festive_montage"
+     ],
+     "shows": "two people on dancing reindeer, with no pack in view"
+    },
+    {
+     "start_ms": 2000,
+     "end_ms": 4300,
+     "tags": [
+      "can_in_hand"
+     ],
+     "shows": "a reindeer drinking from a can"
+    },
+    {
+     "start_ms": 4300,
+     "end_ms": 6000,
+     "tags": [
+      "cans_sleigh"
+     ],
+     "shows": "two cans in a sleigh under “Red Bull gives you wiiings”"
+    }
+   ]
+  },
+  "amul/nashik-scooping-parlour": {
+   "kind": "image",
+   "summary": "A blue Amul ice-cream parlour. The lower quarter prints an address in Waluj Mahanagar, Sambhajinagar, which is not the Panchvati, Nashik parlour.",
+   "tags": [
+    "storefront",
+    "other_city_address"
+   ],
+   "printed_address": {
+    "text": "Waluj Mahanagar, Sambhajinagar, Maharashtra-431136",
+    "town": "Sambhajinagar",
+    "where": "the lower part of the image"
+   }
+  },
+  "amul/parbhani-parlour": {
+   "kind": "image",
+   "summary": "A red Amul kiosk with the address Vidya Nagar, Nandkheda Road, Parbhani.",
+   "tags": [
+    "storefront",
+    "parbhani_address"
+   ],
+   "printed_address": {
+    "text": "Vidya Nagar, Nandkheda Road, Parbhani",
+    "town": "Parbhani",
+    "where": "the image"
+   }
+  },
+  "apple/android-trade-in": {
+   "kind": "image",
+   "summary": "A black iPhone shown front and back.",
+   "tags": [
+    "dark_device"
+   ]
+  },
+  "apple/iphone-trade-in": {
+   "kind": "image",
+   "summary": "A silver iPhone shown front and back.",
+   "tags": [
+    "silver_device"
+   ]
+  },
+  "att/bring-your-phone-still": {
+   "kind": "image",
+   "summary": "Four hands holding different phones under “AT&T unlimited starting at $25/mo per line for 4 lines”.",
+   "tags": [
+    "price_card",
+    "four_phones"
+   ]
+  },
+  "bose/coastal-sport-open-earbuds": {
+   "kind": "image",
+   "summary": "“Flex a cool hue” with a close-up of a blue open-ear clip.",
+   "tags": [
+    "open_earbuds"
+   ]
+  },
+  "chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+   "kind": "image",
+   "summary": "One cocoa-topped Da Hong Pao cup with a small tea inset.",
+   "tags": [
+    "single_cup",
+    "da_hong_pao",
+    "cocoa_top"
+   ]
+  },
+  "chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+   "kind": "image",
+   "summary": "Two matcha cups side by side, one with a green top.",
+   "tags": [
+    "two_cups",
+    "matcha",
+    "green_top"
+   ]
+  },
+  "chagee/gallery": {
+   "kind": "image",
+   "summary": "A gallery of the Da Hong Pao cap cup, the two matcha cups and the hot Da Hong Pao cup.",
+   "tags": [
+    "gallery",
+    "da_hong_pao",
+    "matcha"
+   ]
+  },
+  "dailyobjects/stack-leatherette-fit-and-finish-gallery": {
+   "kind": "image",
+   "summary": "An eight-card gallery that opens on several case colors and shows a dark-red case in hand on card 3.",
+   "tags": [
+    "gallery",
+    "multi_color_cover",
+    "dark_red_in_hand"
+   ]
+  },
+  "dailyobjects/stack-leatherette-fit-and-finish-single": {
+   "kind": "image",
+   "summary": "One photo of a hand holding a dark-red case with the camera cutout visible.",
+   "tags": [
+    "single_image",
+    "dark_red_in_hand",
+    "camera_cutout"
+   ]
+  },
+  "draftkings/battle-royale-app": {
+   "kind": "image",
+   "summary": "The “Introducing Battle Royale” title card.",
+   "tags": [
+    "battle_royale"
+   ]
+  },
+  "draftkings/football-season-app": {
+   "kind": "image",
+   "summary": "A $50,000 winning-lineup card over a football field.",
+   "tags": [
+    "football_season",
+    "prize_claim"
+   ]
+  },
+  "flipkart/apparel-first-order": {
+   "kind": "image",
+   "summary": "A model in a black polo shirt.",
+   "tags": [
+    "apparel"
+   ]
+  },
+  "flipkart/pet-accessory-first-order": {
+   "kind": "image",
+   "summary": "A red textured disc product shot.",
+   "tags": [
+    "accessory"
+   ]
+  },
+  "ikea/free-kit-family-context": {
+   "kind": "image",
+   "summary": "A woman holding a drill beside an upright dresser and a child, under “Anchoring furniture keeps homes safer”.",
+   "tags": [
+    "anchoring_headline",
+    "upright_dresser",
+    "drill"
+   ]
+  },
+  "ikea/wall-anchoring-dresser": {
+   "kind": "image",
+   "summary": "A tilted dresser with open drawers under “Anchoring furniture keeps homes safer”.",
+   "tags": [
+    "anchoring_headline",
+    "tilted_dresser"
+   ]
+  },
+  "ikea/wall-anchoring-family-safety": {
+   "kind": "image",
+   "summary": "A tilted dresser with open drawers under “Anchoring furniture keeps homes safer”.",
+   "tags": [
+    "anchoring_headline",
+    "tilted_dresser"
+   ]
+  },
+  "ikea/wall-anchoring-general": {
+   "kind": "image",
+   "summary": "A tilted dresser with open drawers and no headline on the image.",
+   "tags": [
+    "tilted_dresser",
+    "no_headline"
+   ]
+  },
+  "linkedin/designed-to-work": {
+   "kind": "image",
+   "summary": "A person lying on an odd chair with a laptop, under “Cut the bull$pend”",
+   "tags": [
+    "designed_to_work"
+   ]
+  },
+  "linkedin/views-without-conversions": {
+   "kind": "image",
+   "summary": "A person waving away smoke at a desk, under “Cut the bull$pend”",
+   "tags": [
+    "views_without_conversions"
+   ]
+  },
+  "nike/air-monarch-on-and-off-field": {
+   "kind": "image",
+   "summary": "A white Air Monarch IV with a navy-outlined Swoosh.",
+   "tags": [
+    "white_shoe",
+    "contrast_swoosh"
+   ]
+  },
+  "nike/air-monarch-work": {
+   "kind": "image",
+   "summary": "An all-black Air Monarch IV.",
+   "tags": [
+    "black_shoe"
+   ]
+  },
+  "nvidia/ai-factory-build": {
+   "kind": "image",
+   "summary": "An engineer fitting a DGX system into a rack.",
+   "tags": [
+    "ai_factory_build"
+   ]
+  },
+  "nvidia/ai-factory-roi": {
+   "kind": "image",
+   "summary": "An empty data-center aisle of DGX racks.",
+   "tags": [
+    "datacenter_aisle"
+   ]
+  },
+  "postman/api-platform-finserv-guide": {
+   "kind": "image",
+   "summary": "A guide cover titled “Platform Engineering for Financial Services”.",
+   "tags": [
+    "finserv_cover"
+   ]
+  },
+  "postman/api-platform-guide": {
+   "kind": "image",
+   "summary": "A guide cover titled “API Platform Engineering”, with no industry label.",
+   "tags": [
+    "general_cover"
+   ]
+  },
+  "puma/app-early-access": {
+   "kind": "image",
+   "summary": "Two people in PUMA outfits beside a speaker.",
+   "tags": [
+    "early_access"
+   ]
+  },
+  "puma/app-exclusive-drops": {
+   "kind": "image",
+   "summary": "A woman holding a phone in a PUMA track jacket.",
+   "tags": [
+    "phone_in_hand"
+   ]
+  },
+  "ramp/ai-cost-ownership": {
+   "kind": "image",
+   "summary": "“AI costs. Clearer ownership.” above “See spend by team, project or key where available”",
+   "tags": [
+    "ownership_breakdown"
+   ]
+  },
+  "ramp/ai-spend-visibility": {
+   "kind": "image",
+   "summary": "“AI spend changed. Know why.” above “Trace changes by provider and model”",
+   "tags": [
+    "provider_model_breakdown"
+   ]
+  },
+  "renault/discover-kangoo": {
+   "kind": "image",
+   "summary": "A white van titled “Renault Kangoo Van”, with no electric trim in the art.",
+   "tags": [
+    "generic_van_title"
+   ]
+  },
+  "renault/kangoo-electric-test-drive": {
+   "kind": "image",
+   "summary": "A white van titled “Renault Kangoo E-Tech Electric”.",
+   "tags": [
+    "e_tech_title"
+   ]
+  },
+  "target/airpods-max-sound-waves": {
+   "kind": "image",
+   "summary": "Nested AirPods Max 2 headphones in several colors.",
+   "tags": [
+    "airpods_max_2"
+   ]
+  },
+  "target/airpods-max-product-still": {
+   "kind": "image",
+   "summary": "A pair of white in-ear AirPods, which does not match the AirPods Max copy.",
+   "tags": [
+    "airpods_mismatch"
+   ]
+  },
+  "target/apple-holiday-assortment": {
+   "kind": "image",
+   "summary": "“Give the gift of whoa!” with phones, an iPad keyboard and an AirTag.",
+   "tags": [
+    "assortment"
+   ]
+  },
+  "target/apple-watch-series-12": {
+   "kind": "image",
+   "summary": "Two Apple Watch Series 12 faces under “The most accurate heart rate sensing in a wearable.”",
+   "tags": [
+    "apple_watch"
+   ]
+  }
+ }
+}
