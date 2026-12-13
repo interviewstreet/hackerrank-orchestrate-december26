@@ -185,13 +185,13 @@ def test_candidate_filter_requires_eligible_scope_campaign_ad_and_current_known_
            {"ad_id": "ad_03", "campaign_id": "campaign_99", "ad_source": "campaign"},
            {"ad_id": "ad_04", "campaign_id": "campaign_03", "ad_source": "campaign"}]
     limits = {("eligible", "ad_01"): [{"limit_id": "lim", "effective_on": "2026-01-01", "reported_on": "2026-01-01",
-                                                  "max_spend_usd": 40, "remaining_capacity": 3}],
+                                                  "max_spend_usd": 40, "remaining_capacity": 3, "remaining_capacity_unit": "USD"}],
               ("ineligible", "ad_01"): [{"limit_id": "lim2", "effective_on": "2026-01-01", "reported_on": "2026-01-01",
-                                                   "max_spend_usd": 40, "remaining_capacity": 3}],
+                                                   "max_spend_usd": 40, "remaining_capacity": 3, "remaining_capacity_unit": "USD"}],
               ("eligible", "ad_02"): [{"limit_id": "lim3", "effective_on": "2026-01-01", "reported_on": "2026-01-01",
-                                                   "max_spend_usd": 40, "remaining_capacity": 3}],
+                                                   "max_spend_usd": 40, "remaining_capacity": 3, "remaining_capacity_unit": "USD"}],
               ("eligible", "ad_04"): [{"limit_id": "future", "effective_on": "2027-01-01", "reported_on": "2026-01-01",
-                                                   "max_spend_usd": 40, "remaining_capacity": 3}]}
+                                                   "max_spend_usd": 40, "remaining_capacity": 3, "remaining_capacity_unit": "USD"}]}
     class Package:
         eligible_scopes = [_record(s) for s in (scopes[0], scopes[3])]
     req = parse_request(request_row())
@@ -199,6 +199,7 @@ def test_candidate_filter_requires_eligible_scope_campaign_ad_and_current_known_
     assert [(c.ad_id, c.scope["scope_id"], c.max_allocation_usd) for c in found] == [("ad_01", "eligible", Decimal("40"))]
     assert stats["excluded_missing_scope_cap"] == 2
     assert stats["excluded_missing_ad_limit"] >= 1
+    assert stats["excluded_undocumented_capacity_unit"] == 0
 
 
 def test_candidate_filter_rejects_null_capacity_zero_capacity_and_ambiguous_limits():
@@ -226,6 +227,18 @@ def test_candidate_filter_rejects_zero_capacity():
     assert stats["excluded_zero_capacity"] == 1
 
 
+def test_candidate_filter_rejects_positive_capacity_without_explicit_usd_unit():
+    ads = [{"ad_id": "ad_01", "campaign_id": "campaign_03", "ad_source": "campaign"}]
+    scope = {"scope_id": "s1", "eligible": 1, "max_spend_usd": 100}
+    limits = {("s1", "ad_01"): [{"limit_id": "unitless", "effective_on": "2026-01-01",
+        "reported_on": "2026-01-01", "max_spend_usd": 50, "remaining_capacity": 7}]}
+    class Package:
+        eligible_scopes = [_record(scope)]
+    found, stats = CandidateFilter(FakeRepository(ads, limits)).find(parse_request(request_row()), Package())
+    assert found == []
+    assert stats["excluded_undocumented_capacity_unit"] == 1
+
+
 def test_candidate_filter_uses_latest_effective_published_limit_as_of_cutoff():
     ads = [{"ad_id": "ad_01", "campaign_id": "campaign_03", "ad_source": "campaign"}]
     scope = {"scope_id": "s1", "eligible": 1, "max_spend_usd": 100}
@@ -241,7 +254,7 @@ def test_candidate_filter_uses_latest_effective_published_limit_as_of_cutoff():
     assert stats["excluded_zero_capacity"] == 1
 
 
-def test_real_candidate_audit_finds_sample_slot_but_no_scored_slot():
+def test_real_candidate_audit_rejects_undocumented_capacity_for_sample_and_scored_requests():
     from evidence.repository import Repository
     repository = Repository(ROOT)
     selector = CandidateFilter(repository)
@@ -251,9 +264,7 @@ def test_real_candidate_audit_finds_sample_slot_but_no_scored_slot():
     class SamplePackage:
         eligible_scopes = [_record(s) for s in repository.scopes_by_case(sample_req.case_id) if s["eligible"] == 1]
     sample_candidates, _ = selector.find(sample_req, SamplePackage())
-    assert [(x.ad_id, x.scope["scope_id"], x.limit["limit_id"]) for x in sample_candidates] == [
-        ("ad_12", "scope_110", "ad-limit_01")
-    ]
+    assert sample_candidates == []
     scored = list(csv.DictReader(open(ROOT / "dataset/marketing_requests.csv", encoding="utf-8-sig")))
     for raw in scored:
         req = parse_request(raw)
