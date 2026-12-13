@@ -17,6 +17,7 @@ from .executable import build_executable_candidates
 from .metrics import MetricExecutor
 from .output import build_output_row
 from .requests import ParsedRequest, RequestValidationError, parse_request
+from llm.context import build_engine_context
 
 logger = logging.getLogger(__name__)
 
@@ -39,6 +40,7 @@ class RecommendationEngine:
         self.candidate_filter = CandidateFilter(self.repo)
         self.video_diagnostics = VideoSegmentDiagnostic()
         self.candidate_diagnostics: dict[str, dict[str, int]] = {}
+        self.last_reasoning_context: dict[str, Any] = {}
 
     def process(self, row: dict[str, Any]) -> tuple[dict[str, str], Decimal]:
         case_id = str(row.get("case_id") or "unknown")
@@ -77,6 +79,14 @@ class RecommendationEngine:
             row_out = build_output_row(request.case_id, budget, primary, secondary, refs, reason,
                                        allocations=allocations, creative=creative, comparisons=comparisons,
                                        placements=placements)
+            try:
+                self.last_reasoning_context = build_engine_context(
+                    package, candidates, candidate_stats, primary_eval, secondary_eval, allocations
+                )
+            except Exception as context_exc:
+                # Optional reasoning context must never alter a deterministic decision.
+                logger.warning("case %s reasoning context unavailable: %s", case_id, context_exc)
+                self.last_reasoning_context = {"context_error": str(context_exc)}
             return row_out, budget
         except Exception as exc:
             logger.exception("case %s failed", case_id)
@@ -92,9 +102,11 @@ class RecommendationEngine:
                              "status": "unavailable", "operator": row.get("secondary_operator") or None,
                              "limit": limit, "meets_limit": None}
             rationale = f"No allocation was made because this request could not be processed safely: {type(exc).__name__}: {exc}."
-            return build_output_row(case_id, budget, primary, secondary, [
+            row_out = build_output_row(case_id, budget, primary, secondary, [
                 {"source_id": case_id, "detail": f"Request processing failed: {type(exc).__name__}: {exc}"}
-            ], rationale), budget
+            ], rationale)
+            self.last_reasoning_context = {"metric_blockers": {"processing_error": str(exc)}}
+            return row_out, budget
 
     @staticmethod
     def _allocate(request: ParsedRequest, candidates) -> list[dict]:
