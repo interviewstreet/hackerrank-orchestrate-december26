@@ -285,31 +285,76 @@ class ScopedAgentTools:
             for aid, ad_ds in sorted(by_ad.items()):
                 m = compute_scope_ad_metrics(self.ret, self.req, scope, self._campaign_ads[aid], ad_ds)
                 if m is not None:
-                    summaries.append(m)
+                    summaries.append({
+                        "ad_id": m["ad_variant_id"],
+                        "scope_id": m["scope"]["scope_id"],
+                        "eligible": m["scope_eligible"],
+                        "spend": m["spend_usd"],
+                        "outcomes": m["qualifying_outcomes"],
+                        "primary": {"val": m["primary"]["value"], "st": m["primary"]["status"]},
+                        "secondary": {
+                            "val": m["secondary"]["value"],
+                            "st": m["secondary"]["status"],
+                            "ok": m["secondary"]["meets_limit"],
+                            "num": m["secondary_numerator"],
+                            "den": m["secondary_denominator"],
+                        },
+                        "deliveries": m["delivery_ids"],
+                        "reports": m["outcome_report_ids"] + m["secondary_report_ids"],
+                    })
                 lim = self.ret.get_effective_ad_limit(sid, aid, self.as_of)
                 if lim:
-                    limits.append(lim)
+                    limits.append({
+                        "limit_id": lim["limit_id"],
+                        "scope_id": lim["scope_id"],
+                        "ad_id": lim["ad_id"],
+                        "max_spend_usd": lim["max_spend_usd"],
+                        "rem_cap": lim["remaining_capacity"],
+                        "reason": (lim.get("reason") or "")[:180],
+                    })
                 if aid not in creatives:
                     ad = self._campaign_ads[aid]
                     creatives[aid] = {
                         "ad_id": aid,
-                        "ad_copy": ad.get("ad_copy"),
+                        "copy": (ad.get("ad_copy") or "")[:160],
                         "cta": ad.get("cta"),
-                        "media_path": ad.get("media_path"),
-                        "ad_source": ad.get("ad_source"),
+                        "media": ad.get("media_path") or None,
                     }
 
-        return json.dumps({
+        bundle: Dict[str, Any] = {
             "campaign_id": self.campaign_id,
-            "brief_title": brief["title"] if brief else self.campaign_id,
-            "brief_summary": (brief["raw_text"][:600] if brief else ""),
-            "scopes": scopes_out,
-            "scope_ad_summaries": summaries,
-            "ad_limits": limits,
-            "ab_comparisons": ab_out,
+            "brief": (brief["raw_text"][:280] if brief else ""),
+            "scopes": [
+                {
+                    "scope_id": s["scope_id"],
+                    "region": s["region"] or s["country"],
+                    "audience": (s["audience"] or "")[:70],
+                    "eligible": s["eligible"],
+                    "cap": s["max_spend_usd"],
+                }
+                for s in scopes_out
+            ],
+            "summaries": summaries,
             "creatives": list(creatives.values()),
-            "video_segments_by_delivery": video_segments,
-        }, ensure_ascii=False)
+        }
+        if limits:
+            bundle["ad_limits"] = limits
+        if ab_out:
+            bundle["ab_comparisons"] = ab_out
+        if video_segments:
+            bundle["video_segments"] = video_segments
+
+        return json.dumps(bundle, separators=(",", ":"), ensure_ascii=False)
+
+    def get_focused_callable_map(self) -> Dict[str, Callable]:
+        """Compact 5-tool set minimizing schema token overhead while preserving drill-down & vision."""
+        return {
+            "get_case_evidence_bundle": self.get_case_evidence_bundle,
+            "get_primary_outcomes": self.get_primary_outcomes,
+            "get_secondary_metrics": self.get_secondary_metrics,
+            "inspect_creative_media": self.inspect_creative_media,
+            "check_test_feasibility": self.check_test_feasibility,
+        }
 
     def get_callable_map(self) -> Dict[str, Callable]:
         return {

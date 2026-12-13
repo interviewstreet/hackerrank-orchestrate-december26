@@ -162,6 +162,31 @@ class TestGroqAndProviders(unittest.TestCase):
             })
             self.assertTrue(any("non-positive allocation" in e for e in errs))
 
+    def test_06_context_compression_and_evidence_completeness(self):
+        from agent.agent_tools import ScopedAgentTools
+        req = {
+            "case_id": "case_01",
+            "campaign_id": "campaign_03",
+            "question": "q",
+            "as_of": "2026-06-05",
+            "decision_deadline": "2026-06-07",
+            "budget_usd": "180.0",
+            "objective": "cost_per_outcome",
+            "success_event": "first_fulfilled_attributed_app_order",
+            "secondary_metric": "seven_day_uninstall_rate",
+            "secondary_operator": "<=",
+            "secondary_limit_pct": "10.0",
+        }
+        tools = ScopedAgentTools(self.briefs, self.ret, req)
+        raw = tools.get_case_evidence_bundle()
+        self.assertLess(len(raw), 4500)
+        b = json.loads(raw)
+        self.assertEqual(len(b["scopes"]), 2)
+        self.assertEqual(len(b["summaries"]), 4)
+        self.assertTrue(all("deliveries" in s and "reports" in s and "secondary" in s for s in b["summaries"]))
+        self.assertTrue("ad_limits" in b and "ab_comparisons" in b and "video_segments" in b)
+        self.assertEqual(len(tools.get_focused_callable_map()), 5)
+
 
 if __name__ == "__main__":
     unittest.main()

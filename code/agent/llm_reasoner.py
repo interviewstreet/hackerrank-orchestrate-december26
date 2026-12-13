@@ -133,9 +133,14 @@ class LLMReasoner:
                     errs.append("Proposed comparison must have comparison_id=null")
             return errs
 
+        tool_map = (
+            tools.get_focused_callable_map()
+            if hasattr(tools, "get_focused_callable_map")
+            else tools.get_callable_map()
+        )
         res = self.llm_client.run_agent_loop(
             request_summary,
-            tools.get_callable_map(),
+            tool_map,
             validator_fn=validator_fn,
         )
         if len(res) == 5:

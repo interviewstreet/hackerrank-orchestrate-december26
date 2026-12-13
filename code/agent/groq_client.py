@@ -29,7 +29,7 @@ def _fn_to_openai_tool(name: str, fn: Callable) -> Dict[str, Any]:
         "type": "function",
         "function": {
             "name": name,
-            "description": (inspect.getdoc(fn) or name)[:300],
+            "description": (inspect.getdoc(fn) or name).splitlines()[0][:70],
             "parameters": {"type": "object", "properties": props, "required": req},
         },
     }
@@ -52,7 +52,7 @@ class GroqLLMClient:
     """OpenAI-compatible Groq Free Tier client with tool calling, JSON mode, TPM pacing, and cache."""
 
     PROVIDER_NAME = "groq"
-    PROMPT_VERSION = "v3_groq"
+    PROMPT_VERSION = "v5_compact"
     API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
     def __init__(
@@ -186,12 +186,10 @@ class GroqLLMClient:
         openai_tools = [_fn_to_openai_tool(name, fn) for name, fn in callable_map.items()]
         system_msg = (
             self._prompt_template
-            + "\n\nCRITICAL: Never call `AgentDecisionOutput` as a tool. After calling `get_case_evidence_bundle` (and any drill-down tools), reply with plain JSON text containing exact top-level keys: "
-            + "allocations (list of {ad_variant_id, scope: {scope_id}, allocation_usd}), "
-            + "unallocated_budget_usd (number), "
-            + "creative_recommendations (list of {ad_variant_id, element, proposed_change, reference, source_id, reason}), "
-            + "comparisons (list of {status, comparison_id, arms, varied, held_fixed, finding, decision_rule, estimated_cost_usd, available_for_test_usd, fits_budget, fits_deadline}), "
-            + "uncertainties (list of strings), evidence_refs (list of {source_id, detail}), rationale (string)."
+            + "\nJSON keys: allocations ([{ad_variant_id,scope:{scope_id},allocation_usd}]), "
+            + "unallocated_budget_usd, creative_recommendations ([{ad_variant_id,element,proposed_change,reference,source_id,reason}]), "
+            + "comparisons ([{status,comparison_id,arms,varied,held_fixed,finding,decision_rule,estimated_cost_usd,available_for_test_usd,fits_budget,fits_deadline}]), "
+            + "uncertainties, evidence_refs ([{source_id,detail}]), rationale. Do not call any JSON schema name as a tool."
         )
         messages: List[Dict[str, Any]] = [
             {"role": "system", "content": system_msg},
@@ -210,14 +208,17 @@ class GroqLLMClient:
 
         try:
             for turn in range(1, max_tool_turns + 1):
+                req_payload = {
+                    "model": self.model,
+                    "messages": messages,
+                    "tools": openai_tools,
+                    "tool_choice": "auto",
+                    "temperature": 0.1,
+                }
+                if "gpt-oss" in self.model:
+                    req_payload["reasoning_effort"] = "low"
                 try:
-                    data = self._post_chat({
-                        "model": self.model,
-                        "messages": messages,
-                        "tools": openai_tools,
-                        "tool_choice": "auto",
-                        "temperature": 0.1,
-                    })
+                    data = self._post_chat(req_payload)
                 except Exception as tex:
                     # If model tried to call a non-tool like AgentDecisionOutput, break to JSON mode
                     if "Tool call validation failed" in str(tex) and turn > 1:
@@ -282,12 +283,15 @@ class GroqLLMClient:
                     "role": "user",
                     "content": "Output ONLY valid JSON matching AgentDecisionOutput schema.",
                 })
-                jdata = self._post_chat({
+                j_payload = {
                     "model": self.model,
                     "messages": messages,
                     "response_format": {"type": "json_object"},
                     "temperature": 0.0,
-                })
+                }
+                if "gpt-oss" in self.model:
+                    j_payload["reasoning_effort"] = "low"
+                jdata = self._post_chat(j_payload)
                 final_text = jdata["choices"][0]["message"]["content"]
                 decision = AgentDecisionOutput.model_validate_json(final_text).model_dump()
 
@@ -304,12 +308,15 @@ class GroqLLMClient:
                         + "; ".join(errs)
                         + ". Fix ALL violations and return valid AgentDecisionOutput JSON.",
                     })
-                    cdata = self._post_chat({
+                    c_payload = {
                         "model": self.model,
                         "messages": messages,
                         "response_format": {"type": "json_object"},
                         "temperature": 0.0,
-                    })
+                    }
+                    if "gpt-oss" in self.model:
+                        c_payload["reasoning_effort"] = "low"
+                    cdata = self._post_chat(c_payload)
                     final_text = cdata["choices"][0]["message"]["content"]
                     decision = AgentDecisionOutput.model_validate_json(final_text).model_dump()
                 else:

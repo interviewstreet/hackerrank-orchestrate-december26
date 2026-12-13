@@ -233,7 +233,7 @@ class TestLLMValidation(unittest.TestCase):
         bundle = json.loads(tools.get_case_evidence_bundle())
         self.assertEqual(bundle["campaign_id"], "campaign_03")
         self.assertEqual(len(bundle["scopes"]), 2)
-        self.assertEqual(len(bundle["scope_ad_summaries"]), 4)
+        self.assertEqual(len(bundle["summaries"]), 4)
         self.assertTrue(len(bundle["ab_comparisons"]) >= 1)
         # Missing/pending evidence drill-down works independently
         sec_pend = json.loads(tools.get_secondary_metrics("delivery_04"))
