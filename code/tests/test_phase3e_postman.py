@@ -1,0 +1,85 @@
+import csv
+import json
+import sqlite3
+from decimal import Decimal
+from pathlib import Path
+from types import SimpleNamespace
+
+from metric_registry.models import AggregationMethod, ExecutionReadiness, FormulaProvenance, PopulationClassification
+from phase3c.allocation import ExecutableCandidate
+from phase3e.postman import cost_per_unique_download, qualifying_unique_people
+from recommendation.engine import RecommendationEngine
+from recommendation.metrics import MetricEvaluation
+from recommendation.output import write_output
+
+
+def db(root: Path, filename: str, ddl: str, rows=()):
+    con = sqlite3.connect(root / "dataset" / filename)
+    try:
+        con.execute(ddl)
+        if rows:
+            con.executemany(f"INSERT INTO {ddl.split('(')[0].split()[-1]} VALUES ({','.join('?' for _ in rows[0])})", rows)
+        con.commit()
+    finally:
+        con.close()
+
+
+def test_postman_synthetic_unique_48h_secondary_and_allocation_pipeline(tmp_path):
+    root = tmp_path
+    (root / "dataset/campaign_briefs").mkdir(parents=True)
+    request = {"case_id": "postman_synthetic", "campaign_id": "campaign_05", "budget_usd": "20",
+        "objective": "cost_per_outcome", "success_event": "unique_confirmed_intended_guide_download", "as_of": "2026-12-01",
+        "secondary_metric": "synthetic_failure_rate", "secondary_operator": "<=", "secondary_limit_pct": "10", "question": ""}
+    with (root / "dataset/marketing_requests.csv").open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=list(request)); writer.writeheader(); writer.writerow(request)
+    db(root, "case_scopes.sqlite", "CREATE TABLE case_scopes(scope_id TEXT,case_id TEXT,country TEXT,region TEXT,audience TEXT,platform TEXT,channel TEXT,device TEXT,os TEXT,language TEXT,age_band TEXT,eligible INTEGER,max_spend_usd REAL)",
+       [("scope_p", "postman_synthetic", "US", "CA", "engineers", "web", "social", "mobile", "iOS", "en", "adult", 1, 50)])
+    db(root, "ads.sqlite", "CREATE TABLE ads(ad_id TEXT,campaign_id TEXT,ad_copy TEXT,cta TEXT,media_path TEXT,ad_source TEXT,brand TEXT)",
+       [("ad_p", "campaign_05", "Download guide", "Download", "", "campaign", "Postman")])
+    db(root, "delivery_report.sqlite", "CREATE TABLE delivery_report(delivery_id TEXT,scope_id TEXT,delivery_date TEXT,impressions INTEGER,clicks INTEGER,interactions INTEGER,video_starts INTEGER,spend_usd REAL,ad_id TEXT)",
+       [("delivery_p", "scope_p", "2026-11-01", 100, 3, 3, 0, 10, "ad_p")])
+    db(root, "outcome_reports.sqlite", "CREATE TABLE outcome_reports(report_id TEXT,delivery_id TEXT,event TEXT,stage TEXT,count INTEGER,reported_on TEXT,settles_on TEXT,measurement_definition TEXT)",
+       [("report_p", "delivery_p", "unique_confirmed_intended_guide_download", "outcome", 1, "2026-11-25", "2026-11-26", "Final attributed unique PDF delivery per person within 48 hours")])
+    db(root, "secondary_reports.sqlite", "CREATE TABLE secondary_reports(report_id TEXT,delivery_id TEXT,metric TEXT,numerator INTEGER,denominator INTEGER,window_days INTEGER,reported_on TEXT,settles_on TEXT)",
+       [("secondary_p", "delivery_p", "synthetic_failure_rate", 0, 2, 2, "2026-11-25", "2026-11-26")])
+    db(root, "video_segment_metrics.sqlite", "CREATE TABLE video_segment_metrics(segment_report_id TEXT,delivery_id TEXT,segment_start_ms INTEGER,segment_end_ms INTEGER,playbacks_at_start INTEGER,playbacks_at_end INTEGER,cta_clicks INTEGER,reported_on TEXT)")
+    db(root, "ab_tests.sqlite", "CREATE TABLE ab_tests(comparison_id TEXT,arm_id TEXT,delivery_id TEXT,assignment_method TEXT,changed_element TEXT,held_fixed TEXT,reported_on TEXT)")
+    db(root, "ad_limits.sqlite", "CREATE TABLE ad_limits(limit_id TEXT,scope_id TEXT,ad_id TEXT,max_spend_usd REAL,remaining_capacity INTEGER,effective_on TEXT,reported_on TEXT,reason TEXT,remaining_capacity_unit TEXT)",
+       [("limit_p", "scope_p", "ad_p", 40, 15, "2026-10-01", "2026-10-01", "synthetic USD", "USD")])
+
+    events = [
+        {"kind": "click", "person_id": "p1", "assigned_ad": "ad_p", "cohort_id": "cohort_p", "event_time": "2026-11-01T10:00:00"},
+        {"kind": "click", "person_id": "p1", "assigned_ad": "ad_p", "cohort_id": "cohort_p", "event_time": "2026-11-01T11:00:00"},
+        {"kind": "click", "person_id": "p2", "assigned_ad": "ad_p", "cohort_id": "cohort_p", "event_time": "2026-11-01T12:00:00"},
+        {"kind": "download", "person_id": "p1", "assigned_ad": "ad_p", "intended_guide": True, "pdf_delivered": True, "cohort_id": "cohort_p", "event_time": "2026-11-02T09:00:00"},
+        {"kind": "download", "person_id": "p1", "assigned_ad": "ad_p", "intended_guide": True, "pdf_delivered": True, "cohort_id": "cohort_p", "event_time": "2026-11-02T10:00:00"},
+        {"kind": "download", "person_id": "p2", "assigned_ad": "ad_p", "intended_guide": False, "pdf_delivered": True, "cohort_id": "cohort_p", "event_time": "2026-11-01T13:00:00"},
+        {"kind": "download", "person_id": "p2", "assigned_ad": "ad_p", "intended_guide": True, "pdf_delivered": True, "cohort_id": "cohort_p", "event_time": "2026-11-03T14:01:00"},
+    ]
+    assert qualifying_unique_people(events, as_of="2026-12-01T00:00:00", cohort_id="cohort_p") == {"p1"}
+    assert cost_per_unique_download(Decimal("10"), events, as_of="2026-12-01T00:00:00", cohort_id="cohort_p") == Decimal("10")
+
+    spec = SimpleNamespace(metric_spec_id="synthetic_postman_v1", campaign_id="campaign_05", metric_role="primary",
+        objective="cost_per_outcome", success_event="unique_confirmed_intended_guide_download", unit="USD/qualifying_outcome",
+        execution_readiness=ExecutionReadiness.APPROVED_FOR_CALCULATION, formula_provenance=FormulaProvenance.SOURCE_EXPLICIT,
+        population_classification=PopulationClassification.SOURCE_EXPLICIT, approval_references=("TEST-ONLY",),
+        measurement_definition_requirements=SimpleNamespace(required=True, accepted_definition_keys=("Final",)),
+        measurement_window=SimpleNamespace(kind="duration", completion_rule="48 hours elapsed"),
+        aggregation_method=AggregationMethod.COST_OVER_OUTCOME, aggregation_grain="cohort",
+        deduplication_key=("person_id",))
+    registry = SimpleNamespace(specifications=(spec,))
+    def secondary(row):
+        return MetricEvaluation("synthetic_failure_rate", Decimal("0"), "percent", "confirmed", True,
+            "synthetic finalized secondary", operator="<=", limit=Decimal("10"), meets_limit=True)
+    def executable(req, package, candidates, primary, secondary_eval):
+        c = candidates[0]
+        return [ExecutableCandidate(ad_id=c.ad_id, scope_id=c.scope["scope_id"], primary_value=primary.value,
+            direction="minimize", comparable_group="postman-synthetic:v1", primary_status="confirmed", primary_settled=True,
+            secondary_required=True, secondary_meets_limit=secondary_eval.meets_limit, evidence_refs=("report_p", "secondary_p", "limit_p"),
+            scope_max_spend_usd=Decimal("50"), ad_max_spend_usd=Decimal("40"), ad_capacity_usd=Decimal("15"))]
+    engine = RecommendationEngine(root, registry=registry,
+        calculators={spec.metric_spec_id: lambda _spec, _package: cost_per_unique_download(Decimal("10"), events, as_of="2026-12-01T00:00:00", cohort_id="cohort_p")},
+        executable_candidate_factory=executable, secondary_evaluator=secondary)
+    row, _ = engine.process(request)
+    assert json.loads(row["allocations_json"])[0]["allocation_usd"] == 15.0
+    write_output(root / "output.csv", [row], {"postman_synthetic": Decimal("20")})
