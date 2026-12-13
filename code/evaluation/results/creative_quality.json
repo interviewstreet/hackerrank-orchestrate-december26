@@ -1,0 +1,197 @@
+{
+ "recommendations": 143,
+ "labelled_defective": 45,
+ "true_positive": 44,
+ "false_positive": 20,
+ "true_negative": 78,
+ "false_negative": 1,
+ "disagreements": [
+  {
+   "outcome": "false_positive",
+   "ad": "ad_92",
+   "change": "Overlay a centered text headline above the shoe reading: 'Nike Air Monarch IV'.",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_219",
+   "change": "Overlay on-screen text reading 'Nike Air Monarch IV' in clean dark lettering across the upper portion of the i",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_117",
+   "change": "Add bold, centered on-screen text reading 'JBL Soundgear Clips' across the middle of the frame during the clos",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_114",
+   "change": "Change the caption to state the example brief and check the starter workflow before you publish.",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_29",
+   "change": "Update the caption to state that four distinct lines must be active and ports completed within seven days of c",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_107",
+   "change": "On the closing white card from 00:45.1 to 00:46.0, display a clean text heading above the Stripe logo reading:",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_41",
+   "change": "From 00:03.0 to 00:05.0, add an animated messaging chat bubble graphic floating on screen containing the text:",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_201",
+   "change": "Overlay on-screen text reading 'JBL Soundgear Clips' in centered white text across the lower third from 00:33.",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_132",
+   "change": "Add the draft-to-publish step before the high-level benefit.",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_140",
+   "change": "Add a result verification cue overlay to show expected output matching.",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_28",
+   "change": "Update the text to mention households with fewer than four eligible phones to address interest from smaller ho",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_107",
+   "change": "Add overlay text to the final end slate from 00:45.1 to 00:46.0 reading: 'Try the Payment Link workflow in tes",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_85",
+   "change": "Add on-screen text overlay at the top of the image stating: 'Check the first-order offer in the app'.",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_33",
+   "change": "Lead by asking buyers to check their phone model first.",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  },
+  {
+   "outcome": "false_negative",
+   "ad": "ad_92",
+   "change": "Add shopping bags to the image.",
+   "label": "unsupported",
+   "gate": []
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_221",
+   "change": "Add an on-screen text overlay starting at original timestamp 00:06.7 reading 'Check delivery for your ZIP code",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_173",
+   "change": "Add an on-screen text overlay above the shoe reading: 'Check available Air Monarch IV sizes before ordering.'",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_140",
+   "change": "Add a result verification cue showing the expected output to the practice run.",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_184",
+   "change": "Change the overlay text to \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first camp",
+   "label": null,
+   "gate": [
+    "the proposed wording is already in the caption"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_71",
+   "change": "Update the address text to show the Panchvati, Nashik parlour location.",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  },
+  {
+   "outcome": "false_positive",
+   "ad": "ad_188",
+   "change": "Update the address text to display the correct Panchvati, Nashik location or remove the conflicting address.",
+   "label": null,
+   "gate": [
+    "not actionable: a wording change with no new wording"
+   ]
+  }
+ ]
+}

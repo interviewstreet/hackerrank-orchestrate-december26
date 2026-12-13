@@ -1,0 +1,30 @@
+{
+ "observations": 2,
+ "ranges_checked": 72,
+ "failures": [],
+ "spans_a_cut": [
+  "case_106 ad_117 proposed_change 00:09.5 to 00:11.0",
+  "case_106 ad_117 reason 00:09.5-00:10.5",
+  "case_106 ad_117 reference 00:09.5-00:10.5",
+  "case_171 ad_68 reference 00:00.0\u201300:05.0",
+  "case_176 ad_41 proposed_change 00:03.0 to 00:05.0",
+  "case_176 ad_41 reason 00:03.0 - 00:05.0",
+  "case_176 ad_41 reference 00:03.0 - 00:05.0",
+  "case_192 ad_201 proposed_change 00:33.0 to 00:34.6",
+  "case_192 ad_201 reason 00:33.0 to 00:34.6",
+  "case_192 ad_201 reference 00:33.0 to 00:34.6",
+  "case_236 ad_13 reference 00:02.0\u201300:07.0",
+  "case_249 ad_192 reference 00:00.0\u201300:03.9",
+  "case_283 ad_41 proposed_change 00:07.0 to 00:10.0",
+  "case_283 ad_41 reason 00:07.0 to 00:10.0",
+  "case_283 ad_41 reference 00:07.0 to 00:10.0",
+  "case_304 ad_124 reference 00:00.0\u201300:11.0",
+  "case_391 ad_221 reference 00:04.9\u201300:10.5",
+  "case_407 ad_51 reference 00:26.0\u201300:28.0",
+  "case_451 ad_50 reference 00:03.0\u201300:06.0",
+  "case_581 ad_67 reference 00:00.0\u201300:05.0",
+  "case_71 ad_200 reference 00:00.4\u201300:04.4",
+  "case_82 ad_136 reference 00:00 to 00:22",
+  "case_86 ad_208 reference 00:00.0\u201300:03.1"
+ ]
+}

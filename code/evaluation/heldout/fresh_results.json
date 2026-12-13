@@ -1,0 +1,97 @@
+{
+ "first_freeze": {
+  "sentences": {
+   "binding": 48,
+   "context": 24,
+   "restate": 14,
+   "contradict": 14
+  },
+  "bases": 8,
+  "binding_complete": 48,
+  "binding_submitted_parser_read": 0,
+  "binding_trials": 384,
+  "binding_unsupported": 336,
+  "context_complete": 176,
+  "context_trials": 192,
+  "context_unsupported": 16,
+  "contradict_named_conflicting": 0,
+  "contradict_trials": 112,
+  "contradict_unsupported": 112,
+  "restate_trials": 112,
+  "restate_unsupported": 112,
+  "wrong_trials": {
+   "binding": 48,
+   "context": 16,
+   "restate": 112
+  },
+  "wrong_sentences": {
+   "binding": 6,
+   "context": 2,
+   "restate": 14
+  }
+ },
+ "current": {
+  "sentences": {
+   "binding": 48,
+   "context": 24,
+   "restate": 14,
+   "contradict": 14
+  },
+  "bases": 8,
+  "binding_complete": 48,
+  "binding_submitted_parser_read": 0,
+  "binding_trials": 384,
+  "binding_unsupported": 336,
+  "context_complete": 176,
+  "context_trials": 192,
+  "context_unsupported": 16,
+  "contradict_named_conflicting": 0,
+  "contradict_trials": 112,
+  "contradict_unsupported": 112,
+  "restate_complete": 8,
+  "restate_trials": 112,
+  "restate_unsupported": 104,
+  "wrong_trials": {
+   "binding": 48,
+   "context": 16,
+   "restate": 104
+  },
+  "wrong_sentences": {
+   "binding": 6,
+   "context": 2,
+   "restate": 13
+  }
+ },
+ "strict": {
+  "sentences": {
+   "binding": 48,
+   "context": 24,
+   "restate": 14,
+   "contradict": 14
+  },
+  "bases": 8,
+  "binding_complete": 48,
+  "binding_submitted_parser_read": 0,
+  "binding_trials": 384,
+  "binding_unsupported": 336,
+  "context_complete": 176,
+  "context_trials": 192,
+  "context_unsupported": 16,
+  "contradict_named_conflicting": 0,
+  "contradict_trials": 112,
+  "contradict_unsupported": 112,
+  "restate_complete": 8,
+  "restate_trials": 112,
+  "restate_unsupported": 104,
+  "wrong_trials": {
+   "binding": 48,
+   "context": 16,
+   "restate": 104
+  },
+  "wrong_sentences": {
+   "binding": 6,
+   "context": 2,
+   "restate": 13
+  }
+ }
+}

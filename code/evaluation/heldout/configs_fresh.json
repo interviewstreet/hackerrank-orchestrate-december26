@@ -1,0 +1,46 @@
+{
+ "deterministic": {
+  "binding_stopped": 384,
+  "binding_trials": 384,
+  "completed_money_differs": 0,
+  "context_stopped": 56,
+  "context_trials": 192,
+  "contradict_named": 112,
+  "contradict_stopped": 112,
+  "contradict_trials": 112,
+  "restate_stopped": 104,
+  "restate_trials": 112,
+  "right": 640,
+  "stopped_but_paid": 0,
+  "trials": 800
+ },
+ "model_only": {
+  "binding_stopped": 288,
+  "binding_trials": 384,
+  "context_stopped": 0,
+  "context_trials": 192,
+  "contradict_named": 112,
+  "contradict_stopped": 112,
+  "contradict_trials": 112,
+  "no_reply": 16,
+  "restate_stopped": 0,
+  "restate_trials": 112,
+  "right": 704,
+  "trials": 800
+ },
+ "combined": {
+  "binding_stopped": 288,
+  "binding_trials": 384,
+  "completed_money_differs": 0,
+  "context_stopped": 0,
+  "context_trials": 192,
+  "contradict_named": 112,
+  "contradict_stopped": 112,
+  "contradict_trials": 112,
+  "restate_stopped": 0,
+  "restate_trials": 112,
+  "right": 704,
+  "stopped_but_paid": 0,
+  "trials": 800
+ }
+}

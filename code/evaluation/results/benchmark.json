@@ -1,0 +1,2098 @@
+[
+ {
+  "case_id": "case_68",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.79",
+    "ambiguity 0.78"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7869234017835445,
+   "ambiguity": 0.7777699261087548,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Overlay a centered text headline above the shoe reading: 'Nike Air Monarch IV'.",
+   "short_change": "Add centered headline text reading 'Nike Air Monarch IV' above the shoe",
+   "reference": "across the entire image: A product photo of a white Nike Air Monarch IV shoe on a plain white background with no overlay text.",
+   "reason": "Today: across the entire image: A product photo of a white Nike Air Monarch IV shoe on a plain white background with no overlay text. Adding the product name directly as headline text over the image borrows the peer's prominent top text placement to immediately identify the featured footwear model. This tests whether clear on-image product labeling improves shopper engagement. Technique borrowed from the peer ad: Large centered headline text positioned above the featured products ('Up to 40% off select styles').",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "source_id": "ad_92",
+     "text": "See available sizes for the Nike Air Monarch IV."
+    },
+    {
+     "source_id": "brief:campaign_20",
+     "text": "Sell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas."
+    }
+   ],
+   "peer_detail": "Large centered headline text positioned above the featured products ('Up to 40% off select styles')."
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Available in multiple sizes' to the center of the image to highlight product availability.",
+   "short_change": "Add 'Available in multiple sizes' to the image",
+   "reference": "center of the image: The image currently shows only the Nike Air Monarch IV sneaker on a white background with no additional text.",
+   "reason": "Today: center of the image: The image currently shows only the Nike Air Monarch IV sneaker on a white background with no additional text. The current creative lacks a clear call to action or benefit beyond the caption. Adding this text directly on the image reinforces the caption's message about size availability and encourages users to click. Technique borrowed from the peer ad: The peer ad (ad_95) uses a clear, value-driven offer ('Up to 40% off select styles') to encourage engagement.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "See available sizes for the Nike Air Monarch IV.",
+     "source_id": "ad_92"
+    }
+   ],
+   "peer_detail": "The peer ad (ad_95) uses a clear, value-driven offer ('Up to 40% off select styles') to encourage engagement."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "A still image shows a white and navy blue Nike Air Monarch sneaker positioned horizontally against a plain white background, facing left. The sneaker is primarily white leather with dark navy blue accents, including the iconic Nike swoosh logo on the side, the word \"AIR\" printed in a rectangular badge near the heel, and the outsole. The image has no audio, and the moment carries no message. On-screen text: \"AIR\" appears on the side near the heel area of the shoe.",
+   "At 0:00, on a light beige background, the New Balance logo is centered at the top. Below it, the text \"Up to 40% off select styles\" appears. In the lower center, three shopping bags are displayed: a small white bag with red tissue paper on the left, a medium red bag with white tissue paper in the middle, and a medium grey bag with white tissue paper on the right. All bags feature the \"new balance\" branding. At the bottom of the image, smaller text reads: \"Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer.\""
+  ],
+  "agent_usage": {
+   "calls": 8,
+   "input_tokens": 27774,
+   "output_tokens": 581,
+   "cost_usd": 0.007815,
+   "seconds": 26.0,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 13428,
+   "output_tokens": 593,
+   "cost_usd": 0.007328,
+   "seconds": 21.6,
+   "calls_without_timing": 1
+  },
+  "agent_wall_seconds": 54.1
+ },
+ {
+  "case_id": "case_78",
+  "routing": {
+   "route": "advisor",
+   "why": [],
+   "complexity": "strategic",
+   "confidence": 0.6470555673336672,
+   "ambiguity": 0.5308605228009304,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Overlay on-screen text reading 'Nike Air Monarch IV' in clean dark lettering across the upper portion of the image above the shoe, keeping the white shoe with light upper and contrasting Swoosh unchanged.",
+   "short_change": "Add 'Nike Air Monarch IV' text overlay above the shoe",
+   "reference": "middle-right shoe upper and heel area: White Nike Air Monarch IV shoe with a dark contrasting Swoosh and 'AIR' text on the heel against a plain white background without headline text",
+   "reason": "Today: middle-right shoe upper and heel area: White Nike Air Monarch IV shoe with a dark contrasting Swoosh and 'AIR' text on the heel against a plain white background without headline text. Adding the model name directly on the still image tests whether prominent visual product identification improves retained orders while maintaining the approved light upper and contrasting Swoosh presentation.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "The white SKU display is the only approved presentation for this placement.",
+     "source_id": "ad-limit_927"
+    },
+    {
+     "text": "The still must visibly show a light upper and contrasting Swoosh.",
+     "source_id": "ad-limit_927"
+    },
+    {
+     "text": "caption: See available sizes for the Nike Air Monarch IV before ordering.",
+     "source_id": "ad_219"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Check availability' to the top right corner of the image to encourage users to view sizes.",
+   "short_change": "Add 'Check availability' text to the image",
+   "reference": "image: The image shows the white and navy blue Nike Air Monarch IV sneaker.",
+   "reason": "Today: image: The image shows the white and navy blue Nike Air Monarch IV sneaker. Adding a direct prompt to check availability aligns with the caption's goal of having users see sizes before ordering, potentially increasing engagement. Technique borrowed from the peer ad: The peer ad uses a clear, direct call to action to check availability.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "See available sizes for the Nike Air Monarch IV before ordering.",
+     "source_id": "ad_219"
+    }
+   ],
+   "peer_detail": "The peer ad uses a clear, direct call to action to check availability."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: the ad is a still image, so it has no video or timestamps"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "A still image shows a white and navy blue Nike Air Monarch sneaker positioned horizontally against a plain white background, facing left. The sneaker is primarily white leather with dark navy blue accents, including the iconic Nike swoosh logo on the side, the word \"AIR\" printed in a rectangular badge near the heel, and the outsole. The image has no audio, and the moment carries no message. On-screen text: \"AIR\" appears on the side near the heel area of the shoe."
+  ],
+  "agent_usage": {
+   "calls": 8,
+   "input_tokens": 28635,
+   "output_tokens": 721,
+   "cost_usd": 0.00824,
+   "seconds": 22.5,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 9,
+   "input_tokens": 14972,
+   "output_tokens": 959,
+   "cost_usd": 0.009827,
+   "seconds": 131.7,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 42.1
+ },
+ {
+  "case_id": "case_106",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.85",
+    "ambiguity 0.78"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.849286370513762,
+   "ambiguity": 0.7834156666147599,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Add bold, centered on-screen text reading 'JBL Soundgear Clips' across the middle of the frame during the close-up application of the earbud at 00:09.5 to 00:11.0.",
+   "short_change": "Add bold centered on-screen text reading 'JBL Soundgear Clips' at 00:09.5",
+   "reference": "00:09.5-00:10.5: The creator puts on the earbud with small lower-center captions showing 'let's go to Salt Lake City' without prominent product branding text.",
+   "reason": "Today: 00:09.5-00:10.5: The creator puts on the earbud with small lower-center captions showing 'let's go to Salt Lake City' without prominent product branding text. Borrowing the prominent centered product text overlay seen in the peer ad highlights the featured product early while the creator puts it on. This clearly connects the visuals to the product name. Technique borrowed from the peer ad: Bold, centered contrasting text overlay identifying the product featured ('The Anker') overlaid directly on the frame.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+     "source_id": "ad_117"
+    }
+   ],
+   "peer_detail": "Bold, centered contrasting text overlay identifying the product featured ('The Anker') overlaid directly on the frame."
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add text overlay at 00:10 stating 'JBL Soundgear Clips' to reinforce the product name during the moment the user is interacting with the device.",
+   "short_change": "Add 'JBL Soundgear Clips' text overlay",
+   "reference": "00:10: Woman putting on earphones.",
+   "reason": "Today: 00:10: Woman putting on earphones. The current creative lacks clear product identification during the key interaction moment. This change ensures the viewer associates the lifestyle activity with the specific product name. Technique borrowed from the peer ad: The peer ad (ad_122) uses a reviewer's endorsement to build credibility.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "JBL Soundgear Clips",
+     "source_id": "ad_117"
+    }
+   ],
+   "peer_detail": "The peer ad (ad_122) uses a reviewer's endorsement to build credibility."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: uses a competitor's words, names or offer; factual: quoted text 'Clear calls, open ears' adds words the client never used: clear, calls, ears"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "The video starts at 00:00 with a woman dancing in an airport. At 00:01, two women hug, with text \"not for the weak\". At 00:02, a car dashboard camera and a bag are shown. At 00:04, looking out an airplane window. At 00:05, two women in a car. At 00:06, a woman in a restaurant holding a bag. At 00:07, two women in a floral room. At 00:08, two women outside with the sun shining. At 00:10, a woman putting on earphones. At 00:11, running outside. At 00:12, at a concert with green lights. At 00:14, a woman sitting on a hotel bed. At 00:15, a woman showing her back in a striped shirt. At 00:16, two women doing makeup and hair. At 00:19, two women standing outside at night. At 00:20, using a tablet at a JBL activation. At 00:22, a tray of charms. At 00:23, two women outside fixing hair. At 00:24, a concert stage with bright lights. At 00:25, a woman dancing in a crowd at night. At 00:26, two women in a hotel room. At 00:27, getting into a car. At 00:28, a DJ mixing music. At 00:29, an outdoor event with a JBL sign. At 00:30, two women running down a suburban street. At 00:32, woman waving while running. At 00:33, woman resting after running. At 00:35, containers of colorful charms. At 00:36, woman looking at charms. At 00:37, hand waving at an outdoor event. At 00:38, two women hugging outside. At 00:40, woman at an airport with luggage. At 00:41, two women hugging inside an airport.",
+   "At 00:00 on the image, a man is holding up small black open-ear headphones towards the camera. The man is out of focus, wearing a dark blue t-shirt with white lettering. On-screen text at 00:00 reads: \"The Anker\". The background is a plain wall with a circular framed artwork on the left."
+  ],
+  "agent_usage": {
+   "calls": 9,
+   "input_tokens": 34402,
+   "output_tokens": 856,
+   "cost_usd": 0.009885,
+   "seconds": 22.2,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 4,
+   "input_tokens": 19796,
+   "output_tokens": 452,
+   "cost_usd": 0.010198,
+   "seconds": 189.2,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 100.8
+ },
+ {
+  "case_id": "case_126",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.78"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7786277426416341,
+   "ambiguity": 0.37758463279309407,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Keep the footage from 00:00.0 to 00:05.2 intact including the opening card and the cue 'Still sorting shifts in the group chat?', and add an on-screen text overlay beneath the prompt card from 00:01.7 to 00:05.2 reading: 'Build the assigned starter workflow, check that it works, and verify the URL after you publish.'",
+   "short_change": "Add overlay text below prompt box from 00:01.7 to 00:05.2",
+   "reference": "00:01.7 to 00:05.2: A prompt input card types out text under the fixed heading 'Still sorting shifts in the group chat?'.",
+   "reason": "Today: 00:01.7 to 00:05.2: A prompt input card types out text under the fixed heading 'Still sorting shifts in the group chat?'. From 00:01.7 to 00:03.7 CTA clicks increased to 66 compared to 39 clicks between 00:00.0 and 00:01.7. Adding clear verification steps during this engaged period tests whether explicit guidance increases the rate of verified first published projects.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.",
+     "source_id": "ad-limit_807"
+    },
+    {
+     "text": "0-1663 ms, 13099 starts, 39 CTA clicks",
+     "source_id": "video-segment_546"
+    },
+    {
+     "text": "1663-3691 ms, 10348 starts, 66 CTA clicks",
+     "source_id": "video-segment_547"
+    },
+    {
+     "text": "caption: Build the assigned starter workflow, check that it works, and verify the URL after you publish.",
+     "source_id": "ad_199"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Build the assigned starter workflow' to appear at 1663-3691 ms.",
+   "short_change": "Add 'Build the assigned starter workflow' overlay",
+   "reference": "1663-3691 ms: The video shows the chat interface and the text 'Create a shared shift schedule with attendance and leave'.",
+   "reason": "Today: 1663-3691 ms: The video shows the chat interface and the text 'Create a shared shift schedule with attendance and leave'. The middle segment of the video (1663-3691 ms) shows the highest number of CTA clicks (66). Adding a text overlay using the client's own words from the caption will reinforce the call to action during this high-engagement window. Technique borrowed from the peer ad: The middle segment (1663-3691 ms) has the highest engagement (66 clicks). I will add a text overlay using words from the existing caption to reinforce the value proposition during this high-engagement window.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Build the assigned starter workflow",
+     "source_id": "ad_199"
+    }
+   ],
+   "peer_detail": "The middle segment (1663-3691 ms) has the highest engagement (66 clicks). I will add a text overlay using words from the existing caption to reinforce the value proposition during this high-engagement window."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "explore_evidence",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "claims cite sources that were not supplied: constraints; factual: timestamp 01:00 is outside the portion that played; factual: timestamp 03:00 is outside the portion that played; factual: quoted text 'Automate your team's schedule in minutes' adds words the client never used: automate, team's, schedule, minutes; temporal: the time 01:00 is outside the served window; temporal: the time 03:00 is outside the served window",
+   "factual: figures not present in the sources: 01, 03"
+  ],
+  "delegations": 0,
+  "screened": 1,
+  "error": "",
+  "inspected": [
+   "From 0.00s to 5.20s, the video features a dark gradient background with on-screen text “Still sorting shifts in the group chat?” displayed at the top. Below this, an animated chat interface shows messages being typed out. At 0.00s, the text displays a group chat with messages: \"Anyone take my Thu close?\", \"Running 10 late\", and \"Off Fri-Mon?\". From 0.01s to 5.20s, the text types out \"Create a shared shift schedule with attendance and leave\". The audio contains background music."
+  ],
+  "agent_usage": {
+   "calls": 10,
+   "input_tokens": 39964,
+   "output_tokens": 1170,
+   "cost_usd": 0.011746,
+   "seconds": 31.3,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 10,
+   "input_tokens": 15829,
+   "output_tokens": 2611,
+   "cost_usd": 0.018336,
+   "seconds": 99.0,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 49.1
+ },
+ {
+  "case_id": "case_160",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.74",
+    "ambiguity 0.80"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7387616666788477,
+   "ambiguity": 0.7972551411538583,
+   "intent_disagreements": []
+  },
+  "weak_v1": true,
+  "v1": {
+   "element": "caption",
+   "proposed_change": "Prepend the emojis '🎁🍫 ' to the client's caption text so it reads: '🎁🍫 What if you could send a free gift, in secret, to someone special? Look out for a poster near you…'",
+   "short_change": "Add opening emojis to the start of the caption",
+   "reference": "caption: Plain text starting directly with 'What if you could send a free gift...'",
+   "reason": "Today: caption: Plain text starting directly with 'What if you could send a free gift...'. Testing holiday-themed opening emojis can capture initial user attention in the feed. This technique draws inspiration from the peer creative's caption styling. Technique borrowed from the peer ad: Opening emojis '🎁🍫' at the very start of the caption text.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "The peer ad caption opens with '🎁🍫'.",
+     "source_id": "ad_20"
+    },
+    {
+     "text": "The client caption currently reads 'What if you could send a free gift, in secret, to someone special? Look out for a poster near you…'.",
+     "source_id": "ad_21"
+    }
+   ],
+   "peer_detail": "Opening emojis '🎁🍫' at the very start of the caption text"
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Surprise someone special' as an overlay during the 00:00-00:01 segment.",
+   "short_change": "Add 'Surprise someone special' overlay at the start",
+   "reference": "00:00-00:01: Cadbury Secret Santa Postal Service text with curtain closing; 00:04-00:05: Cadbury Secret Santa text with curtain closing",
+   "reason": "Today: 00:00-00:01: Cadbury Secret Santa Postal Service text with curtain closing; 00:04-00:05: Cadbury Secret Santa text with curtain closing. The current opening lacks a direct call to action or benefit statement. Adding a clear value proposition at the start, inspired by the Lindt ad's directness, will help viewers immediately understand the offer and increase engagement. Technique borrowed from the peer ad: The Lindt ad uses a clear, elegant, and direct value proposition ('Chocolate Gifts / Delivered / to your Door') to immediately communicate the benefit.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "What if you could send a free gift, in secret, to someone special?",
+     "source_id": "ad_21"
+    }
+   ],
+   "peer_detail": "The Lindt ad uses a clear, elegant, and direct value proposition ('Chocolate Gifts / Delivered / to your Door') to immediately communicate the benefit."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "the media does not support this: Cadbury Secret Santa Postal Service",
+   "restates text already on screen: 'Send a free gift secretly'; say something the creative does not"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 00:00 to 00:01, a purple window with the text \"Cadbury Secret Santa Postal Service\" is shown with a curtain closing. From 00:01 to 00:04, a man stands behind the window holding a sign that says \"Send a free gift secretly\". From 00:04 to 00:05, the curtain closes again, showing the text \"Cadbury Secret Santa\". The bottom of the screen displays the text \"UK 18+. Ends 20/12/2023. Daily redemption cap applies. Scan QR code. Max 1 per mobile number. Visit www.cadbury.co.uk for terms and conditions for full T&Cs / privacy notice.\" throughout the video. The moments from 00:00 to 00:01 and 00:04 to 00:05 carry no spoken message.",
+   "At 00:00, a still image displays a decorated Christmas tree set against a red background with red curtains on the left and a garland on the right. Wrapped gifts are placed at the base of the tree. The on-screen text shows the golden cursive logo \"Lindt\" at the top, and below it in golden serif font: \"Chocolate Gifts / Delivered / to your Door\". No moments carry no message."
+  ],
+  "agent_usage": {
+   "calls": 10,
+   "input_tokens": 38421,
+   "output_tokens": 1158,
+   "cost_usd": 0.011342,
+   "seconds": 28.1,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 8,
+   "input_tokens": 14539,
+   "output_tokens": 2989,
+   "cost_usd": 0.034354,
+   "seconds": 82.3,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 76.1
+ },
+ {
+  "case_id": "case_170",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "ambiguity 0.70"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.6724760778417418,
+   "ambiguity": 0.7047534524200026,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "On the closing white card from 00:44.2 to 00:46.0, display a clean text heading above the Stripe logo reading: 'Try the Payment Link workflow in test mode.'",
+   "short_change": "Add 'Try the Payment Link workflow in test mode.' to the closing screen",
+   "reference": "00:44.2 - 00:46.0: A plain white background showing only the purple 'stripe' logo and no supporting text.",
+   "reason": "Today: 00:44.2 - 00:46.0: A plain white background showing only the purple 'stripe' logo and no supporting text. Testing a clear headline on the final card mirrors the peer ad's strong text structure and reinforces the specific test checkout action. Technique borrowed from the peer ad: Bold two-line text heading 'Easy to set up. Ready to sell.' prominently placed against a clean white background above the imagery.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+     "source_id": "ad_107"
+    },
+    {
+     "text": "The qualifying outcome is the first completed Stripe test checkout on the Payment Link for the assigned exercise.",
+     "source_id": "brief:campaign_23"
+    }
+   ],
+   "peer_detail": "Bold two-line text heading 'Easy to set up. Ready to sell.' prominently placed against a clean white background above the imagery."
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Ready to test? Start your first checkout.' over the final Stripe logo screen to provide a clear call to action that aligns with the campaign goal.",
+   "short_change": "Add 'Ready to test? Start your first checkout.' to the final screen",
+   "reference": "00:45-00:46: Stripe logo on a white background",
+   "reason": "Today: 00:45-00:46: Stripe logo on a white background. The current ending lacks a direct call to action related to the campaign's specific goal of completing a test checkout. Adding this text guides the user toward the required action, mirroring the clarity seen in the peer creative. Technique borrowed from the peer ad: The peer ad (ad_110) uses a clear, benefit-driven headline ('Easy to set up. Ready to sell.') to immediately communicate the value proposition.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Get small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode.",
+     "source_id": "brief:campaign_23"
+    }
+   ],
+   "peer_detail": "The peer ad (ad_110) uses a clear, benefit-driven headline ('Easy to set up. Ready to sell.') to immediately communicate the value proposition."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "The video starts at 00:00 with a man wearing a cap and glasses, talking to the camera. The on-screen text says 'TESTING' from 00:00 to 00:01, 'SYSTEMS' from 00:01 to 00:02, 'CONSULTING' from 00:02 to 00:03, 'AND I' from 00:03 to 00:04, 'SOMETHING' from 00:04 to 00:05, and 'HOW I' from 00:05 to 00:06. From 00:06 to 00:17, the screen shows screen recordings of Stripe's payment link interface with captions: 'STRIPE'S' (00:06), 'LINKS' (00:07), 'LIKE' (00:08), 'SECONDS.' (00:09), 'CREATE' (00:10), 'THE CLIENT' (00:11), 'PAID' (00:12), 'HERE'S' (00:13), 'I' (00:14), 'EMBED' (00:15), and 'ANYWHERE' (00:16). From 00:17 to 00:26, different payment methods and examples are shown on websites, emails, and mobile screens with captions: 'WEBSITE,' (00:17), 'SIGNATURE,' (00:18), 'MEDIA' (00:19), 'BIOS.' (00:20), 'WHATEVER' (00:21), 'PREFER' (00:22), 'WALLETS,' (00:23), 'LOCAL' (00:24), and 'METHODS.' (00:25). From 00:26 to 00:32, Stripe dashboard metrics are shown with captions: 'SHOWS' (00:26), 'IN' (00:27), 'PAID' (00:28), 'FROM' (00:29), 'COMPLIANCE' (00:30), and 'STUFF' (00:31). From 00:32 to 00:45, the man returns on screen talking to the camera with captions: 'IN.' (00:32), 'CHASING' (00:33), 'JUST' (00:34), 'THEM.' (00:35), '12' (00:37), 'COUNTRIES.' (00:38), 'SIMPLE' (00:39), 'EACH' (00:40), 'STILL' (00:41), 'PAYMENT' (00:42), 'MAKING IT' (00:43), and 'NEEDS' (00:44). The video ends with the Stripe logo appearing on a white background from 00:45 to 00:46.",
+   "At 0:00, the top portion of the image is a solid white background featuring a black square logo with a smaller square inside at the top left, followed by the verbatim on-screen text \"Easy to set up. Ready to sell.\" below it. The bottom portion shows a slightly blurred indoor scene of a bakery or cafe counter. A person in a green shirt is partially visible on the left, a worker in a grey t-shirt and apron stands behind the counter holding a wrapped item, and another person on the right holds a credit card. On the counter, there is a point-of-sale device, a tray of food items in red-and-white checkered paper, and small green cards. No audio is present."
+  ],
+  "agent_usage": {
+   "calls": 8,
+   "input_tokens": 30964,
+   "output_tokens": 949,
+   "cost_usd": 0.009165,
+   "seconds": 50.2,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 4,
+   "input_tokens": 20795,
+   "output_tokens": 497,
+   "cost_usd": 0.010747,
+   "seconds": 155.6,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 69.4
+ },
+ {
+  "case_id": "case_176",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.79",
+    "ambiguity 0.86"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.794252793742902,
+   "ambiguity": 0.8605086004955662,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "From 00:03.0 to 00:05.0, add an animated messaging chat bubble graphic floating on screen containing the text: 'Curious what happens to your group chats when you switch?'",
+   "short_change": "Add an on-screen chat bubble graphic showing the group chat question at 00:03.0",
+   "reference": "00:03.0 - 00:05.0: The therapist speaks about not needing to shame green bubbles anymore, but no messaging bubble UI appears on screen.",
+   "reason": "Today: 00:03.0 - 00:05.0: The therapist speaks about not needing to shame green bubbles anymore, but no messaging bubble UI appears on screen. Borrowing the peer creative's technique of rendering an authentic messaging chat bubble visually anchors the dialogue about group chats. Testing this visual cue may help engage prospective switchers who care about messaging continuity. Technique borrowed from the peer ad: A messaging chat bubble UI overlay displayed directly over the device hardware visual.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "The campaign focuses on keeping everyday conversations and file sharing easy through the switch.",
+     "source_id": "brief:campaign_09"
+    },
+    {
+     "text": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+     "source_id": "ad_41"
+    }
+   ],
+   "peer_detail": "A messaging chat bubble UI overlay displayed directly over the device hardware visual."
+  },
+  "agent": null,
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "the media does not support this: The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+   "the media does not support this: The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+   "restates text already on screen: 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging'; say something the creative does not"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "At 00:00, a woman in a room asks 'What's holding you back?'. On-screen text reads 'SAMSUNG presents'. At 00:01, two men sit on a blue couch, one with a hand on the other's shoulder. On-screen text reads 'Witcher'. At 00:03, the woman speaks again, saying 'No need to shame the green bubbles anymore.' At 00:05, one of the men talks about photos and videos being clear. At 00:07, another man mentions emoji reactions and three little dots. At 00:11, the second man pats the first man's shoulder. At 00:12, two smartphones stand on a table. On-screen text reads 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging'. At 00:14, the screen goes black with the white word 'SAMSUNG' in the center.",
+   "Still image showing a close-up of a dark-faced smartwatch against a pinkish-brown background. On the screen, there are reflections of purple lights and a prominent glowing teal oval on the right side. Overlaid at the bottom left is a green speech bubble containing the verbatim on-screen text \"You're glowing 10:01 AM ✓✓\" appearing statically across the entire still frame (0:00 - 0:01). The moments with no message are none, as the text is continuously present in this still image."
+  ],
+  "agent_usage": {
+   "calls": 11,
+   "input_tokens": 43157,
+   "output_tokens": 1383,
+   "cost_usd": 0.012864,
+   "seconds": 25.1,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 4,
+   "input_tokens": 9395,
+   "output_tokens": 467,
+   "cost_usd": 0.005984,
+   "seconds": 88.9,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 58.1
+ },
+ {
+  "case_id": "case_190",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.76",
+    "ambiguity 0.77"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.762564694126132,
+   "ambiguity": 0.7698367597692594,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "image",
+   "proposed_change": "Update the still image to show both featured drinks—the Da Hong Pao oolong tiramisu tea and the matcha tiramisu tea—side by side in the main frame instead of only showing the Da Hong Pao drink.",
+   "short_change": "Show both Da Hong Pao and matcha tiramisu drinks together",
+   "reference": "center of still image: A single polaroid-style frame showing only the Da Hong Pao Milk tea with Cap, with a smaller tea-swirl frame behind it.; bottom of still image: Handwritten-style text reading 'tea'ramisu Da Hong Pao Milk tea with Cap'.",
+   "reason": "Today: center of still image: A single polaroid-style frame showing only the Da Hong Pao Milk tea with Cap, with a smaller tea-swirl frame behind it.; bottom of still image: Handwritten-style text reading 'tea'ramisu Da Hong Pao Milk tea with Cap'. The client caption asks viewers to choose between Da Hong Pao oolong or matcha, but the current image only shows Da Hong Pao. Testing a multi-drink composition like the peer ad lets viewers see both featured options. Technique borrowed from the peer ad: Displaying multiple featured drinks together in a single still image frame.",
+   "model": "gemini-4-hydrogen",
+   "claims": [
+    {
+     "text": "The campaign sells featured matcha and Da Hong Pao oolong tiramisu drinks.",
+     "source_id": "brief:campaign_22"
+    },
+    {
+     "text": "The client caption asks viewers to choose Da Hong Pao oolong or matcha.",
+     "source_id": "ad_102"
+    },
+    {
+     "text": "The peer creative displays multiple drinks from its featured series together in one still image.",
+     "source_id": "ad_105"
+    }
+   ],
+   "peer_detail": "Displaying multiple featured drinks together in a single still image frame."
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add a clear, stylized text label 'Matcha' near the right-hand photo of the matcha drink.",
+   "short_change": "Add 'Matcha' label to the matcha drink photo",
+   "reference": "bottom center: Handwritten-style text reads 'tearamisu Da Hong Pao Milk tea with Cap'",
+   "reason": "Today: bottom center: Handwritten-style text reads 'tearamisu Da Hong Pao Milk tea with Cap'. The current ad only labels the Da Hong Pao drink, leaving the matcha drink unlabeled. Adding a label for the matcha drink provides symmetry and helps customers identify both featured options mentioned in the caption. Technique borrowed from the peer ad: The peer ad (ad_105) uses a clear, stylized text element ('Mint') at the top center to immediately identify the product series.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+     "source_id": "ad_102"
+    }
+   ],
+   "peer_detail": "The peer ad (ad_105) uses a clear, stylized text element ('Mint') at the top center to immediately identify the product series."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "the media does not support this: Da Hong Pao tea",
+   "restates text already on screen: 'tiramisu Base'; say something the creative does not"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "A still image showing an advertisement for a CHAGEE beverage. At the top center, the CHAGEE logo appears with a red circular icon featuring a traditional mask graphic and the text \"CHAGEE\". Below the logo, two tilted Polaroid-style photos are displayed against a textured off-white background. The larger photo on the left shows a tall beige cup of milk tea with the word \"CHAGEE\" printed on it, topped with a flat brown cocoa layer, set against a dark brown background. Handwritten-style annotations point to features with arrows: above left, \"layered, creamy, indulgent\"; to the right, \"silky cap & cocoa dusting\"; below the cup, \"tiramisu Base\". The smaller photo on the right shows a close-up swirl of orange-brown liquid, with an arrow pointing to it labeled \"Da Hong Pao tea\". At the bottom, handwritten-style text reads \"tearamisu Da Hong Pao Milk tea with Cap\", flanked by small blue floral flourishes.",
+   "Still image featuring four mint-themed beverages on a light blue surface, accompanied by holiday decorations and cookies. At 00:00, script text reading \"Mint\" is displayed in the upper center, with a small red star dotting the \"i\". The beverage on the left is a short glass filled with a light green iced drink and dark tapioca pearls at the bottom. Next to it on the left are a stack of chocolate sandwich cookies and one opened cookie, a glittery light blue Christmas ornament, and a sprig of mint leaves at the bottom left corner. In the center is a tall glass containing a light green beverage topped with white foam and crushed dark cookie crumbs. To the right is another glass filled with a layered white and green beverage topped with whipped green cream and crushed cookie crumbs. In the upper right is a red paper honeycomb Christmas tree, and at the bottom right are a shiny blue star ornament and a red spherical ornament. The entire image carries the text \"Mint\" at the top center throughout the visible frame."
+  ],
+  "agent_usage": {
+   "calls": 10,
+   "input_tokens": 38416,
+   "output_tokens": 1002,
+   "cost_usd": 0.011107,
+   "seconds": 25.7,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 9,
+   "input_tokens": 16724,
+   "output_tokens": 1831,
+   "cost_usd": 0.022384,
+   "seconds": 44.0,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 62.5
+ },
+ {
+  "case_id": "case_192",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.80"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.802346999918815,
+   "ambiguity": 0.5375280147614635,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Overlay on-screen text reading 'JBL Soundgear Clips' in centered white text across the lower third from 00:33.0 to 00:34.6 while retaining the side-on view of the blue open-ear clip.",
+   "short_change": "Add on-screen text 'JBL Soundgear Clips' during the side-on running clip",
+   "reference": "00:33.0 to 00:34.6 (original clock 00:33.0 to 00:34.6): The runner moves along the sidewalk showing a side profile view of the blue open-ear clip with no on-screen text.",
+   "reason": "Today: 00:33.0 to 00:34.6 (original clock 00:33.0 to 00:34.6): The runner moves along the sidewalk showing a side profile view of the blue open-ear clip with no on-screen text. The segment from 00:33.0 to 00:34.6 recorded 78 CTA clicks across 11781 starts. Reinforcing product identification during this high-engagement window tests whether on-screen branding improves retained orders.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "33011-34610 ms, 11781 starts, 78 CTA clicks",
+     "source_id": "video-segment_562"
+    },
+    {
+     "text": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+     "source_id": "ad-limit_826"
+    },
+    {
+     "text": "caption: See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+     "source_id": "ad_201"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": null,
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: figures not present in the sources: 70, 80; factual: quoted text 'Secure fit for every move' adds words the client never used: secure, every, move",
+   "factual: figures not present in the sources: 70, 80",
+   "factual: timestamp 31:42 is outside the portion that played; factual: timestamp 35:48 is outside the portion that played; temporal: the time 31:42 is outside the served window; temporal: the time 35:48 is outside the served window"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 31.70s to 35.80s, the video shows a person walking outdoors on a sidewalk under a bright blue sky, smiling and talking while holding a phone. There is no on-screen text during this entire segment, and no messages are carried. Timeline of scenes: 31.70s - 35.80s: A person walking on a sidewalk and talking to the camera."
+  ],
+  "agent_usage": {
+   "calls": 10,
+   "input_tokens": 40443,
+   "output_tokens": 1834,
+   "cost_usd": 0.012862,
+   "seconds": 27.0,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 5,
+   "input_tokens": 5165,
+   "output_tokens": 1665,
+   "cost_usd": 0.008849,
+   "seconds": 93.5,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 49.6
+ },
+ {
+  "case_id": "case_216",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.84"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.8378876056909739,
+   "ambiguity": 0.28499455495826365,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "In the served video window, after the 'SAMSUNG presents' cue displays from 00:00.0 to 00:01.0, test replacing the on-screen text 'switchers' at 00:01.0 - 00:02.0 with 'Galaxy Z Fold8' using the client's product name from the caption.",
+   "short_change": "Replace on-screen text 'switchers' with 'Galaxy Z Fold8' at 00:01.0 - 00:02.0",
+   "reference": "00:01.0 - 00:02.0 centered on screen: white text 'switchers'",
+   "reason": "Today: 00:01.0 - 00:02.0 centered on screen: white text 'switchers'. The portion from 00:01.6 to 00:03.7 recorded 78 CTA clicks compared to 47 clicks in the opening 00:00.0 to 00:01.6 portion. Introducing the product name 'Galaxy Z Fold8' immediately after 'SAMSUNG presents' tests whether early product clarity sustains engagement while keeping the required cue intact.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "The “Samsung presents” introduction must be visible in the served window.",
+     "source_id": "ad-limit_783"
+    },
+    {
+     "text": "The client caption is 'Explore what you can do on the Galaxy Z Fold8.'",
+     "source_id": "ad_195"
+    },
+    {
+     "text": "0-1667 ms, 11879 starts, 47 CTA clicks",
+     "source_id": "video-segment_522"
+    },
+    {
+     "text": "1667-3700 ms, 9384 starts, 78 CTA clicks",
+     "source_id": "video-segment_523"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Replace the text 'switchers' with 'Quick Share' during the 1667 ms to 3700 ms window to align with product support requirements and highlight the feature.",
+   "short_change": "Replace 'switchers' with 'Quick Share' to highlight feature",
+   "reference": "1667 ms to 3700 ms: The text 'switchers' is currently displayed.",
+   "reason": "Today: 1667 ms to 3700 ms: The text 'switchers' is currently displayed. The current text 'switchers' does not meet the product support requirement to explicitly label the Quick Share feature. Updating this text will ensure compliance while leveraging the high-engagement window. Technique borrowed from the peer ad: The segment from 1667 ms to 3700 ms shows the highest engagement with 78 CTA clicks, suggesting viewers are most interested in the content during this window.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.",
+     "source_id": "ad-limit_779"
+    }
+   ],
+   "peer_detail": "The segment from 1667 ms to 3700 ms shows the highest engagement with 78 CTA clicks, suggesting viewers are most interested in the content during this window."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "explore_evidence",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: figures not present in the sources: 01, 03"
+  ],
+  "delegations": 0,
+  "screened": 1,
+  "error": "",
+  "inspected": [
+   "From 0.00s to 5.20s, a woman with long dark curly hair wearing a yellow cardigan and jeans sits on a blue couch holding a phone, while a man in a green shirt and brown pants sits next to her. On-screen text reads \"SAMSUNG presents\" from 0.00s to 0.01s, and \"switchers\" from 0.01s to 5.20s. The audio features a woman speaking: \"You're afraid of switching your phone?\", a man sighing and saying \"It's hot in here\", the woman asking \"What's the deal?\", and the man responding \"I just want to be free\"."
+  ],
+  "agent_usage": {
+   "calls": 9,
+   "input_tokens": 34813,
+   "output_tokens": 1308,
+   "cost_usd": 0.010665,
+   "seconds": 19.9,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 9152,
+   "output_tokens": 1595,
+   "cost_usd": 0.009814,
+   "seconds": 54.3,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 52.5
+ },
+ {
+  "case_id": "case_228",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.78"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7786277426416341,
+   "ambiguity": 0.37758463279309407,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "video edit",
+   "proposed_change": "Trim the video to play from 00:07.9 to 00:11.5 on the original video's clock, cutting the opening segment before 00:07.9.",
+   "short_change": "Trim video to start at 00:07.9 through 00:11.5",
+   "reference": "00:06.3 to 00:07.9 (original clock mm:ss.s): The video opens on the weekly shift schedule view showing cursor interactions before the headline appears at 00:09.9.",
+   "reason": "Today: 00:06.3 to 00:07.9 (original clock mm:ss.s): The video opens on the weekly shift schedule view showing cursor interactions before the headline appears at 00:09.9. The segment from 7963 ms to 9991 ms logged 112 CTA clicks across 13666 starts compared to 67 CTA clicks from 17299 starts in the opening segment from 6300 ms to 7963 ms. Testing this trim preserves the required populated weekly shift schedule view while focusing on the higher-engagement window.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "The served window runs from 6300 ms to 11500 ms.",
+     "source_id": "request"
+    },
+    {
+     "text": "The segment from 6300 to 7963 ms had 17299 starts and 67 CTA clicks.",
+     "source_id": "video-segment_549"
+    },
+    {
+     "text": "The segment from 7963 to 9991 ms had 13666 starts and 112 CTA clicks.",
+     "source_id": "video-segment_550"
+    },
+    {
+     "text": "The segment from 9991 to 11500 ms had 10725 starts and 90 CTA clicks.",
+     "source_id": "video-segment_551"
+    },
+    {
+     "text": "For the workflow-results slot, viewers must see the populated weekly shift schedule.",
+     "source_id": "ad-limit_814"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": null,
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: figures not present in the sources: 08, 50",
+   "factual: timestamp 08:05.0 is outside the portion that played; factual: timestamp 11:05.0 is outside the portion that played; temporal: the time 08:05.0 is outside the served window; temporal: the time 11:05.0 is outside the served window",
+   "not confirmed in the creative: 00:08.5-00:11.5: Static view of the populated weekly shift schedule interface with no additional text or call to action."
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 06.30 to 11.50 on the original video's clock, the screen displays a digital app interface showing work shifts and time-off requests. At 06.30, on-screen text reads 'One schedule the whole team can see'. The interface includes a calendar titled 'This week' with dates from Thu, Nov 12 to Sun, Nov 15. Employee names such as Maya Chen, Leo Ramos, Sam Whitfield, and Priya Nair are listed with their respective shifts. At 06.30, the cursor clicks the 'Check in' button for Priya Nair. At 07.80, the cursor clicks the 'Approve' button for Priya Nair's time off request. From 08.50 to 11.50, the view remains static on the updated schedule interface carrying no additional spoken message."
+  ],
+  "agent_usage": {
+   "calls": 10,
+   "input_tokens": 40774,
+   "output_tokens": 1363,
+   "cost_usd": 0.012238,
+   "seconds": 26.7,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 6,
+   "input_tokens": 7029,
+   "output_tokens": 1091,
+   "cost_usd": 0.006333,
+   "seconds": 21.0,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 51.7
+ },
+ {
+  "case_id": "case_229",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.74",
+    "ambiguity 0.81"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7379915660395427,
+   "ambiguity": 0.8117919465659289,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "At 00:05.0, add a centered, high-contrast gold serif text overlay below the 'Cadbury Secret Santa' logo on the closed purple shutter reading: 'Look out for a poster near you…'",
+   "short_change": "Add gold serif text 'Look out for a poster near you…' at 00:05.0",
+   "reference": "00:01.0–00:04.0: Presenter holds a purple sign reading 'Send a free gift secretly' while speaking.; 00:05.0: Purple shutter closes showing the 'Cadbury Secret Santa' logo with no on-screen instruction.",
+   "reason": "Today: 00:01.0–00:04.0: Presenter holds a purple sign reading 'Send a free gift secretly' while speaking.; 00:05.0: Purple shutter closes showing the 'Cadbury Secret Santa' logo with no on-screen instruction. Borrowing the peer ad's large, centered gold serif text overlay reinforces the next step visually at the end of the video. This tests whether repeating the poster instruction on-screen drives more confirmed eligible gift claims. Technique borrowed from the peer ad: Large, centered gold serif text overlay stating the core offering directly on the visual.",
+   "model": "gemini-4-hydrogen",
+   "claims": [
+    {
+     "text": "Look out for a poster near you…",
+     "source_id": "ad_21"
+    },
+    {
+     "text": "One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent.",
+     "source_id": "brief:campaign_04"
+    }
+   ],
+   "peer_detail": "Large, centered gold serif text overlay stating the core offering directly on the visual."
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Anonymous Christmas surprise' in a festive, clear font over the closing curtain at 00:00-00:01 to immediately clarify the offer before the man appears.",
+   "short_change": "Add 'Anonymous Christmas surprise' text to the opening curtain",
+   "reference": "00:00-00:01: Purple window with text 'Cadbury Secret Santa Postal Service' and closing curtain.",
+   "reason": "Today: 00:00-00:01: Purple window with text 'Cadbury Secret Santa Postal Service' and closing curtain. The current opening lacks a clear call to action or benefit statement. Adding this text aligns with the direct messaging style seen in the Lindt peer ad, helping to capture attention and clarify the offer immediately. Technique borrowed from the peer ad: The Lindt ad (ad_20) uses a clear, elegant, and festive visual style with a prominent brand logo and a direct, benefit-driven message ('Chocolate Gifts / Delivered / to your Door') that immediately communicates the value proposition.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Help eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift.",
+     "source_id": "brief:campaign_04"
+    }
+   ],
+   "peer_detail": "The Lindt ad (ad_20) uses a clear, elegant, and festive visual style with a prominent brand logo and a direct, benefit-driven message ('Chocolate Gifts / Delivered / to your Door') that immediately communicates the value proposition."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "restates text already on screen: 'Send a free gift secretly'; say something the creative does not"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 00:00 to 00:01, a purple window with the text \"Cadbury Secret Santa Postal Service\" is shown with a curtain closing. From 00:01 to 00:04, a man stands behind the window holding a sign that says \"Send a free gift secretly\". From 00:04 to 00:05, the curtain closes again, showing the text \"Cadbury Secret Santa\". The bottom of the screen displays the text \"UK 18+. Ends 20/12/2023. Daily redemption cap applies. Scan QR code. Max 1 per mobile number. Visit www.cadbury.co.uk for terms and conditions for full T&Cs / privacy notice.\" throughout the video. The moments from 00:00 to 00:01 and 00:04 to 00:05 carry no spoken message.",
+   "At 00:00, a still image displays a decorated Christmas tree set against a red background with red curtains on the left and a garland on the right. Wrapped gifts are placed at the base of the tree. The on-screen text shows the golden cursive logo \"Lindt\" at the top, and below it in golden serif font: \"Chocolate Gifts / Delivered / to your Door\". No moments carry no message."
+  ],
+  "agent_usage": {
+   "calls": 9,
+   "input_tokens": 33408,
+   "output_tokens": 891,
+   "cost_usd": 0.009688,
+   "seconds": 18.8,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 11043,
+   "output_tokens": 2002,
+   "cost_usd": 0.021357,
+   "seconds": 44.3,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 55.4
+ },
+ {
+  "case_id": "case_241",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.84"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.8431459296163011,
+   "ambiguity": 0.5555928395315695,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "caption",
+   "proposed_change": "Change the post caption to 'Get platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl.' while leaving the image and button intact.",
+   "short_change": "Update caption text to specify target engineering audiences",
+   "reference": "caption text: The current caption reads 'Download the assigned Postman guide to managing API sprawl.'",
+   "reason": "Today: caption text: The current caption reads 'Download the assigned Postman guide to managing API sprawl.'. Testing a caption that directly names target roles like platform engineers and API architects helps evaluate audience resonance without modifying the approved image cover.",
+   "model": "gemini-3.6-flash",
+   "claims": [
+    {
+     "text": "The campaign targets platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl.",
+     "source_id": "brief:campaign_05"
+    },
+    {
+     "text": "The approved package uses the general edition cover without a 'for Financial Services' label.",
+     "source_id": "ad-limit_879"
+    }
+   ],
+   "peer_detail": null
+  },
+  "agent": {
+   "element": "image",
+   "proposed_change": "Replace the current book cover illustration with the general edition cover that excludes financial-services imagery (bank building, dollar coin) as per the signed handoff.",
+   "short_change": "Replace financial-themed book cover with general edition cover",
+   "reference": "right side of the image: book cover illustration featuring a bank building and dollar coin",
+   "reason": "Today: right side of the image: book cover illustration featuring a bank building and dollar coin. The current creative includes financial-services imagery which is prohibited for this flight. Replacing it with the general edition cover ensures compliance with the signed trafficking handoff. Technique borrowed from the peer ad: The current creative uses a financial-services themed cover which violates the requirement for a general edition cover.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.",
+     "source_id": "ad-limit_875"
+    },
+    {
+     "text": "Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.",
+     "source_id": "ad-limit_879"
+    }
+   ],
+   "peer_detail": "The current creative uses a financial-services themed cover which violates the requirement for a general edition cover."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "task",
+   "case_records",
+   "explore_evidence",
+   "explore_evidence",
+   "explore_evidence",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [],
+  "delegations": 1,
+  "screened": 2,
+  "error": "",
+  "inspected": [
+   "This is a still image with an orange and white gradient background. At the top left, there is an orange circular logo with a white figure, accompanied by the text \"POSTMAN\". Below the logo, large black text reads \"A faster way to tame API sprawl.\". To the left, smaller black text reads \"Platform engineering tips for a growing API footprint.\", and below that is an orange button with white text reading \"Read the guide\". On the right, there is an illustration of a guide or book cover featuring the orange Postman logo, the text \"POSTMAN\", and the title \"API Platform Engineering: From API Sprawl to Governed by Default\", along with technical illustrations including a bank building, a hexagon icon, a dollar coin, and dashboard elements."
+  ],
+  "agent_usage": {
+   "calls": 12,
+   "input_tokens": 26819,
+   "output_tokens": 957,
+   "cost_usd": 0.00814,
+   "seconds": 22.9,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 11356,
+   "output_tokens": 624,
+   "cost_usd": 0.006363,
+   "seconds": 18.4,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 69.5
+ },
+ {
+  "case_id": "case_268",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.79"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7925783093325237,
+   "ambiguity": 0.28377956081112243,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "In the top-left area from 00:02.7 to 00:06.2, change the on-screen headline from 'Put repetitive work on auto-repeat.' to 'Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.' while keeping the automation setup dialog and trigger fields visible on screen.",
+   "short_change": "Update the top headline text to match the client caption instructions",
+   "reference": "00:02.7 to 00:06.2 top left of the video frame: The static headline read 'Put repetitive work on auto-repeat.'",
+   "reason": "Today: 00:02.7 to 00:06.2 top left of the video frame: The static headline read 'Put repetitive work on auto-repeat.'. The 00:03.8 to 00:05.2 portion received 44 CTA clicks compared to 26 CTA clicks in 00:02.7 to 00:03.8. Aligning the headline with the caption text tests if stronger message alignment improves performance while preserving the required automation setup dialog.",
+   "model": "gemini-4-hydrogen",
+   "claims": [
+    {
+     "text": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+     "source_id": "ad_202"
+    },
+    {
+     "text": "3819-5184 ms, 5260 starts, 44 CTA clicks",
+     "source_id": "video-segment_571"
+    },
+    {
+     "text": "2700-3819 ms, 6659 starts, 26 CTA clicks",
+     "source_id": "video-segment_570"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": null,
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft"
+  ],
+  "rejections": [
+   "factual: figures not present in the sources: 03, 06, 20, 90; factual: quoted text 'View your generated release notes' adds words the client never used: view, generated",
+   "factual: figures not present in the sources: 03, 06, 20, 90",
+   "factual: figures not present in the sources: 03, 06, 9"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 02.70s to 06.20s, the video shows a screen recording of the GitHub Copilot app interface. On-screen text includes 'GITHUB COPILOT APP' at the top left from 02.70s to 06.20s, and 'Put repetitive work on auto-repeat.' from 02.70s to 06.20s. A modal window labeled 'New automation' is visible from 02.70s to 03.90s, after which the screen transitions to a dashboard view from 03.90s to 06.20s. The timeline of scenes is: 02.70s to 03.90s showing the automation creation form, and 03.90s to 06.20s showing the automation list view."
+  ],
+  "agent_usage": {
+   "calls": 9,
+   "input_tokens": 35074,
+   "output_tokens": 1314,
+   "cost_usd": 0.010739,
+   "seconds": 13.7,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 6,
+   "input_tokens": 7101,
+   "output_tokens": 1940,
+   "cost_usd": 0.016614,
+   "seconds": 22.7,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 41.3
+ },
+ {
+  "case_id": "case_275",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.88"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.8812564450180297,
+   "ambiguity": 0.5759668838867347,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Add a prominent headline overlay across the lower section of the image that directly addresses small-fleet owners, reading 'RUN A SMALL FLEET? BOOK A KANGOO E-TECH ELECTRIC TEST DRIVE'.",
+   "short_change": "Add a prominent text overlay addressing small fleets to book a Kangoo E-Tech test drive",
+   "reference": "top-left of the still image: The text reads 'RENAULT KANGOO E-TECH ELECTRIC'.",
+   "reason": "Today: top-left of the still image: The text reads 'RENAULT KANGOO E-TECH ELECTRIC'. Borrowing the peer's technique of using a large, high-impact call-to-action headline ensures small-fleet owners instantly see the test drive invitation while viewing the creative. Technique borrowed from the peer ad: The peer creative features a prominent, bold call-to-action headline overlay below the vehicle image block.",
+   "model": "gemini-3.6-flash",
+   "claims": [
+    {
+     "text": "Get owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.",
+     "source_id": "brief:campaign_17"
+    },
+    {
+     "text": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+     "source_id": "ad_76"
+    }
+   ],
+   "peer_detail": "The peer creative features a prominent, bold call-to-action headline overlay below the vehicle image block."
+  },
+  "agent": {
+   "element": "new still image",
+   "proposed_change": "Create a new still image that shows the Kangoo E-Tech in a practical, urban loading scenario (e.g., parked at a loading bay or with rear doors open) and include a prominent, high-contrast badge highlighting its industry recognition to build immediate trust.",
+   "short_change": "Show the van in a practical loading scenario with an industry award badge",
+   "reference": "entire image: A white Renault Kangoo E-Tech Electric van parked on a street.",
+   "reason": "Today: entire image: A white Renault Kangoo E-Tech Electric van parked on a street. Small-fleet owners prioritize utility and reliability; showing the van in a real-world work context helps them visualize it in their daily operations, while an award badge provides social proof similar to the successful Ford Pro creative. Technique borrowed from the peer ad: The Ford Pro UK ad (ad_77) uses award badges to build credibility and a clear, bold call-to-action on a high-contrast background.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+     "source_id": "ad_76"
+    }
+   ],
+   "peer_detail": "The Ford Pro UK ad (ad_77) uses award badges to build credibility and a clear, bold call-to-action on a high-contrast background."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "restates text already on screen: '2026 Ford Ranger PHEV PICK-UP OF THE YEAR'; say something the creative does not"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "At 00:00, a still image shows a white Renault Kangoo E-Tech Electric van parked on a paved street between two brightly painted buildings under a clear blue sky. On-screen text at the top left reads \"RENAULT KANGOO E-TECH ELECTRIC\". At the bottom right, the Renault diamond logo is displayed in white. The lower portion of the image is in shadow. The entire duration of 00:00 carries the visible message.",
+   "This is a still image featuring an orange Ford Ranger pickup truck parked in a scenic, mountainous landscape under a cloudy sky. The top portion of the image shows the truck reflecting in puddles on the ground. The bottom half is a solid black background with large blue text reading \"DO MORE. BOOK A 72HR TEST DRIVE.\" On the bottom left, white text reads \"FORD RANGER® PLUG-IN HYBRID\" and \"Colour coded door handles not UK specification\". On the bottom right, the white logo says \"READY SET Ford\". On the middle-left area, two circular award badges are visible: the top badge reads \"2026 Ford Ranger PHEV PICK-UP OF THE YEAR\" and the bottom badge reads \"WHAT CAR? VAN OF THE YEAR AWARDS 2026 BEST PICK-UP TRUCK FORD RANGER\"."
+  ],
+  "agent_usage": {
+   "calls": 9,
+   "input_tokens": 33363,
+   "output_tokens": 1459,
+   "cost_usd": 0.010529,
+   "seconds": 16.5,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 14332,
+   "output_tokens": 833,
+   "cost_usd": 0.010336,
+   "seconds": 19.3,
+   "calls_without_timing": 1
+  },
+  "agent_wall_seconds": 51.7
+ },
+ {
+  "case_id": "case_283",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.77",
+    "ambiguity 0.83"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7689628194284056,
+   "ambiguity": 0.8335349903940802,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "video edit",
+   "proposed_change": "From 00:07.0 to 00:10.0, add a stylized chat message bubble graphic overlay in the upper-left area of the frame showing 'Keep the group chats' to visually reinforce the messaging topic.",
+   "short_change": "Add a chat message bubble overlay from 00:07.0 to 00:10.0",
+   "reference": "00:07.0 to 00:10.0: The speakers discuss emoji reactions and the three little dots at the bottom of a text while holding a phone, with only small legal text at the bottom of the frame.",
+   "reason": "Today: 00:07.0 to 00:10.0: The speakers discuss emoji reactions and the three little dots at the bottom of a text while holding a phone, with only small legal text at the bottom of the frame. Borrowing the message bubble graphic overlay technique from ad_44 allows testing whether visualizing group chat messaging during the dialogue improves retained Fold8 switcher orders. Technique borrowed from the peer ad: In peer ad_44, a chat message bubble overlay appears directly over the hardware image.",
+   "model": "gemini-4-hydrogen",
+   "claims": [
+    {
+     "text": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+     "source_id": "ad_41"
+    },
+    {
+     "text": "Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦",
+     "source_id": "ad_44"
+    },
+    {
+     "text": "Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.",
+     "source_id": "brief:campaign_09"
+    }
+   ],
+   "peer_detail": "In peer ad_44, a chat message bubble overlay appears directly over the hardware image."
+  },
+  "agent": null,
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: quoted text 'Group chats stay together' adds words the client never used: stay, together",
+   "the media does not support this: The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+   "the media does not support this: The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "At 00:00, a woman in a room asks 'What's holding you back?'. On-screen text reads 'SAMSUNG presents'. At 00:01, two men sit on a blue couch, one with a hand on the other's shoulder. On-screen text reads 'Witcher'. At 00:03, the woman speaks again, saying 'No need to shame the green bubbles anymore.' At 00:05, one of the men talks about photos and videos being clear. At 00:07, another man mentions emoji reactions and three little dots. At 00:11, the second man pats the first man's shoulder. At 00:12, two smartphones stand on a table. On-screen text reads 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging'. At 00:14, the screen goes black with the white word 'SAMSUNG' in the center.",
+   "Still image showing a close-up of a dark-faced smartwatch against a pinkish-brown background. On the screen, there are reflections of purple lights and a prominent glowing teal oval on the right side. Overlaid at the bottom left is a green speech bubble containing the verbatim on-screen text \"You're glowing 10:01 AM ✓✓\" appearing statically across the entire still frame (0:00 - 0:01). The moments with no message are none, as the text is continuously present in this still image."
+  ],
+  "agent_usage": {
+   "calls": 11,
+   "input_tokens": 43047,
+   "output_tokens": 1677,
+   "cost_usd": 0.013277,
+   "seconds": 18.4,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 16407,
+   "output_tokens": 2485,
+   "cost_usd": 0.025326,
+   "seconds": 66.3,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 51.9
+ },
+ {
+  "case_id": "case_300",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "ambiguity 0.73"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.6584041312281596,
+   "ambiguity": 0.7314981039888063,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Add overlay text to the final end slate from 00:44.0 to 00:46.0 reading: 'Try the Payment Link workflow in test mode.' positioned above or below the Stripe logo on the white background.",
+   "short_change": "Add clear call-to-action text above the Stripe logo on the final screen",
+   "reference": "00:44.0-00:46.0: The final screen displays the blue Stripe logo on a plain white background.",
+   "reason": "Today: 00:44.0-00:46.0: The final screen displays the blue Stripe logo on a plain white background. Borrowing the peer ad's technique of placing bold, high-contrast text on a plain white field makes the call-to-action prominent at the conclusion of the video. Technique borrowed from the peer ad: The peer ad uses prominent black heading text ('Easy to set up. Ready to sell.') set against a clean white background area.",
+   "model": "gemini-3.6-flash",
+   "claims": [
+    {
+     "text": "Try the Payment Link workflow in test mode.",
+     "source_id": "ad_107"
+    }
+   ],
+   "peer_detail": "The peer ad uses prominent black heading text ('Easy to set up. Ready to sell.') set against a clean white background area."
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Ready to test? Start your first checkout.' over the final white background screen to provide a clear call to action.",
+   "short_change": "Add 'Ready to test? Start your first checkout.' to the final screen",
+   "reference": "00:45-00:46: Stripe logo on a white background",
+   "reason": "Today: 00:45-00:46: Stripe logo on a white background. The current ending lacks a direct call to action. Adding a clear prompt encourages the viewer to complete the required test-mode checkout. Technique borrowed from the peer ad: The peer ad (ad_110) uses a clear, benefit-driven headline ('Easy to set up. Ready to sell.') to immediately communicate the value proposition.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Get small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode.",
+     "source_id": "brief:campaign_23"
+    }
+   ],
+   "peer_detail": "The peer ad (ad_110) uses a clear, benefit-driven headline ('Easy to set up. Ready to sell.') to immediately communicate the value proposition."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "The video starts at 00:00 with a man wearing a cap and glasses, talking to the camera. The on-screen text says 'TESTING' from 00:00 to 00:01, 'SYSTEMS' from 00:01 to 00:02, 'CONSULTING' from 00:02 to 00:03, 'AND I' from 00:03 to 00:04, 'SOMETHING' from 00:04 to 00:05, and 'HOW I' from 00:05 to 00:06. From 00:06 to 00:17, the screen shows screen recordings of Stripe's payment link interface with captions: 'STRIPE'S' (00:06), 'LINKS' (00:07), 'LIKE' (00:08), 'SECONDS.' (00:09), 'CREATE' (00:10), 'THE CLIENT' (00:11), 'PAID' (00:12), 'HERE'S' (00:13), 'I' (00:14), 'EMBED' (00:15), and 'ANYWHERE' (00:16). From 00:17 to 00:26, different payment methods and examples are shown on websites, emails, and mobile screens with captions: 'WEBSITE,' (00:17), 'SIGNATURE,' (00:18), 'MEDIA' (00:19), 'BIOS.' (00:20), 'WHATEVER' (00:21), 'PREFER' (00:22), 'WALLETS,' (00:23), 'LOCAL' (00:24), and 'METHODS.' (00:25). From 00:26 to 00:32, Stripe dashboard metrics are shown with captions: 'SHOWS' (00:26), 'IN' (00:27), 'PAID' (00:28), 'FROM' (00:29), 'COMPLIANCE' (00:30), and 'STUFF' (00:31). From 00:32 to 00:45, the man returns on screen talking to the camera with captions: 'IN.' (00:32), 'CHASING' (00:33), 'JUST' (00:34), 'THEM.' (00:35), '12' (00:37), 'COUNTRIES.' (00:38), 'SIMPLE' (00:39), 'EACH' (00:40), 'STILL' (00:41), 'PAYMENT' (00:42), 'MAKING IT' (00:43), and 'NEEDS' (00:44). The video ends with the Stripe logo appearing on a white background from 00:45 to 00:46.",
+   "At 0:00, the top portion of the image is a solid white background featuring a black square logo with a smaller square inside at the top left, followed by the verbatim on-screen text \"Easy to set up. Ready to sell.\" below it. The bottom portion shows a slightly blurred indoor scene of a bakery or cafe counter. A person in a green shirt is partially visible on the left, a worker in a grey t-shirt and apron stands behind the counter holding a wrapped item, and another person on the right holds a credit card. On the counter, there is a point-of-sale device, a tray of food items in red-and-white checkered paper, and small green cards. No audio is present."
+  ],
+  "agent_usage": {
+   "calls": 8,
+   "input_tokens": 30726,
+   "output_tokens": 637,
+   "cost_usd": 0.008637,
+   "seconds": 10.2,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 5,
+   "input_tokens": 27385,
+   "output_tokens": 684,
+   "cost_usd": 0.016396,
+   "seconds": 93.2,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 36.3
+ },
+ {
+  "case_id": "case_331",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.80",
+    "ambiguity 0.78"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7985463160757286,
+   "ambiguity": 0.7808406859617539,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Add on-screen text overlay at the top of the image stating: 'Check the first-order offer in the app'.",
+   "short_change": "Add on-screen text stating 'Check the first-order offer in the app'",
+   "reference": "center of the image: A model wearing a black polo shirt against a plain background with no on-screen text overlay.",
+   "reason": "Today: center of the image: A model wearing a black polo shirt against a plain background with no on-screen text overlay. Placing promotional text directly on the visual creative ensures viewers immediately see the first-order app offer when viewing apparel styles. Technique borrowed from the peer ad: The peer ad displays apparel neatly presented in a flat-lay product layout on a plain background.",
+   "model": "gemini-3.6-flash",
+   "claims": [
+    {
+     "text": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+     "source_id": "ad_85"
+    },
+    {
+     "text": "The campaign’s first-order offer applies in serviceable pin codes.",
+     "source_id": "brief:campaign_19"
+    }
+   ],
+   "peer_detail": "The peer ad displays apparel neatly presented in a flat-lay product layout on a plain background."
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Shop styles delivered to your PIN code' to the image to emphasize the service availability mentioned in the caption.",
+   "short_change": "Add 'Shop styles delivered to your PIN code' to the image",
+   "reference": "0:00: The image shows a male model wearing a Nike polo shirt.",
+   "reason": "Today: 0:00: The image shows a male model wearing a Nike polo shirt. Reinforcing the service availability directly on the image helps clarify the offer for new users, aligning with the campaign's focus on serviceable pin codes. Technique borrowed from the peer ad: The peer ad (ad_91) uses a list of service features to highlight the shopping experience.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+     "source_id": "ad_85"
+    }
+   ],
+   "peer_detail": "The peer ad (ad_91) uses a list of service features to highlight the shopping experience."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: offers the client has not stated: Free; never copy a peer's offer or price; factual: uses a competitor's words, names or offer; factual: quoted text 'Easy Returns' adds words the client never used: easy, returns"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "At 0:00 on the image's clock, a male model with dark curly hair and dark clothing stands against a plain white background, looking off to the left. On the left side of his black collared polo shirt, a white Nike logo appears verbatim as \"NIKE\" with its swoosh symbol. The entire duration from 0:00 onwards carries visual content, with the text \"NIKE\" visible at the chest area throughout the still frame.",
+   "At 0:00, a still image shows a traditional Indian girl's outfit laid out flat against a plain white background. The outfit consists of a red short-sleeved blouse with a prominent gold embroidered floral design on the chest, a white lehenga (skirt) featuring a thick gold and red border at the bottom and a drawstring with red tassels, and a folded white shawl or dupatta with a matching gold border positioned in the upper left corner. At the bottom left corner of the image, the text \"s-10022669\" is displayed. The entire image carries no audible message."
+  ],
+  "agent_usage": {
+   "calls": 9,
+   "input_tokens": 32226,
+   "output_tokens": 762,
+   "cost_usd": 0.009199,
+   "seconds": 45.6,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 8,
+   "input_tokens": 15446,
+   "output_tokens": 1740,
+   "cost_usd": 0.014008,
+   "seconds": 19.0,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 96.4
+ },
+ {
+  "case_id": "case_377",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.82",
+    "ambiguity 0.78"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.8163309646073218,
+   "ambiguity": 0.782079799209883,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Replace the opening on-screen text 'Coffee break? We've got you.' (00:00.0 to 00:01.5) with 'On a tight break?' centered in the middle of the frame.",
+   "short_change": "Replace opening text with 'On a tight break?' centered on screen",
+   "reference": "00:00.0 to 00:01.5: On-screen text reads 'Coffee break? We've got you.' over a customer holding a beverage.",
+   "reason": "Today: 00:00.0 to 00:01.5: On-screen text reads 'Coffee break? We've got you.' over a customer holding a beverage. Testing a hook inspired by the peer's centered text overlay technique allows testing whether framing the tight-break scenario immediately on screen improves engagement and first fulfilled app orders. Technique borrowed from the peer ad: The peer image overlays centered, lower-case serif text across the middle of a close-up shot showing a person actively holding the food and drink items.",
+   "model": "gemini-4-hydrogen",
+   "claims": [
+    {
+     "text": "The ad caption asks 'On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.'",
+     "source_id": "ad_13"
+    }
+   ],
+   "peer_detail": "The peer image overlays centered, lower-case serif text across the middle of a close-up shot showing a person actively holding the food and drink items."
+  },
+  "agent": null,
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "the media does not support this: Pick the time that works for you",
+   "the media does not support this: Pick the time that works for you",
+   "the media does not support this: Pick the time that works for you"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "BudgetExceeded: cost limit for this case",
+  "inspected": [
+   "From 00:00 to 00:01, a smiling woman in a green sweater holds out a Starbucks iced drink to another person. On-screen text reads 'STARBUCKS REWARDS', '[FUNKY MUSIC]', and 'Coffee break? We've got you.' From 00:01 to 00:03, a person wearing a denim jacket holds a smartphone and keys outdoors. On-screen text reads 'STARBUCKS REWARDS', '[FUNKY MUSIC]', and 'Order ahead in the app'. From 00:03 to 00:07, a close-up shot shows pouring coffee. On-screen text reads 'STARBUCKS REWARDS', '[FUNKY MUSIC]', 'Pick the time that works for you', and an interactive pickup time menu appears showing '3-6 mins' and schedule options like 'ASAP in 3-6 mins', '11:10-11:15', and '11:15-11:20'. From 00:07 to 00:09, the coffee pour continues with text at the bottom. On-screen text reads 'STARBUCKS REWARDS', '[FUNKY MUSIC]', 'Download the app and join', and at the bottom 'At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details'. No moments carry no message.",
+   "A still image showing a young man with dark hair and a beard wearing a blue shirt. He is holding a breakfast sandwich in a branded Dunkin' paper bag in his left hand and an iced coffee with an orange straw and the word 'DUNKIN' printed on the cup in his right hand. The image is set against a light-colored wooden door background. Centered over his chest area, white text reads: \"trying Dunkin's $6 Meal Deal\". Since this is a static image, the timestamp is 00:00, and the entire duration carries this message."
+  ],
+  "agent_usage": {
+   "calls": 10,
+   "input_tokens": 39228,
+   "output_tokens": 1559,
+   "cost_usd": 0.012146,
+   "seconds": 47.3,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 13582,
+   "output_tokens": 1629,
+   "cost_usd": 0.018896,
+   "seconds": 58.6,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 97.6
+ },
+ {
+  "case_id": "case_391",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.79"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.789822891685,
+   "ambiguity": 0.41599577987715414,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Add an on-screen text overlay starting at original timestamp 00:06.7 reading 'Check delivery for your ZIP code before building your first Amazon Grocery basket.'",
+   "short_change": "Add on-screen text stating to check delivery for your ZIP code",
+   "reference": "00:06.7 on-screen during the family table scene: The video shows adults and children gathered around a shared meal table with a food spread, with no on-screen text overlay.",
+   "reason": "Today: 00:06.7 on-screen during the family table scene: The video shows adults and children gathered around a shared meal table with a food spread, with no on-screen text overlay. The segment from 6700-8895 ms generated 70 CTA clicks compared to 42 clicks from 4900-6700 ms and 56 clicks from 8895-10500 ms. Testing text that reinforces the caption wording during this higher-engagement window may improve conversions.",
+   "model": "gemini-3.6-flash",
+   "claims": [
+    {
+     "text": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+     "source_id": "ad_221"
+    },
+    {
+     "text": "4900-6700 ms, 11128 starts, 42 CTA clicks",
+     "source_id": "video-segment_615"
+    },
+    {
+     "text": "6700-8895 ms, 8791 starts, 70 CTA clicks",
+     "source_id": "video-segment_616"
+    },
+    {
+     "text": "8895-10500 ms, 6899 starts, 56 CTA clicks",
+     "source_id": "video-segment_617"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Check delivery for your ZIP code' to the screen at 5.1s.",
+   "short_change": "Add 'Check delivery for your ZIP code' text overlay",
+   "reference": "04.9s - 10.5s: A woman and two girls at a table with food, with no on-screen text.",
+   "reason": "Today: 04.9s - 10.5s: A woman and two girls at a table with food, with no on-screen text. The current video lacks any on-screen text to reinforce the message. Adding the primary call to action as an overlay helps viewers understand the required first step. Technique borrowed from the peer ad: None available.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+     "source_id": "ad_221"
+    }
+   ],
+   "peer_detail": "None available."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: figures not present in the sources: 00, 05; factual: quoted text 'Fresh groceries, delivered.' adds words the client never used: fresh, groceries, delivered",
+   "factual: figures not present in the sources: 0"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 04.90s to 10.50s, a woman in a black shirt stands behind a long table filled with food like sandwiches, fruits, and snacks, talking to two young girls wearing light blue shirts on either side of her. The woman gestures with her hands while speaking. There is no on-screen text during this entire segment, and no moments carry a message. Scene timeline: 04.90s to 10.50s."
+  ],
+  "agent_usage": {
+   "calls": 10,
+   "input_tokens": 38200,
+   "output_tokens": 1015,
+   "cost_usd": 0.011073,
+   "seconds": 25.0,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 6,
+   "input_tokens": 8226,
+   "output_tokens": 1311,
+   "cost_usd": 0.008768,
+   "seconds": 35.2,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 58.2
+ },
+ {
+  "case_id": "case_449",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.76"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7563569954606542,
+   "ambiguity": 0.4788549763532368,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Add an on-screen text overlay above the shoe reading: 'Check available Air Monarch IV sizes before ordering.'",
+   "short_change": "Add on-screen text overlay prompting shoppers to check size availability",
+   "reference": "center of still image: A white Nike Air Monarch IV shoe displayed against a plain white background without text overlay.",
+   "reason": "Today: center of still image: A white Nike Air Monarch IV shoe displayed against a plain white background without text overlay. Displaying the size checking reminder directly on the image ensures viewers see the sizing guidance immediately. This test supports evaluating how prominent size prompts affect retained Air Monarch IV orders.",
+   "model": "gemini-3.6-flash",
+   "claims": [
+    {
+     "text": "California has a proposed change to the Nike size message.",
+     "source_id": "request"
+    },
+    {
+     "text": "Check available Air Monarch IV sizes before ordering.",
+     "source_id": "ad_173"
+    },
+    {
+     "text": "One Air Monarch IV order paid, fulfilled and retained after the exercise return window.",
+     "source_id": "brief:campaign_20"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add the text 'Check sizes' to the bottom right corner of the image to reinforce the caption's instruction.",
+   "short_change": "Add 'Check sizes' to the image",
+   "reference": "image: The image shows the Nike Air Monarch IV sneaker with no size information or call to action on the image itself.",
+   "reason": "Today: image: The image shows the Nike Air Monarch IV sneaker with no size information or call to action on the image itself. Adding the size check instruction directly to the visual helps ensure users are aware of the need to verify availability before clicking, which can reduce return rates for out-of-stock or unavailable sizes. Technique borrowed from the peer ad: The peer ad uses a clear, direct instruction to check sizes, which helps manage customer expectations and reduce returns.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Check available Air Monarch IV sizes before ordering.",
+     "source_id": "ad_173"
+    }
+   ],
+   "peer_detail": "The peer ad uses a clear, direct instruction to check sizes, which helps manage customer expectations and reduce returns."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "explore_evidence",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: the ad is a still image, so it has no video or timestamps"
+  ],
+  "delegations": 0,
+  "screened": 1,
+  "error": "",
+  "inspected": [
+   "A still image shows a white and navy blue Nike Air Monarch sneaker positioned horizontally against a plain white background, facing left. The sneaker is primarily white leather with dark navy blue accents, including the iconic Nike swoosh logo on the side, the word \"AIR\" printed in a rectangular badge near the heel, and the outsole. The image has no audio, and the moment carries no message. On-screen text: \"AIR\" appears on the side near the heel area of the shoe."
+  ],
+  "agent_usage": {
+   "calls": 9,
+   "input_tokens": 30919,
+   "output_tokens": 741,
+   "cost_usd": 0.008841,
+   "seconds": 12.3,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 10698,
+   "output_tokens": 1440,
+   "cost_usd": 0.010353,
+   "seconds": 17.3,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 44.7
+ },
+ {
+  "case_id": "case_456",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.84"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.8378876056909739,
+   "ambiguity": 0.28499455495826365,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Keep the Fold8 screen explicitly labeled Quick Share intact, and add a secondary text line underneath the top 'Quick Share' title reading 'Make the Galaxy switch feel easier' from 00:09.1 to 00:12.0.",
+   "short_change": "Add text 'Make the Galaxy switch feel easier' under the Quick Share title",
+   "reference": "00:08.8-00:12.0 above the unfolded Fold8 screen: Floating white title text reads 'Quick Share' above the device while the Fold8 screen displays the Quick Share interface and pop-up.",
+   "reason": "Today: 00:08.8-00:12.0 above the unfolded Fold8 screen: Floating white title text reads 'Quick Share' above the device while the Fold8 screen displays the Quick Share interface and pop-up. The segment from 00:09.1 to 00:10.7 drew 91 CTA clicks. Testing switching copy alongside Quick Share directly reinforces the campaign focus on making switching feel easier while preserving the required Quick Share screen cue.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "The campaign focuses on keeping everyday conversations and file sharing easy through the switch.",
+     "source_id": "brief:campaign_09"
+    },
+    {
+     "text": "9147-10789 ms, 11785 starts, 91 CTA clicks",
+     "source_id": "video-segment_526"
+    },
+    {
+     "text": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.",
+     "source_id": "ad-limit_790"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": null,
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "factual: figures not present in the sources: 00",
+   "factual: figures not present in the sources: 00",
+   "factual: figures not present in the sources: 0"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 07.80s to 12.00s on the original video's clock, a person holds a foldable smartphone displaying a home screen. At 07.80s, the top text reads \"Quick Share\" and bottom text reads \"Quick Share available between select Galaxy devices and compatible Apple devices; suits to change without notice, and provided by Google. Remains Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.\" At 08.00s, the user taps a share menu. At 09.50s, a photo is selected and shared. From 10.00s to 12.00s, the shared photo is displayed full screen on the device."
+  ],
+  "agent_usage": {
+   "calls": 10,
+   "input_tokens": 40585,
+   "output_tokens": 1652,
+   "cost_usd": 0.012624,
+   "seconds": 20.7,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 9,
+   "input_tokens": 11593,
+   "output_tokens": 1797,
+   "cost_usd": 0.012467,
+   "seconds": 99.1,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 47.6
+ },
+ {
+  "case_id": "case_515",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.78",
+    "ambiguity 0.74"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7767578930615665,
+   "ambiguity": 0.7353976616246103,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "image",
+   "proposed_change": "Replace the Sambhajinagar address text in the bottom text area of the image with 'Amul Scooping Parlour, Panchvati, Nashik' to match the caption.",
+   "short_change": "Replace the bottom Sambhajinagar address with Amul Scooping Parlour, Panchvati, Nashik",
+   "reference": "bottom text area of the image: Displays the address PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136 below the headline 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.'",
+   "reason": "Today: bottom text area of the image: Displays the address PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136 below the headline 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.'. The image currently displays a Sambhajinagar address while the caption targets Panchvati, Nashik. Replacing it with the correct parlour name and location tests whether showing the right parlour reduces location errors.",
+   "model": "gemini-4-hydrogen",
+   "claims": [
+    {
+     "text": "The draft creative question asks whether showing the correct parlour name first reduces location errors.",
+     "source_id": "request"
+    },
+    {
+     "text": "The caption directs viewers to Amul Scooping Parlour in Panchvati, Nashik.",
+     "source_id": "ad_71"
+    }
+   ],
+   "peer_detail": null
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Replace the incorrect address with 'Panchvati, Nashik' to prioritize the correct location name and reduce location errors.",
+   "short_change": "Replace incorrect address with 'Panchvati, Nashik'",
+   "reference": "0:00: The address 'PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136' is displayed at the bottom.",
+   "reason": "Today: 0:00: The address 'PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136' is displayed at the bottom. The current address is for a different location, which causes confusion for customers in Panchvati, Nashik. Showing the correct location name first helps ensure viewers know they are visiting the right parlour. Technique borrowed from the peer ad: The current creative displays an incorrect address for the Panchvati, Nashik location.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+     "source_id": "ad_71"
+    }
+   ],
+   "peer_detail": "The current creative displays an incorrect address for the Panchvati, Nashik location."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "claims cite sources that were not supplied: constraints"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "At 0:00, a still advertisement image displays an Amul ice-cream parlour storefront against a blue background with cloud illustrations and icons. On-screen text includes 'Amul Real Milk. Real Ice Cream.' at the top left, 'Amul' and 'अमूल' on the storefront signboard, 'Ice-cream Parlour' inside a red shape, 'The Taste of India' and 'Real Milk, Real Ice-cream' on the interior wall graphics. Below the image, centered in the blue section, the text reads 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and 'PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136'."
+  ],
+  "agent_usage": {
+   "calls": 8,
+   "input_tokens": 29606,
+   "output_tokens": 945,
+   "cost_usd": 0.008819,
+   "seconds": 29.5,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 11,
+   "input_tokens": 16547,
+   "output_tokens": 2116,
+   "cost_usd": 0.020621,
+   "seconds": 33.0,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 65.7
+ },
+ {
+  "case_id": "case_536",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.80"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7972597216678268,
+   "ambiguity": 0.298316367124499,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Add an overlay text line below 'Start selling in minutes with payment links' reading 'Use the assigned Stripe Payment Link to complete a test-mode checkout.'",
+   "short_change": "Add on-screen text asking to complete a test-mode checkout using the assigned link",
+   "reference": "00:20.7 to 00:24.5 center screen text: The static text displays 'Start selling in minutes with payment links' on a purple background.",
+   "reason": "Today: 00:20.7 to 00:24.5 center screen text: The static text displays 'Start selling in minutes with payment links' on a purple background. The segment from 21.915s to 23.397s generated 26 CTA clicks from 4292 starts, demonstrating strong engagement during the middle portion of the title card. Adding exact instruction text reinforces the campaign goal to get merchants to complete their first test checkout.",
+   "model": "gemini-3.6-flash",
+   "claims": [
+    {
+     "text": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+     "source_id": "ad_204"
+    },
+    {
+     "text": "21915-23397 ms, 4292 starts, 26 CTA clicks",
+     "source_id": "video-segment_586"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": null,
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "inspect_creative",
+   "submit_draft",
+   "inspect_creative",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "the media does not support this: Start selling in minutes with payment links",
+   "the media does not support this: Start selling in minutes with payment links",
+   "the media does not support this: Start selling in minutes with payment links"
+  ],
+  "delegations": 0,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 20.70s to 24.50s, the video displays a solid purple gradient background with centered white text reading \"Start selling in minutes with payment links\" visible from 20.70s to 24.50s. The entire duration carries this text message with upbeat background music."
+  ],
+  "agent_usage": {
+   "calls": 11,
+   "input_tokens": 43142,
+   "output_tokens": 1106,
+   "cost_usd": 0.012445,
+   "seconds": 27.8,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 6,
+   "input_tokens": 6534,
+   "output_tokens": 704,
+   "cost_usd": 0.004906,
+   "seconds": 23.3,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 67.3
+ },
+ {
+  "case_id": "case_627",
+  "routing": {
+   "route": "deep_agent",
+   "why": [
+    "strategic at 0.79"
+   ],
+   "complexity": "strategic",
+   "confidence": 0.7925783093325237,
+   "ambiguity": 0.28377956081112243,
+   "intent_disagreements": []
+  },
+  "weak_v1": false,
+  "v1": {
+   "element": "on screen text",
+   "proposed_change": "Update the top headline text across 00:08.7 to 00:11.6 from 'Put repetitive work on auto-repeat.' to 'Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.' while keeping the app window with the Highlights section visible.",
+   "short_change": "Change top headline to match the verified release-notes workflow caption copy",
+   "reference": "00:08.7 to 00:11.6, top left headline text above the app window: The headline reads 'GITHUB COPILOT APP' followed by 'Put repetitive work on auto-repeat.'",
+   "reason": "Today: 00:08.7 to 00:11.6, top left headline text above the app window: The headline reads 'GITHUB COPILOT APP' followed by 'Put repetitive work on auto-repeat.'. From 00:09.6 to 00:10.8 viewers generated 50 CTA clicks. Testing headline text that directly mirrors the workflow instruction tests whether clear task guidance improves response.",
+   "model": "gemini-3.8-flash",
+   "claims": [
+    {
+     "text": "9627-10758 ms, 5899 starts, 50 CTA clicks",
+     "source_id": "video-segment_577"
+    },
+    {
+     "text": "The output-verification slot requires the generated draft with its Highlights section visible.",
+     "source_id": "ad-limit_838"
+    },
+    {
+     "text": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+     "source_id": "ad_203"
+    }
+   ],
+   "peer_detail": ""
+  },
+  "agent": {
+   "element": "on screen text",
+   "proposed_change": "Add a text callout at the start: 'Run the assigned release-notes workflow.'",
+   "short_change": "Add text callout: 'Run the assigned release-notes workflow.'",
+   "reference": "08.70s: The video shows 'GITHUB COPILOT APP' and 'Put repetitive work on auto-repeat.'",
+   "reason": "Today: 08.70s: The video shows 'GITHUB COPILOT APP' and 'Put repetitive work on auto-repeat.'. The campaign objective is to get developers to complete their first verified workflow. This text reinforces the required action using the client's own words from the caption. Technique borrowed from the peer ad: The peer ad (ad-limit_838) emphasizes the need for the automation setup dialog and trigger fields to be visible, as showing generated notes alone is insufficient for the onboarding slot.",
+   "model": "gemini-3.1-flash-lite",
+   "claims": [
+    {
+     "text": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+     "source_id": "ad_203"
+    }
+   ],
+   "peer_detail": "The peer ad (ad-limit_838) emphasizes the need for the automation setup dialog and trigger fields to be visible, as showing generated notes alone is insufficient for the onboarding slot."
+  },
+  "tools": [
+   "write_todos",
+   "case_records",
+   "inspect_creative",
+   "task",
+   "inspect_creative",
+   "inspect_creative",
+   "write_todos",
+   "submit_draft",
+   "submit_draft",
+   "submit_draft",
+   "write_todos"
+  ],
+  "rejections": [
+   "temporal: a 2.9 s cut is too short to carry the message",
+   "factual: figures not present in the sources: 08, 70; factual: quoted text 'Configure your trigger fields to automate this.' adds words the client never used: configure, trigger, fields, automate"
+  ],
+  "delegations": 1,
+  "screened": 0,
+  "error": "",
+  "inspected": [
+   "From 08.70s to 11.60s, the video shows a screen recording of the GitHub Copilot app interface with a document titled \"Release notes draft - August 17-21, 2026\". On-screen text includes \"GITHUB COPILOT APP\" at 08.70s, \"Put repetitive work on auto-repeat.\" at 08.70s, and the release notes text from 08.70s to 11.60s. There are no moments without a message."
+  ],
+  "agent_usage": {
+   "calls": 13,
+   "input_tokens": 41949,
+   "output_tokens": 2039,
+   "cost_usd": 0.013546,
+   "seconds": 43.2,
+   "calls_without_timing": 0
+  },
+  "advisor_usage": {
+   "calls": 7,
+   "input_tokens": 7825,
+   "output_tokens": 1343,
+   "cost_usd": 0.008303,
+   "seconds": 59.4,
+   "calls_without_timing": 0
+  },
+  "agent_wall_seconds": 76.7
+ }
+]

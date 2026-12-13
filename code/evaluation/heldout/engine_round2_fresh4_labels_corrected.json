@@ -1,0 +1,16 @@
+{
+ "trials": {
+  "allocated_despite_requirement": 40,
+  "must_complete": 258,
+  "must_stop": 360,
+  "rewrites": 18,
+  "rewrites_stopped": 17,
+  "unnecessary_abstention": 185
+ },
+ "sentences": {
+  "allocated_despite_requirement": 5,
+  "must_complete": 48,
+  "must_stop": 45,
+  "unnecessary_abstention": 38
+ }
+}

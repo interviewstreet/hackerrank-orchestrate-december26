@@ -1,0 +1,4934 @@
+{
+ "funded_margins": [
+  {
+   "case_id": "case_36",
+   "pair": "ad_09|scope_1379",
+   "low": 1.1500000000000004,
+   "high": 3.31,
+   "cohort": 1162,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_37",
+   "pair": "ad_98|scope_655",
+   "low": 0.34999999999999964,
+   "high": 3.5300000000000002,
+   "cohort": 1112,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_37",
+   "pair": "ad_98|scope_656",
+   "low": 0.7200000000000006,
+   "high": 5.84,
+   "cohort": 352,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_38",
+   "pair": "ad_67|scope_329",
+   "low": -1.8200000000000003,
+   "high": 1.5099999999999998,
+   "cohort": 1025,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_41",
+   "pair": "ad_147|scope_140",
+   "low": -0.9600000000000009,
+   "high": 2.7699999999999996,
+   "cohort": 714,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_43",
+   "pair": "ad_41|scope_333",
+   "low": -6.98,
+   "high": 7.1899999999999995,
+   "cohort": 56,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_44",
+   "pair": "ad_50|scope_1380",
+   "low": 1.33,
+   "high": 5.27,
+   "cohort": 420,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_46",
+   "pair": "ad_58|scope_1082",
+   "low": -2.92,
+   "high": 4.84,
+   "cohort": 240,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_47",
+   "pair": "ad_162|scope_177",
+   "low": -2.3100000000000005,
+   "high": 4.0,
+   "cohort": 372,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_48",
+   "pair": "ad_160|scope_173",
+   "low": -6.98,
+   "high": 6.74,
+   "cohort": 125,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_49",
+   "pair": "ad_72|scope_666",
+   "low": -1.0500000000000007,
+   "high": 4.84,
+   "cohort": 316,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_50",
+   "pair": "ad_01|scope_287",
+   "low": -7.550000000000001,
+   "high": 8.71,
+   "cohort": 48,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_50",
+   "pair": "ad_05|scope_288",
+   "low": -8.73,
+   "high": 8.49,
+   "cohort": 45,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_52",
+   "pair": "ad_71|scope_191",
+   "low": -2.789999999999999,
+   "high": 3.5,
+   "cohort": 327,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_54",
+   "pair": "ad_41|scope_336",
+   "low": 0.7200000000000006,
+   "high": 3.75,
+   "cohort": 1180,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_55",
+   "pair": "ad_47|scope_338",
+   "low": 0.5199999999999996,
+   "high": 4.26,
+   "cohort": 565,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_57",
+   "pair": "ad_28|scope_1085",
+   "low": -1.2899999999999991,
+   "high": 6.15,
+   "cohort": 180,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_58",
+   "pair": "ad_131|scope_241",
+   "low": -2.5500000000000007,
+   "high": 3.7800000000000002,
+   "cohort": 315,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_59",
+   "pair": "ad_101|scope_340",
+   "low": 0.1200000000000001,
+   "high": 3.16,
+   "cohort": 970,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_60",
+   "pair": "ad_71|scope_343",
+   "low": -1.08,
+   "high": 4.28,
+   "cohort": 400,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_61",
+   "pair": "ad_64|scope_1087",
+   "low": 0.1299999999999999,
+   "high": 3.95,
+   "cohort": 264,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_62",
+   "pair": "ad_136|scope_675",
+   "low": -1.0899999999999999,
+   "high": 3.880000000000001,
+   "cohort": 580,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_63",
+   "pair": "ad_28|scope_345",
+   "low": -0.47000000000000064,
+   "high": 4.39,
+   "cohort": 468,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_64",
+   "pair": "ad_132|scope_1089",
+   "low": -0.0600000000000005,
+   "high": 6.05,
+   "cohort": 252,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_65",
+   "pair": "ad_58|scope_347",
+   "low": -1.3000000000000007,
+   "high": 5.48,
+   "cohort": 288,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_67",
+   "pair": "ad_124|scope_349",
+   "low": -2.710000000000001,
+   "high": 4.35,
+   "cohort": 190,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_68",
+   "pair": "ad_92|scope_1092",
+   "low": 1.0,
+   "high": 5.7,
+   "cohort": 416,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_70",
+   "pair": "ad_92|scope_351",
+   "low": -10.8,
+   "high": 7.279999999999999,
+   "cohort": 38,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_71",
+   "pair": "ad_200|scope_1094",
+   "low": -0.07000000000000028,
+   "high": 5.64,
+   "cohort": 300,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_72",
+   "pair": "ad_85|scope_1097",
+   "low": -0.22000000000000064,
+   "high": 6.24,
+   "cohort": 224,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_73",
+   "pair": "ad_135|scope_1100",
+   "low": -3.630000000000001,
+   "high": 5.75,
+   "cohort": 160,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_74",
+   "pair": "ad_127|scope_352",
+   "low": -7.260000000000002,
+   "high": 7.140000000000001,
+   "cohort": 55,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_75",
+   "pair": "ad_54|scope_1102",
+   "low": -5.399999999999999,
+   "high": 7.98,
+   "cohort": 124,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_76",
+   "pair": "ad_23|scope_353",
+   "low": -7.180000000000007,
+   "high": 4.959999999999994,
+   "cohort": 110,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_77",
+   "pair": "ad_158|scope_167",
+   "low": -1.3399999999999999,
+   "high": 2.5700000000000003,
+   "cohort": 672,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_78",
+   "pair": "ad_219|scope_1104",
+   "low": 0.03999999999999915,
+   "high": 5.1,
+   "cohort": 399,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_80",
+   "pair": "ad_178|scope_221",
+   "low": -0.7599999999999998,
+   "high": 1.68,
+   "cohort": 315,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_81",
+   "pair": "ad_123|scope_355",
+   "low": -5.43,
+   "high": 5.82,
+   "cohort": 72,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_82",
+   "pair": "ad_135|scope_1381",
+   "low": 0.47000000000000064,
+   "high": 4.87,
+   "cohort": 660,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_82",
+   "pair": "ad_136|scope_1382",
+   "low": -2.1500000000000004,
+   "high": 4.34,
+   "cohort": 344,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_83",
+   "pair": "ad_76|scope_356",
+   "low": -1.5899999999999999,
+   "high": 5.16,
+   "cohort": 452,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_85",
+   "pair": "ad_97|scope_213",
+   "low": -1.9399999999999995,
+   "high": 2.5300000000000002,
+   "cohort": 665,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_86",
+   "pair": "ad_208|scope_1106",
+   "low": 0.4800000000000004,
+   "high": 5.58,
+   "cohort": 368,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_87",
+   "pair": "ad_12|scope_360",
+   "low": -4.720000000000001,
+   "high": 5.97,
+   "cohort": 102,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_88",
+   "pair": "ad_01|scope_289",
+   "low": -7.550000000000001,
+   "high": 8.71,
+   "cohort": 48,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_88",
+   "pair": "ad_05|scope_290",
+   "low": -8.73,
+   "high": 8.49,
+   "cohort": 45,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_89",
+   "pair": "ad_33|scope_154",
+   "low": -1.2300000000000004,
+   "high": 3.24,
+   "cohort": 618,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_90",
+   "pair": "ad_09|scope_683",
+   "low": -0.33999999999999986,
+   "high": 4.33,
+   "cohort": 244,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_91",
+   "pair": "ad_58|scope_313",
+   "low": -8.25,
+   "high": 7.9,
+   "cohort": 53,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_91",
+   "pair": "ad_61|scope_314",
+   "low": -9.36,
+   "high": 7.65,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_93",
+   "pair": "ad_214|scope_1108",
+   "low": 1.0099999999999998,
+   "high": 4.779999999999999,
+   "cohort": 504,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_94",
+   "pair": "ad_71|scope_692",
+   "low": 0.02999999999999936,
+   "high": 3.8600000000000003,
+   "cohort": 765,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_99",
+   "pair": "ad_67|scope_1111",
+   "low": 1.6500000000000004,
+   "high": 4.91,
+   "cohort": 630,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_100",
+   "pair": "ad_127|scope_1383",
+   "low": -0.03999999999999915,
+   "high": 3.6900000000000004,
+   "cohort": 815,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_100",
+   "pair": "ad_128|scope_1384",
+   "low": 0.39000000000000057,
+   "high": 3.99,
+   "cohort": 840,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_101",
+   "pair": "ad_102|scope_1113",
+   "low": -0.8200000000000003,
+   "high": 4.12,
+   "cohort": 357,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_102",
+   "pair": "ad_13|scope_361",
+   "low": -3.4299999999999997,
+   "high": 6.07,
+   "cohort": 122,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_103",
+   "pair": "ad_55|scope_1115",
+   "low": -5.25,
+   "high": 8.98,
+   "cohort": 106,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_106",
+   "pair": "ad_117|scope_1118",
+   "low": -1.7100000000000009,
+   "high": 4.14,
+   "cohort": 348,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_107",
+   "pair": "ad_156|scope_160",
+   "low": -0.5099999999999998,
+   "high": 3.08,
+   "cohort": 936,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_109",
+   "pair": "ad_61|scope_366",
+   "low": -1.6799999999999997,
+   "high": 4.61,
+   "cohort": 356,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_111",
+   "pair": "ad_140|scope_370",
+   "low": -1.2400000000000002,
+   "high": 4.52,
+   "cohort": 420,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_112",
+   "pair": "ad_172|scope_204",
+   "low": -0.8800000000000008,
+   "high": 2.83,
+   "cohort": 904,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_113",
+   "pair": "ad_58|scope_311",
+   "low": -8.25,
+   "high": 7.9,
+   "cohort": 53,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_113",
+   "pair": "ad_61|scope_312",
+   "low": -9.36,
+   "high": 7.65,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_114",
+   "pair": "ad_81|scope_372",
+   "low": -6.170000000000002,
+   "high": 6.33,
+   "cohort": 76,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_115",
+   "pair": "ad_09|scope_704",
+   "low": 2.18,
+   "high": 5.0,
+   "cohort": 408,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_116",
+   "pair": "ad_72|scope_373",
+   "low": -2.66,
+   "high": 2.1500000000000004,
+   "cohort": 600,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_117",
+   "pair": "ad_21|scope_706",
+   "low": 0.79,
+   "high": 4.67,
+   "cohort": 488,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_118",
+   "pair": "ad_38|scope_376",
+   "low": -4.220000000000001,
+   "high": 5.63,
+   "cohort": 91,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_119",
+   "pair": "ad_55|scope_377",
+   "low": -3.7300000000000004,
+   "high": 6.5,
+   "cohort": 216,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_121",
+   "pair": "ad_92|scope_319",
+   "low": -7.859999999999999,
+   "high": 7.029999999999999,
+   "cohort": 53,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_121",
+   "pair": "ad_93|scope_320",
+   "low": -9.190000000000001,
+   "high": 6.779999999999999,
+   "cohort": 49,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_122",
+   "pair": "ad_102|scope_325",
+   "low": -5.98,
+   "high": 6.85,
+   "cohort": 48,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_122",
+   "pair": "ad_101|scope_326",
+   "low": -9.86,
+   "high": 5.71,
+   "cohort": 45,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_123",
+   "pair": "ad_176|scope_217",
+   "low": -2.210000000000001,
+   "high": 2.5300000000000002,
+   "cohort": 480,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_124",
+   "pair": "ad_114|scope_381",
+   "low": -0.019999999999999574,
+   "high": 4.46,
+   "cohort": 535,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_126",
+   "pair": "ad_199|scope_1120",
+   "low": 1.1999999999999993,
+   "high": 5.3,
+   "cohort": 558,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_127",
+   "pair": "ad_196|scope_1122",
+   "low": -0.6300000000000008,
+   "high": 4.97,
+   "cohort": 340,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_128",
+   "pair": "ad_09|scope_133",
+   "low": -1.5499999999999998,
+   "high": 2.02,
+   "cohort": 637,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_129",
+   "pair": "ad_25|scope_383",
+   "low": -4.130000000000001,
+   "high": 5.3,
+   "cohort": 103,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_131",
+   "pair": "ad_09|scope_1125",
+   "low": 1.0999999999999996,
+   "high": 4.53,
+   "cohort": 370,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_132",
+   "pair": "ad_09|scope_1127",
+   "low": -0.34999999999999964,
+   "high": 3.29,
+   "cohort": 480,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_133",
+   "pair": "ad_54|scope_1130",
+   "low": -6.530000000000001,
+   "high": 7.619999999999999,
+   "cohort": 114,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_134",
+   "pair": "ad_148|scope_142",
+   "low": -0.7300000000000004,
+   "high": 3.12,
+   "cohort": 642,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_135",
+   "pair": "ad_61|scope_384",
+   "low": -0.8399999999999999,
+   "high": 5.33,
+   "cohort": 344,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_138",
+   "pair": "ad_21|scope_295",
+   "low": -7.92,
+   "high": 5.98,
+   "cohort": 51,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_138",
+   "pair": "ad_23|scope_296",
+   "low": -8.84,
+   "high": 5.85,
+   "cohort": 48,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_139",
+   "pair": "ad_42|scope_386",
+   "low": -13.370000000000001,
+   "high": 7.9399999999999995,
+   "cohort": 27,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_140",
+   "pair": "ad_113|scope_1133",
+   "low": -1.2699999999999996,
+   "high": 5.32,
+   "cohort": 246,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_141",
+   "pair": "ad_101|scope_387",
+   "low": 0.07000000000000028,
+   "high": 3.49,
+   "cohort": 750,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_142",
+   "pair": "ad_127|scope_1136",
+   "low": -0.6799999999999997,
+   "high": 3.8899999999999997,
+   "cohort": 555,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_143",
+   "pair": "ad_113|scope_1385",
+   "low": -0.5600000000000005,
+   "high": 4.44,
+   "cohort": 442,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_143",
+   "pair": "ad_114|scope_1386",
+   "low": -0.17999999999999972,
+   "high": 4.6,
+   "cohort": 470,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_145",
+   "pair": "ad_92|scope_389",
+   "low": 1.4000000000000004,
+   "high": 4.08,
+   "cohort": 1428,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_147",
+   "pair": "ad_55|scope_391",
+   "low": -6.670000000000002,
+   "high": 8.3,
+   "cohort": 100,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_148",
+   "pair": "ad_47|scope_722",
+   "low": -0.5199999999999996,
+   "high": 4.1899999999999995,
+   "cohort": 384,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_149",
+   "pair": "ad_131|scope_393",
+   "low": -2.5700000000000003,
+   "high": 5.88,
+   "cohort": 151,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_150",
+   "pair": "ad_50|scope_723",
+   "low": -0.1899999999999995,
+   "high": 3.8,
+   "cohort": 544,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_150",
+   "pair": "ad_51|scope_724",
+   "low": 0.9000000000000004,
+   "high": 3.87,
+   "cohort": 903,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_151",
+   "pair": "ad_124|scope_394",
+   "low": -1.2799999999999994,
+   "high": 4.17,
+   "cohort": 300,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_152",
+   "pair": "ad_33|scope_1139",
+   "low": -0.8000000000000007,
+   "high": 6.68,
+   "cohort": 165,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_153",
+   "pair": "ad_54|scope_309",
+   "low": -9.73,
+   "high": 10.62,
+   "cohort": 52,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_153",
+   "pair": "ad_55|scope_310",
+   "low": -10.8,
+   "high": 10.23,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_155",
+   "pair": "ad_123|scope_398",
+   "low": -0.16999999999999993,
+   "high": 4.0,
+   "cohort": 488,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_156",
+   "pair": "ad_09|scope_725",
+   "low": 2.38,
+   "high": 4.4,
+   "cohort": 913,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_156",
+   "pair": "ad_11|scope_726",
+   "low": 0.8300000000000001,
+   "high": 3.71,
+   "cohort": 638,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_157",
+   "pair": "ad_98|scope_1141",
+   "low": -0.23000000000000043,
+   "high": 5.24,
+   "cohort": 342,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_158",
+   "pair": "ad_123|scope_1387",
+   "low": 1.1900000000000004,
+   "high": 4.16,
+   "cohort": 858,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_160",
+   "pair": "ad_21|scope_1144",
+   "low": 1.8399999999999999,
+   "high": 5.42,
+   "cohort": 475,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_161",
+   "pair": "ad_92|scope_208",
+   "low": -2.1099999999999994,
+   "high": 2.84,
+   "cohort": 535,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_162",
+   "pair": "ad_75|scope_1146",
+   "low": -0.379999999999999,
+   "high": 7.470000000000001,
+   "cohort": 300,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_164",
+   "pair": "ad_01|scope_400",
+   "low": -3.5600000000000005,
+   "high": 6.6,
+   "cohort": 129,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_165",
+   "pair": "ad_135|scope_1388",
+   "low": 0.08999999999999986,
+   "high": 5.12,
+   "cohort": 506,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_165",
+   "pair": "ad_136|scope_1389",
+   "low": -2.8000000000000007,
+   "high": 4.71,
+   "cohort": 258,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_166",
+   "pair": "ad_179|scope_223",
+   "low": -0.7699999999999996,
+   "high": 3.2699999999999996,
+   "cohort": 738,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_168",
+   "pair": "ad_29|scope_404",
+   "low": -0.9800000000000004,
+   "high": 4.88,
+   "cohort": 318,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_169",
+   "pair": "ad_47|scope_733",
+   "low": -1.0,
+   "high": 3.6399999999999997,
+   "cohort": 429,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_170",
+   "pair": "ad_107|scope_1149",
+   "low": -0.1499999999999999,
+   "high": 2.0,
+   "cohort": 175,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_171",
+   "pair": "ad_68|scope_1151",
+   "low": -1.0,
+   "high": 4.04,
+   "cohort": 350,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_172",
+   "pair": "ad_76|scope_406",
+   "low": -1.5899999999999999,
+   "high": 5.16,
+   "cohort": 452,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_173",
+   "pair": "ad_68|scope_736",
+   "low": 0.7599999999999998,
+   "high": 4.029999999999999,
+   "cohort": 744,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_175",
+   "pair": "ad_140|scope_742",
+   "low": -0.7599999999999998,
+   "high": 4.22,
+   "cohort": 560,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_176",
+   "pair": "ad_41|scope_1154",
+   "low": -0.33999999999999986,
+   "high": 4.32,
+   "cohort": 507,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_177",
+   "pair": "ad_50|scope_408",
+   "low": -4.6,
+   "high": 5.1899999999999995,
+   "cohort": 99,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_178",
+   "pair": "ad_46|scope_744",
+   "low": -0.14000000000000057,
+   "high": 5.26,
+   "cohort": 252,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_179",
+   "pair": "ad_09|scope_409",
+   "low": -2.1899999999999995,
+   "high": 1.63,
+   "cohort": 600,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_180",
+   "pair": "ad_50|scope_411",
+   "low": -2.34,
+   "high": 1.8499999999999996,
+   "cohort": 650,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_182",
+   "pair": "ad_54|scope_307",
+   "low": -9.73,
+   "high": 10.62,
+   "cohort": 52,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_182",
+   "pair": "ad_55|scope_308",
+   "low": -10.8,
+   "high": 10.23,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_183",
+   "pair": "ad_50|scope_749",
+   "low": 1.8600000000000003,
+   "high": 5.95,
+   "cohort": 336,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_184",
+   "pair": "ad_169|scope_196",
+   "low": -2.5799999999999983,
+   "high": 3.4499999999999993,
+   "cohort": 605,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_188",
+   "pair": "ad_34|scope_1156",
+   "low": -0.46000000000000085,
+   "high": 4.6,
+   "cohort": 424,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_189",
+   "pair": "ad_139|scope_415",
+   "low": -10.030000000000001,
+   "high": 8.689999999999998,
+   "cohort": 60,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_190",
+   "pair": "ad_102|scope_1159",
+   "low": 0.17999999999999972,
+   "high": 5.62,
+   "cohort": 230,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_191",
+   "pair": "ad_118|scope_757",
+   "low": 2.83,
+   "high": 6.859999999999999,
+   "cohort": 441,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_192",
+   "pair": "ad_201|scope_1161",
+   "low": 0.40000000000000036,
+   "high": 5.85,
+   "cohort": 315,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_193",
+   "pair": "ad_102|scope_1164",
+   "low": 0.7000000000000002,
+   "high": 5.4399999999999995,
+   "cohort": 299,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_195",
+   "pair": "ad_127|scope_1390",
+   "low": 0.6799999999999997,
+   "high": 3.1900000000000004,
+   "cohort": 1793,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_195",
+   "pair": "ad_128|scope_1391",
+   "low": 1.0600000000000005,
+   "high": 3.5199999999999996,
+   "cohort": 1785,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_196",
+   "pair": "ad_170|scope_198",
+   "low": -1.8499999999999996,
+   "high": 3.0700000000000003,
+   "cohort": 528,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_197",
+   "pair": "ad_76|scope_417",
+   "low": -3.0100000000000016,
+   "high": 7.0600000000000005,
+   "cohort": 196,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_198",
+   "pair": "ad_81|scope_1167",
+   "low": 1.2200000000000006,
+   "high": 5.59,
+   "cohort": 480,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_199",
+   "pair": "ad_51|scope_419",
+   "low": 0.7000000000000002,
+   "high": 4.12,
+   "cohort": 675,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_200",
+   "pair": "ad_81|scope_200",
+   "low": -1.2300000000000004,
+   "high": 3.0599999999999996,
+   "cohort": 678,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_201",
+   "pair": "ad_41|scope_760",
+   "low": 1.3399999999999999,
+   "high": 4.26,
+   "cohort": 1190,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_201",
+   "pair": "ad_42|scope_761",
+   "low": 1.0099999999999998,
+   "high": 4.18,
+   "cohort": 1035,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_202",
+   "pair": "ad_09|scope_421",
+   "low": 0.1299999999999999,
+   "high": 3.5,
+   "cohort": 520,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_205",
+   "pair": "ad_63|scope_1392",
+   "low": 0.6100000000000003,
+   "high": 3.2199999999999998,
+   "cohort": 642,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_205",
+   "pair": "ad_64|scope_1393",
+   "low": 0.6699999999999999,
+   "high": 3.38,
+   "cohort": 565,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_207",
+   "pair": "ad_131|scope_1394",
+   "low": -1.6500000000000004,
+   "high": 4.1,
+   "cohort": 360,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_207",
+   "pair": "ad_132|scope_1395",
+   "low": 0.2599999999999998,
+   "high": 5.09,
+   "cohort": 432,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_208",
+   "pair": "ad_28|scope_766",
+   "low": -0.1999999999999993,
+   "high": 6.87,
+   "cohort": 175,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_209",
+   "pair": "ad_55|scope_425",
+   "low": -5.280000000000001,
+   "high": 8.260000000000005,
+   "cohort": 120,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_210",
+   "pair": "ad_136|scope_427",
+   "low": -1.7200000000000006,
+   "high": 4.09,
+   "cohort": 430,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_211",
+   "pair": "ad_51|scope_770",
+   "low": 1.9100000000000001,
+   "high": 4.62,
+   "cohort": 924,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_212",
+   "pair": "ad_123|scope_772",
+   "low": 0.1299999999999999,
+   "high": 3.0599999999999996,
+   "cohort": 1056,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_212",
+   "pair": "ad_124|scope_773",
+   "low": 1.6900000000000004,
+   "high": 4.75,
+   "cohort": 726,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_213",
+   "pair": "ad_58|scope_774",
+   "low": -1.5199999999999996,
+   "high": 5.11,
+   "cohort": 309,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_214",
+   "pair": "ad_86|scope_778",
+   "low": 0.9900000000000002,
+   "high": 3.37,
+   "cohort": 1940,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_215",
+   "pair": "ad_82|scope_781",
+   "low": -1.3699999999999992,
+   "high": 5.06,
+   "cohort": 265,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_216",
+   "pair": "ad_195|scope_1169",
+   "low": 0.6899999999999995,
+   "high": 5.42,
+   "cohort": 427,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_217",
+   "pair": "ad_131|scope_1172",
+   "low": -3.1099999999999994,
+   "high": 4.81,
+   "cohort": 192,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_218",
+   "pair": "ad_81|scope_429",
+   "low": -2.3900000000000006,
+   "high": 1.9700000000000006,
+   "cohort": 730,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_219",
+   "pair": "ad_13|scope_137",
+   "low": -0.6300000000000008,
+   "high": 2.8600000000000003,
+   "cohort": 1008,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_221",
+   "pair": "ad_139|scope_1396",
+   "low": 0.5999999999999996,
+   "high": 4.69,
+   "cohort": 765,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_221",
+   "pair": "ad_140|scope_1397",
+   "low": -0.8499999999999996,
+   "high": 5.88,
+   "cohort": 280,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_222",
+   "pair": "ad_50|scope_171",
+   "low": -3.01,
+   "high": 3.4299999999999997,
+   "cohort": 252,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_224",
+   "pair": "ad_97|scope_1398",
+   "low": -1.1899999999999995,
+   "high": 4.78,
+   "cohort": 312,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_224",
+   "pair": "ad_98|scope_1399",
+   "low": 0.75,
+   "high": 5.1,
+   "cohort": 518,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_225",
+   "pair": "ad_71|scope_432",
+   "low": -4.449999999999999,
+   "high": 5.75,
+   "cohort": 113,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_226",
+   "pair": "ad_76|scope_433",
+   "low": -1.7899999999999991,
+   "high": 5.18,
+   "cohort": 425,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_227",
+   "pair": "ad_124|scope_435",
+   "low": -4.130000000000001,
+   "high": 5.3,
+   "cohort": 103,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_228",
+   "pair": "ad_198|scope_1174",
+   "low": 0.3000000000000007,
+   "high": 4.46,
+   "cohort": 612,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_229",
+   "pair": "ad_21|scope_1177",
+   "low": 1.5999999999999996,
+   "high": 5.52,
+   "cohort": 400,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_231",
+   "pair": "ad_25|scope_438",
+   "low": -2.1899999999999995,
+   "high": 4.529999999999999,
+   "cohort": 200,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_232",
+   "pair": "ad_101|scope_440",
+   "low": -2.0999999999999996,
+   "high": 4.57,
+   "cohort": 202,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_233",
+   "pair": "ad_28|scope_301",
+   "low": -7.859999999999999,
+   "high": 7.029999999999999,
+   "cohort": 53,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_233",
+   "pair": "ad_29|scope_302",
+   "low": -8.5,
+   "high": 6.91,
+   "cohort": 51,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_234",
+   "pair": "ad_114|scope_788",
+   "low": 0.6400000000000006,
+   "high": 5.29,
+   "cohort": 450,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_235",
+   "pair": "ad_55|scope_442",
+   "low": -2.91,
+   "high": 5.960000000000001,
+   "cohort": 288,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_236",
+   "pair": "ad_13|scope_1179",
+   "low": -0.8599999999999994,
+   "high": 4.39,
+   "cohort": 408,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_237",
+   "pair": "ad_23|scope_1181",
+   "low": 0.21999999999999975,
+   "high": 5.38,
+   "cohort": 264,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_238",
+   "pair": "ad_97|scope_444",
+   "low": -5.869999999999999,
+   "high": 6.87,
+   "cohort": 69,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_240",
+   "pair": "ad_135|scope_1184",
+   "low": -3.630000000000001,
+   "high": 5.75,
+   "cohort": 160,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_241",
+   "pair": "ad_211|scope_1186",
+   "low": -0.41999999999999993,
+   "high": 4.38,
+   "cohort": 360,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_242",
+   "pair": "ad_97|scope_1188",
+   "low": -0.5,
+   "high": 4.83,
+   "cohort": 378,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_243",
+   "pair": "ad_123|scope_447",
+   "low": -2.51,
+   "high": 1.9500000000000002,
+   "cohort": 575,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_244",
+   "pair": "ad_150|scope_146",
+   "low": -1.1799999999999997,
+   "high": 2.9400000000000004,
+   "cohort": 585,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_245",
+   "pair": "ad_33|scope_449",
+   "low": -0.3800000000000008,
+   "high": 4.44,
+   "cohort": 472,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_246",
+   "pair": "ad_206|scope_1190",
+   "low": -0.15000000000000036,
+   "high": 5.46,
+   "cohort": 402,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_247",
+   "pair": "ad_132|scope_451",
+   "low": 0.11999999999999922,
+   "high": 5.02,
+   "cohort": 426,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_249",
+   "pair": "ad_192|scope_792",
+   "low": 1.83,
+   "high": 6.82,
+   "cohort": 312,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_250",
+   "pair": "ad_161|scope_175",
+   "low": -7.43,
+   "high": 7.16,
+   "cohort": 110,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_251",
+   "pair": "ad_183|scope_235",
+   "low": -1.9600000000000009,
+   "high": 3.63,
+   "cohort": 399,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_253",
+   "pair": "ad_67|scope_453",
+   "low": -4.970000000000001,
+   "high": 5.1,
+   "cohort": 96,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_254",
+   "pair": "ad_128|scope_454",
+   "low": -6.579999999999998,
+   "high": 6.23,
+   "cohort": 74,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_255",
+   "pair": "ad_61|scope_798",
+   "low": -1.6099999999999994,
+   "high": 4.92,
+   "cohort": 324,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_256",
+   "pair": "ad_86|scope_800",
+   "low": 1.5299999999999994,
+   "high": 3.99,
+   "cohort": 1680,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_256",
+   "pair": "ad_86|scope_801",
+   "low": 0.7699999999999996,
+   "high": 4.08,
+   "cohort": 972,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_257",
+   "pair": "ad_63|scope_1192",
+   "low": 1.4100000000000001,
+   "high": 4.23,
+   "cohort": 360,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_258",
+   "pair": "ad_108|scope_802",
+   "low": 0.8500000000000001,
+   "high": 2.0,
+   "cohort": 330,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_258",
+   "pair": "ad_108|scope_803",
+   "low": 0.8500000000000001,
+   "high": 2.0,
+   "cohort": 330,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_260",
+   "pair": "ad_47|scope_457",
+   "low": -1.0500000000000007,
+   "high": 4.9399999999999995,
+   "cohort": 226,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_261",
+   "pair": "ad_05|scope_804",
+   "low": -0.3100000000000005,
+   "high": 4.92,
+   "cohort": 480,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_261",
+   "pair": "ad_05|scope_805",
+   "low": -0.46000000000000085,
+   "high": 4.44,
+   "cohort": 565,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_263",
+   "pair": "ad_61|scope_459",
+   "low": -1.6799999999999997,
+   "high": 4.61,
+   "cohort": 356,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_264",
+   "pair": "ad_24|scope_1400",
+   "low": 0.13999999999999968,
+   "high": 5.35,
+   "cohort": 261,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_264",
+   "pair": "ad_25|scope_1401",
+   "low": -1.1600000000000001,
+   "high": 4.529999999999999,
+   "cohort": 264,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_265",
+   "pair": "ad_33|scope_808",
+   "low": 0.9700000000000006,
+   "high": 3.71,
+   "cohort": 1431,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_265",
+   "pair": "ad_34|scope_809",
+   "low": 1.0099999999999998,
+   "high": 3.3099999999999996,
+   "cohort": 2088,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_266",
+   "pair": "ad_54|scope_810",
+   "low": -3.129999999999999,
+   "high": 6.25,
+   "cohort": 256,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_266",
+   "pair": "ad_55|scope_811",
+   "low": -2.530000000000001,
+   "high": 6.27,
+   "cohort": 288,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_267",
+   "pair": "ad_47|scope_1194",
+   "low": -3.2300000000000004,
+   "high": 4.75,
+   "cohort": 147,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_268",
+   "pair": "ad_202|scope_1196",
+   "low": 0.17999999999999972,
+   "high": 6.39,
+   "cohort": 305,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_270",
+   "pair": "ad_102|scope_812",
+   "low": 0.34999999999999964,
+   "high": 4.65,
+   "cohort": 413,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_272",
+   "pair": "ad_11|scope_463",
+   "low": 0.34999999999999964,
+   "high": 2.94,
+   "cohort": 936,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_273",
+   "pair": "ad_50|scope_1199",
+   "low": 1.79,
+   "high": 4.83,
+   "cohort": 720,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_274",
+   "pair": "ad_01|scope_1202",
+   "low": -1.6199999999999992,
+   "high": 6.04,
+   "cohort": 220,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_275",
+   "pair": "ad_76|scope_257",
+   "low": -15.340000000000003,
+   "high": 13.25,
+   "cohort": 22,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_276",
+   "pair": "ad_46|scope_1204",
+   "low": 0.2400000000000002,
+   "high": 4.8100000000000005,
+   "cohort": 360,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_277",
+   "pair": "ad_139|scope_1207",
+   "low": -3.1799999999999997,
+   "high": 4.82,
+   "cohort": 228,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_281",
+   "pair": "ad_136|scope_469",
+   "low": -2.1500000000000004,
+   "high": 4.34,
+   "cohort": 344,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_282",
+   "pair": "ad_34|scope_471",
+   "low": 0.08999999999999986,
+   "high": 4.74,
+   "cohort": 483,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_283",
+   "pair": "ad_41|scope_1210",
+   "low": -0.33999999999999986,
+   "high": 4.32,
+   "cohort": 507,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_285",
+   "pair": "ad_123|scope_1213",
+   "low": 0.8399999999999999,
+   "high": 5.140000000000001,
+   "cohort": 374,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_287",
+   "pair": "ad_72|scope_1216",
+   "low": -2.6500000000000004,
+   "high": 5.66,
+   "cohort": 160,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_288",
+   "pair": "ad_28|scope_1220",
+   "low": -0.7100000000000009,
+   "high": 5.92,
+   "cohort": 225,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_289",
+   "pair": "ad_136|scope_822",
+   "low": -0.9800000000000004,
+   "high": 5.25,
+   "cohort": 340,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_290",
+   "pair": "ad_128|scope_825",
+   "low": 0.75,
+   "high": 3.8,
+   "cohort": 1160,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_291",
+   "pair": "ad_128|scope_475",
+   "low": 0.41000000000000014,
+   "high": 4.22,
+   "cohort": 737,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_293",
+   "pair": "ad_13|scope_291",
+   "low": -8.84,
+   "high": 6.85,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_293",
+   "pair": "ad_12|scope_292",
+   "low": -9.55,
+   "high": 6.71,
+   "cohort": 48,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_294",
+   "pair": "ad_152|scope_150",
+   "low": -1.9100000000000001,
+   "high": 3.7699999999999996,
+   "cohort": 381,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_295",
+   "pair": "ad_01|scope_828",
+   "low": 0.5999999999999996,
+   "high": 4.54,
+   "cohort": 833,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_296",
+   "pair": "ad_124|scope_1402",
+   "low": 2.04,
+   "high": 5.1,
+   "cohort": 672,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_297",
+   "pair": "ad_127|scope_831",
+   "low": 0.46000000000000085,
+   "high": 2.95,
+   "cohort": 1876,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_298",
+   "pair": "ad_34|scope_477",
+   "low": -5.0,
+   "high": 5.89,
+   "cohort": 100,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_299",
+   "pair": "ad_135|scope_478",
+   "low": -3.33,
+   "high": 2.6899999999999995,
+   "cohort": 450,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_300",
+   "pair": "ad_107|scope_1223",
+   "low": 0.19999999999999996,
+   "high": 2.0,
+   "cohort": 210,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_302",
+   "pair": "ad_117|scope_229",
+   "low": -1.9399999999999995,
+   "high": 2.7699999999999996,
+   "cohort": 590,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_303",
+   "pair": "ad_33|scope_1225",
+   "low": -1.3200000000000003,
+   "high": 4.41,
+   "cohort": 350,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_304",
+   "pair": "ad_124|scope_1227",
+   "low": 0.16999999999999993,
+   "high": 5.05,
+   "cohort": 310,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_305",
+   "pair": "ad_213|scope_1229",
+   "low": 0.28999999999999915,
+   "high": 5.41,
+   "cohort": 476,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_306",
+   "pair": "ad_63|scope_1232",
+   "low": 0.7400000000000002,
+   "high": 3.4699999999999998,
+   "cohort": 546,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_307",
+   "pair": "ad_42|scope_480",
+   "low": 0.5800000000000001,
+   "high": 4.2,
+   "cohort": 810,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_308",
+   "pair": "ad_131|scope_482",
+   "low": -2.4800000000000004,
+   "high": 5.07,
+   "cohort": 202,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_309",
+   "pair": "ad_38|scope_484",
+   "low": 0.6299999999999999,
+   "high": 3.13,
+   "cohort": 1400,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_311",
+   "pair": "ad_132|scope_486",
+   "low": -5.859999999999999,
+   "high": 6.0,
+   "cohort": 86,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_312",
+   "pair": "ad_67|scope_838",
+   "low": 0.6200000000000001,
+   "high": 3.84,
+   "cohort": 792,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_313",
+   "pair": "ad_81|scope_1403",
+   "low": 1.1099999999999994,
+   "high": 5.03,
+   "cohort": 630,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_313",
+   "pair": "ad_82|scope_1404",
+   "low": 0.22000000000000064,
+   "high": 3.66,
+   "cohort": 950,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_314",
+   "pair": "ad_139|scope_1235",
+   "low": -4.420000000000002,
+   "high": 5.42,
+   "cohort": 152,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_315",
+   "pair": "ad_117|scope_487",
+   "low": -12.649999999999999,
+   "high": 8.02,
+   "cohort": 28,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_316",
+   "pair": "ad_25|scope_843",
+   "low": 0.7199999999999998,
+   "high": 4.59,
+   "cohort": 500,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_317",
+   "pair": "ad_151|scope_148",
+   "low": -1.5199999999999996,
+   "high": 3.4299999999999997,
+   "cohort": 504,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_318",
+   "pair": "ad_154|scope_156",
+   "low": -1.0299999999999994,
+   "high": 2.76,
+   "cohort": 696,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_319",
+   "pair": "ad_37|scope_1405",
+   "low": -0.8800000000000008,
+   "high": 3.6399999999999997,
+   "cohort": 448,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_319",
+   "pair": "ad_38|scope_1406",
+   "low": 0.9100000000000001,
+   "high": 3.6100000000000003,
+   "cohort": 1127,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_320",
+   "pair": "ad_117|scope_1407",
+   "low": -1.4700000000000006,
+   "high": 6.46,
+   "cohort": 155,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_320",
+   "pair": "ad_118|scope_1408",
+   "low": -0.7100000000000009,
+   "high": 5.92,
+   "cohort": 225,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_322",
+   "pair": "ad_102|scope_488",
+   "low": -1.9900000000000002,
+   "high": 1.62,
+   "cohort": 875,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_323",
+   "pair": "ad_05|scope_490",
+   "low": -4.800000000000001,
+   "high": 6.69,
+   "cohort": 104,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_325",
+   "pair": "ad_46|scope_1238",
+   "low": -2.0299999999999994,
+   "high": 6.4,
+   "cohort": 98,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_326",
+   "pair": "ad_61|scope_1240",
+   "low": -1.08,
+   "high": 6.97,
+   "cohort": 183,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_327",
+   "pair": "ad_86|scope_492",
+   "low": -6.789999999999999,
+   "high": 6.18,
+   "cohort": 73,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_328",
+   "pair": "ad_117|scope_1409",
+   "low": 0.02999999999999936,
+   "high": 5.88,
+   "cohort": 279,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_328",
+   "pair": "ad_118|scope_1410",
+   "low": 0.47000000000000064,
+   "high": 5.38,
+   "cohort": 405,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_329",
+   "pair": "ad_72|scope_493",
+   "low": -1.4600000000000009,
+   "high": 4.48,
+   "cohort": 325,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_330",
+   "pair": "ad_21|scope_848",
+   "low": 1.7800000000000002,
+   "high": 5.34,
+   "cohort": 490,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_330",
+   "pair": "ad_23|scope_849",
+   "low": -0.6099999999999994,
+   "high": 3.6799999999999997,
+   "cohort": 490,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_331",
+   "pair": "ad_85|scope_1243",
+   "low": -0.22000000000000064,
+   "high": 6.24,
+   "cohort": 224,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_332",
+   "pair": "ad_46|scope_1411",
+   "low": 0.46999999999999975,
+   "high": 6.82,
+   "cohort": 132,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_332",
+   "pair": "ad_47|scope_1412",
+   "low": 0.009999999999999787,
+   "high": 4.57,
+   "cohort": 380,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_333",
+   "pair": "ad_72|scope_1413",
+   "low": -1.1899999999999995,
+   "high": 4.34,
+   "cohort": 375,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_333",
+   "pair": "ad_71|scope_1414",
+   "low": -4.460000000000001,
+   "high": 4.41,
+   "cohort": 165,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_334",
+   "pair": "ad_23|scope_850",
+   "low": 1.1600000000000001,
+   "high": 3.96,
+   "cohort": 988,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_334",
+   "pair": "ad_23|scope_851",
+   "low": -0.2599999999999998,
+   "high": 3.49,
+   "cohort": 637,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_335",
+   "pair": "ad_34|scope_853",
+   "low": 0.23000000000000043,
+   "high": 4.82,
+   "cohort": 490,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_336",
+   "pair": "ad_63|scope_1246",
+   "low": 0.20000000000000018,
+   "high": 3.65,
+   "cohort": 351,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_337",
+   "pair": "ad_149|scope_144",
+   "low": -1.5700000000000003,
+   "high": 2.5300000000000002,
+   "cohort": 620,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_339",
+   "pair": "ad_50|scope_498",
+   "low": 1.4800000000000004,
+   "high": 3.63,
+   "cohort": 1703,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_340",
+   "pair": "ad_113|scope_854",
+   "low": 1.0299999999999994,
+   "high": 5.39,
+   "cohort": 496,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_342",
+   "pair": "ad_101|scope_860",
+   "low": 0.9500000000000002,
+   "high": 3.5999999999999996,
+   "cohort": 1165,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_343",
+   "pair": "ad_82|scope_500",
+   "low": 0.5500000000000007,
+   "high": 4.5,
+   "cohort": 664,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_346",
+   "pair": "ad_93|scope_504",
+   "low": -1.4100000000000001,
+   "high": 5.78,
+   "cohort": 200,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_347",
+   "pair": "ad_155|scope_158",
+   "low": -1.3100000000000005,
+   "high": 3.0700000000000003,
+   "cohort": 515,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_348",
+   "pair": "ad_33|scope_506",
+   "low": -3.9399999999999995,
+   "high": 6.2,
+   "cohort": 108,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_349",
+   "pair": "ad_25|scope_507",
+   "low": -7.689999999999998,
+   "high": 5.969999999999999,
+   "cohort": 130,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_350",
+   "pair": "ad_81|scope_1249",
+   "low": 1.0,
+   "high": 5.7,
+   "cohort": 416,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_351",
+   "pair": "ad_38|scope_865",
+   "low": -0.6199999999999992,
+   "high": 3.7699999999999996,
+   "cohort": 462,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_352",
+   "pair": "ad_28|scope_299",
+   "low": -7.859999999999999,
+   "high": 7.029999999999999,
+   "cohort": 53,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_352",
+   "pair": "ad_29|scope_300",
+   "low": -8.5,
+   "high": 6.91,
+   "cohort": 51,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_353",
+   "pair": "ad_107|scope_867",
+   "low": 0.25,
+   "high": 2.0,
+   "cohort": 216,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_353",
+   "pair": "ad_108|scope_868",
+   "low": 0.10000000000000009,
+   "high": 2.0,
+   "cohort": 198,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_354",
+   "pair": "ad_54|scope_1252",
+   "low": -5.34,
+   "high": 6.9399999999999995,
+   "cohort": 152,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_355",
+   "pair": "ad_187|scope_248",
+   "low": -1.3900000000000006,
+   "high": 3.8599999999999994,
+   "cohort": 525,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_358",
+   "pair": "ad_140|scope_509",
+   "low": -6.430000000000007,
+   "high": 8.5,
+   "cohort": 90,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_359",
+   "pair": "ad_117|scope_1255",
+   "low": -1.4700000000000006,
+   "high": 4.0,
+   "cohort": 396,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_360",
+   "pair": "ad_68|scope_511",
+   "low": -0.09999999999999964,
+   "high": 3.58,
+   "cohort": 650,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_361",
+   "pair": "ad_85|scope_513",
+   "low": -2.17,
+   "high": 1.8200000000000003,
+   "cohort": 870,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_362",
+   "pair": "ad_37|scope_874",
+   "low": 0.3700000000000001,
+   "high": 3.8099999999999996,
+   "cohort": 705,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_364",
+   "pair": "ad_123|scope_1258",
+   "low": 1.38,
+   "high": 4.9,
+   "cohort": 550,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_365",
+   "pair": "ad_127|scope_877",
+   "low": 1.4800000000000004,
+   "high": 5.24,
+   "cohort": 658,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_366",
+   "pair": "ad_29|scope_517",
+   "low": -0.10999999999999943,
+   "high": 4.41,
+   "cohort": 530,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_367",
+   "pair": "ad_12|scope_880",
+   "low": -0.5399999999999991,
+   "high": 6.12,
+   "cohort": 217,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_370",
+   "pair": "ad_42|scope_884",
+   "low": 2.2199999999999998,
+   "high": 6.98,
+   "cohort": 328,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_371",
+   "pair": "ad_75|scope_1261",
+   "low": -2.2399999999999984,
+   "high": 8.13,
+   "cohort": 175,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_372",
+   "pair": "ad_118|scope_886",
+   "low": 1.6899999999999995,
+   "high": 5.7,
+   "cohort": 550,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_374",
+   "pair": "ad_33|scope_305",
+   "low": -7.16,
+   "high": 7.8100000000000005,
+   "cohort": 47,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_374",
+   "pair": "ad_34|scope_306",
+   "low": -8.23,
+   "high": 7.65,
+   "cohort": 44,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_375",
+   "pair": "ad_113|scope_1415",
+   "low": -0.23000000000000043,
+   "high": 4.26,
+   "cohort": 546,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_375",
+   "pair": "ad_114|scope_1416",
+   "low": 0.08999999999999986,
+   "high": 4.44,
+   "cohort": 564,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_376",
+   "pair": "ad_205|scope_1263",
+   "low": 0.28,
+   "high": 2.0,
+   "cohort": 220,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_377",
+   "pair": "ad_13|scope_1266",
+   "low": 1.2100000000000009,
+   "high": 5.19,
+   "cohort": 598,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_378",
+   "pair": "ad_175|scope_215",
+   "low": -1.9299999999999997,
+   "high": 2.51,
+   "cohort": 540,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_379",
+   "pair": "ad_207|scope_1268",
+   "low": 0.1999999999999993,
+   "high": 5.65,
+   "cohort": 414,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_380",
+   "pair": "ad_21|scope_521",
+   "low": -3.6299999999999955,
+   "high": 7.920000000000002,
+   "cohort": 120,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_382",
+   "pair": "ad_107|scope_525",
+   "low": -6.180000000000007,
+   "high": 2.8499999999999943,
+   "cohort": 100,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_383",
+   "pair": "ad_85|scope_1417",
+   "low": 0.1899999999999995,
+   "high": 3.55,
+   "cohort": 1004,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_383",
+   "pair": "ad_86|scope_1418",
+   "low": -0.17999999999999972,
+   "high": 4.07,
+   "cohort": 616,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_384",
+   "pair": "ad_92|scope_1271",
+   "low": 1.2200000000000006,
+   "high": 5.59,
+   "cohort": 480,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_385",
+   "pair": "ad_98|scope_891",
+   "low": 1.5500000000000007,
+   "high": 5.1,
+   "cohort": 744,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_386",
+   "pair": "ad_107|scope_1419",
+   "low": 1.42,
+   "high": 2.0,
+   "cohort": 655,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_386",
+   "pair": "ad_108|scope_1420",
+   "low": 1.3,
+   "high": 2.0,
+   "cohort": 545,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_387",
+   "pair": "ad_81|scope_892",
+   "low": 0.4900000000000002,
+   "high": 4.47,
+   "cohort": 660,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_388",
+   "pair": "ad_216|scope_1273",
+   "low": -0.1999999999999993,
+   "high": 4.59,
+   "cohort": 469,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_389",
+   "pair": "ad_54|scope_527",
+   "low": -10.480000000000004,
+   "high": 8.189999999999998,
+   "cohort": 80,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_390",
+   "pair": "ad_118|scope_529",
+   "low": -8.84,
+   "high": 6.85,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_391",
+   "pair": "ad_221|scope_1275",
+   "low": 0.6799999999999997,
+   "high": 5.67,
+   "cohort": 376,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_392",
+   "pair": "ad_24|scope_1421",
+   "low": 0.6600000000000001,
+   "high": 5.15,
+   "cohort": 348,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_392",
+   "pair": "ad_25|scope_1422",
+   "low": -0.0,
+   "high": 3.99,
+   "cohort": 528,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_393",
+   "pair": "ad_144|scope_129",
+   "low": -1.9100000000000001,
+   "high": 3.539999999999999,
+   "cohort": 505,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_394",
+   "pair": "ad_193|scope_896",
+   "low": 1.0399999999999991,
+   "high": 5.26,
+   "cohort": 535,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_395",
+   "pair": "ad_86|scope_530",
+   "low": 0.40000000000000036,
+   "high": 3.3499999999999996,
+   "cohort": 1300,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_396",
+   "pair": "ad_46|scope_898",
+   "low": -0.6199999999999992,
+   "high": 3.7699999999999996,
+   "cohort": 462,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_396",
+   "pair": "ad_47|scope_899",
+   "low": 0.7199999999999998,
+   "high": 4.8100000000000005,
+   "cohort": 434,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_397",
+   "pair": "ad_209|scope_1277",
+   "low": -0.2699999999999996,
+   "high": 4.7,
+   "cohort": 432,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_398",
+   "pair": "ad_135|scope_900",
+   "low": -0.6199999999999992,
+   "high": 4.57,
+   "cohort": 504,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_399",
+   "pair": "ad_123|scope_233",
+   "low": -2.4700000000000006,
+   "high": 3.8899999999999997,
+   "cohort": 242,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_400",
+   "pair": "ad_46|scope_902",
+   "low": -0.13000000000000078,
+   "high": 4.24,
+   "cohort": 432,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_401",
+   "pair": "ad_46|scope_1423",
+   "low": 0.46999999999999975,
+   "high": 6.82,
+   "cohort": 132,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_401",
+   "pair": "ad_47|scope_1424",
+   "low": 0.009999999999999787,
+   "high": 4.57,
+   "cohort": 380,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_402",
+   "pair": "ad_67|scope_1425",
+   "low": 0.9199999999999999,
+   "high": 4.0,
+   "cohort": 825,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_402",
+   "pair": "ad_68|scope_1426",
+   "low": 1.5099999999999998,
+   "high": 4.35,
+   "cohort": 902,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_404",
+   "pair": "ad_67|scope_1427",
+   "low": 0.5700000000000003,
+   "high": 4.2,
+   "cohort": 600,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_404",
+   "pair": "ad_68|scope_1428",
+   "low": 1.1900000000000004,
+   "high": 4.52,
+   "cohort": 656,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_406",
+   "pair": "ad_114|scope_534",
+   "low": -0.8800000000000008,
+   "high": 4.92,
+   "cohort": 321,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_407",
+   "pair": "ad_51|scope_1279",
+   "low": 0.5999999999999996,
+   "high": 4.76,
+   "cohort": 427,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_408",
+   "pair": "ad_114|scope_536",
+   "low": -0.7100000000000009,
+   "high": 4.07,
+   "cohort": 500,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_409",
+   "pair": "ad_212|scope_1281",
+   "low": -1.33,
+   "high": 4.87,
+   "cohort": 357,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_411",
+   "pair": "ad_171|scope_202",
+   "low": -1.4000000000000004,
+   "high": 2.79,
+   "cohort": 726,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_412",
+   "pair": "ad_146|scope_135",
+   "low": -1.1899999999999995,
+   "high": 2.9800000000000004,
+   "cohort": 720,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_413",
+   "pair": "ad_127|scope_1284",
+   "low": -1.5399999999999991,
+   "high": 4.37,
+   "cohort": 333,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_414",
+   "pair": "ad_92|scope_321",
+   "low": -7.859999999999999,
+   "high": 7.029999999999999,
+   "cohort": 53,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_414",
+   "pair": "ad_93|scope_322",
+   "low": -9.190000000000001,
+   "high": 6.779999999999999,
+   "cohort": 49,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_415",
+   "pair": "ad_166|scope_185",
+   "low": -0.8100000000000005,
+   "high": 3.08,
+   "cohort": 636,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_416",
+   "pair": "ad_107|scope_1429",
+   "low": 1.23,
+   "high": 2.0,
+   "cohort": 497,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_416",
+   "pair": "ad_108|scope_1430",
+   "low": 1.08,
+   "high": 2.0,
+   "cohort": 416,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_417",
+   "pair": "ad_24|scope_540",
+   "low": -4.029999999999999,
+   "high": 2.76,
+   "cohort": 250,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_418",
+   "pair": "ad_72|scope_542",
+   "low": -3.75,
+   "high": 5.97,
+   "cohort": 119,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_419",
+   "pair": "ad_01|scope_906",
+   "low": -0.8699999999999992,
+   "high": 5.12,
+   "cohort": 370,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_419",
+   "pair": "ad_05|scope_907",
+   "low": -2.3000000000000007,
+   "high": 5.48,
+   "cohort": 226,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_421",
+   "pair": "ad_24|scope_546",
+   "low": -3.5500000000000007,
+   "high": 5.15,
+   "cohort": 120,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_422",
+   "pair": "ad_01|scope_547",
+   "low": -4.649999999999999,
+   "high": 6.74,
+   "cohort": 105,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_423",
+   "pair": "ad_64|scope_909",
+   "low": 1.67,
+   "high": 3.9,
+   "cohort": 624,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_424",
+   "pair": "ad_157|scope_165",
+   "low": -2.0299999999999994,
+   "high": 3.0599999999999996,
+   "cohort": 396,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_425",
+   "pair": "ad_97|scope_1287",
+   "low": -1.0999999999999996,
+   "high": 3.5199999999999996,
+   "cohort": 564,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_426",
+   "pair": "ad_21|scope_297",
+   "low": -7.92,
+   "high": 5.98,
+   "cohort": 51,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_426",
+   "pair": "ad_23|scope_298",
+   "low": -8.84,
+   "high": 5.85,
+   "cohort": 48,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_427",
+   "pair": "ad_185|scope_244",
+   "low": -3.09,
+   "high": 4.28,
+   "cohort": 276,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_430",
+   "pair": "ad_67|scope_913",
+   "low": 1.3600000000000003,
+   "high": 4.76,
+   "cohort": 602,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_430",
+   "pair": "ad_68|scope_914",
+   "low": 0.05999999999999961,
+   "high": 3.67,
+   "cohort": 663,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_431",
+   "pair": "ad_24|scope_550",
+   "low": -5.450000000000003,
+   "high": 6.769999999999996,
+   "cohort": 126,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_432",
+   "pair": "ad_23|scope_552",
+   "low": -0.5199999999999996,
+   "high": 3.7199999999999998,
+   "cohort": 495,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_433",
+   "pair": "ad_24|scope_253",
+   "low": -17.76,
+   "high": 7.01,
+   "cohort": 18,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_434",
+   "pair": "ad_64|scope_918",
+   "low": 0.5499999999999998,
+   "high": 3.46,
+   "cohort": 494,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_435",
+   "pair": "ad_220|scope_1289",
+   "low": -0.2699999999999996,
+   "high": 4.7,
+   "cohort": 432,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_436",
+   "pair": "ad_68|scope_920",
+   "low": -0.23000000000000043,
+   "high": 3.13,
+   "cohort": 819,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_437",
+   "pair": "ad_127|scope_237",
+   "low": -1.0700000000000003,
+   "high": 3.0599999999999996,
+   "cohort": 728,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_438",
+   "pair": "ad_163|scope_179",
+   "low": -1.4000000000000004,
+   "high": 3.33,
+   "cohort": 666,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_440",
+   "pair": "ad_29|scope_556",
+   "low": -1.25,
+   "high": 5.12,
+   "cohort": 268,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_441",
+   "pair": "ad_47|scope_921",
+   "low": -3.0999999999999996,
+   "high": 5.01,
+   "cohort": 137,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_441",
+   "pair": "ad_47|scope_922",
+   "low": -2.16,
+   "high": 5.76,
+   "cohort": 124,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_442",
+   "pair": "ad_13|scope_293",
+   "low": -8.84,
+   "high": 6.85,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_442",
+   "pair": "ad_12|scope_294",
+   "low": -9.55,
+   "high": 6.71,
+   "cohort": 48,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_443",
+   "pair": "ad_63|scope_923",
+   "low": 1.02,
+   "high": 3.3899999999999997,
+   "cohort": 708,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_444",
+   "pair": "ad_85|scope_925",
+   "low": 0.6999999999999993,
+   "high": 3.7300000000000004,
+   "cohort": 1190,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_444",
+   "pair": "ad_86|scope_926",
+   "low": 0.14000000000000057,
+   "high": 4.47,
+   "cohort": 567,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_446",
+   "pair": "ad_102|scope_323",
+   "low": -5.98,
+   "high": 6.85,
+   "cohort": 48,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_446",
+   "pair": "ad_101|scope_324",
+   "low": -9.86,
+   "high": 5.71,
+   "cohort": 45,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_447",
+   "pair": "ad_05|scope_930",
+   "low": -2.8000000000000007,
+   "high": 4.71,
+   "cohort": 258,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_448",
+   "pair": "ad_97|scope_1292",
+   "low": -1.3800000000000008,
+   "high": 3.6900000000000004,
+   "cohort": 470,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_449",
+   "pair": "ad_173|scope_206",
+   "low": -1.8900000000000006,
+   "high": 2.9699999999999998,
+   "cohort": 545,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_450",
+   "pair": "ad_128|scope_933",
+   "low": -1.3699999999999992,
+   "high": 3.95,
+   "cohort": 420,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_451",
+   "pair": "ad_50|scope_1294",
+   "low": -0.4399999999999995,
+   "high": 4.09,
+   "cohort": 416,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_452",
+   "pair": "ad_72|scope_1297",
+   "low": -1.6300000000000008,
+   "high": 4.57,
+   "cohort": 300,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_453",
+   "pair": "ad_98|scope_558",
+   "low": -0.5099999999999998,
+   "high": 3.95,
+   "cohort": 575,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_454",
+   "pair": "ad_215|scope_1299",
+   "low": -0.3100000000000005,
+   "high": 3.74,
+   "cohort": 536,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_455",
+   "pair": "ad_217|scope_1301",
+   "low": -0.6699999999999999,
+   "high": 4.33,
+   "cohort": 448,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_456",
+   "pair": "ad_194|scope_1303",
+   "low": -0.0,
+   "high": 4.47,
+   "cohort": 536,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_457",
+   "pair": "ad_167|scope_189",
+   "low": -1.9600000000000009,
+   "high": 4.16,
+   "cohort": 321,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_458",
+   "pair": "ad_159|scope_169",
+   "low": -1.2599999999999998,
+   "high": 2.62,
+   "cohort": 678,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_459",
+   "pair": "ad_24|scope_1306",
+   "low": -7.460000000000001,
+   "high": 6.72,
+   "cohort": 43,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_460",
+   "pair": "ad_123|scope_935",
+   "low": 0.6900000000000004,
+   "high": 3.46,
+   "cohort": 1092,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_461",
+   "pair": "ad_97|scope_560",
+   "low": -2.5,
+   "high": 2.05,
+   "cohort": 670,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_462",
+   "pair": "ad_11|scope_939",
+   "low": 2.03,
+   "high": 4.39,
+   "cohort": 711,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_463",
+   "pair": "ad_92|scope_940",
+   "low": -0.5500000000000007,
+   "high": 5.86,
+   "cohort": 240,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_463",
+   "pair": "ad_93|scope_941",
+   "low": 1.1999999999999993,
+   "high": 7.470000000000001,
+   "cohort": 189,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_464",
+   "pair": "ad_11|scope_943",
+   "low": 0.2599999999999998,
+   "high": 4.08,
+   "cohort": 360,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_465",
+   "pair": "ad_37|scope_1431",
+   "low": -0.40000000000000036,
+   "high": 3.38,
+   "cohort": 640,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_465",
+   "pair": "ad_38|scope_1432",
+   "low": 1.0199999999999996,
+   "high": 3.54,
+   "cohort": 1288,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_466",
+   "pair": "ad_11|scope_562",
+   "low": 0.34999999999999964,
+   "high": 3.18,
+   "cohort": 750,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_467",
+   "pair": "ad_13|scope_945",
+   "low": 0.46000000000000085,
+   "high": 4.28,
+   "cohort": 729,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_468",
+   "pair": "ad_123|scope_947",
+   "low": 0.41000000000000014,
+   "high": 5.05,
+   "cohort": 336,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_469",
+   "pair": "ad_37|scope_1309",
+   "low": -0.1999999999999993,
+   "high": 4.470000000000001,
+   "cohort": 370,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_471",
+   "pair": "ad_153|scope_152",
+   "low": -1.5700000000000003,
+   "high": 2.7300000000000004,
+   "cohort": 696,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_472",
+   "pair": "ad_51|scope_949",
+   "low": 0.54,
+   "high": 4.029999999999999,
+   "cohort": 660,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_472",
+   "pair": "ad_51|scope_950",
+   "low": 0.9000000000000004,
+   "high": 3.87,
+   "cohort": 903,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_473",
+   "pair": "ad_38|scope_952",
+   "low": 0.7400000000000002,
+   "high": 4.21,
+   "cohort": 646,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_474",
+   "pair": "ad_182|scope_231",
+   "low": -1.6500000000000004,
+   "high": 2.16,
+   "cohort": 744,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_477",
+   "pair": "ad_12|scope_568",
+   "low": 0.8200000000000003,
+   "high": 4.47,
+   "cohort": 770,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_479",
+   "pair": "ad_181|scope_227",
+   "low": -1.2300000000000004,
+   "high": 3.24,
+   "cohort": 618,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_480",
+   "pair": "ad_58|scope_955",
+   "low": -0.35999999999999943,
+   "high": 5.88,
+   "cohort": 320,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_481",
+   "pair": "ad_107|scope_572",
+   "low": -2.0700000000000003,
+   "high": 1.03,
+   "cohort": 350,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_482",
+   "pair": "ad_101|scope_574",
+   "low": -1.1899999999999995,
+   "high": 4.21,
+   "cohort": 303,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_483",
+   "pair": "ad_67|scope_1312",
+   "low": 1.2400000000000002,
+   "high": 5.1,
+   "cohort": 450,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_484",
+   "pair": "ad_63|scope_957",
+   "low": 1.33,
+   "high": 3.0700000000000003,
+   "cohort": 1350,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_485",
+   "pair": "ad_46|scope_1315",
+   "low": -0.6199999999999992,
+   "high": 6.12,
+   "cohort": 147,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_486",
+   "pair": "ad_165|scope_183",
+   "low": -1.3899999999999997,
+   "high": 2.06,
+   "cohort": 552,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_487",
+   "pair": "ad_05|scope_576",
+   "low": -6.300000000000001,
+   "high": 6.91,
+   "cohort": 81,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_488",
+   "pair": "ad_75|scope_961",
+   "low": -1.7899999999999991,
+   "high": 5.789999999999999,
+   "cohort": 352,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_490",
+   "pair": "ad_75|scope_317",
+   "low": -10.510000000000002,
+   "high": 9.66,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_490",
+   "pair": "ad_76|scope_318",
+   "low": -10.219999999999999,
+   "high": 10.43,
+   "cohort": 46,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_491",
+   "pair": "ad_132|scope_964",
+   "low": -1.6300000000000008,
+   "high": 5.7,
+   "cohort": 196,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_492",
+   "pair": "ad_124|scope_967",
+   "low": 0.5599999999999996,
+   "high": 5.5,
+   "cohort": 276,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_494",
+   "pair": "ad_09|scope_1318",
+   "low": 1.6600000000000001,
+   "high": 4.33,
+   "cohort": 592,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_495",
+   "pair": "ad_131|scope_1433",
+   "low": -2.5199999999999996,
+   "high": 4.54,
+   "cohort": 240,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_495",
+   "pair": "ad_132|scope_1434",
+   "low": -0.4800000000000004,
+   "high": 5.46,
+   "cohort": 288,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_497",
+   "pair": "ad_113|scope_581",
+   "low": -2.2699999999999996,
+   "high": 1.8900000000000006,
+   "cohort": 800,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_498",
+   "pair": "ad_68|scope_583",
+   "low": -5.09,
+   "high": 5.88,
+   "cohort": 74,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_499",
+   "pair": "ad_41|scope_970",
+   "low": 0.009999999999999787,
+   "high": 3.7199999999999998,
+   "cohort": 819,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_500",
+   "pair": "ad_139|scope_1435",
+   "low": 0.5999999999999996,
+   "high": 4.69,
+   "cohort": 765,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_500",
+   "pair": "ad_140|scope_1436",
+   "low": -0.16000000000000014,
+   "high": 5.51,
+   "cohort": 392,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_501",
+   "pair": "ad_164|scope_181",
+   "low": -1.42,
+   "high": 2.85,
+   "cohort": 321,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_502",
+   "pair": "ad_01|scope_1321",
+   "low": -2.26,
+   "high": 6.33,
+   "cohort": 176,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_503",
+   "pair": "ad_186|scope_246",
+   "low": -3.0299999999999994,
+   "high": 3.3499999999999996,
+   "cohort": 384,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_505",
+   "pair": "ad_117|scope_975",
+   "low": -0.46000000000000085,
+   "high": 4.55,
+   "cohort": 435,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_505",
+   "pair": "ad_118|scope_976",
+   "low": 0.35999999999999943,
+   "high": 4.53,
+   "cohort": 604,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_507",
+   "pair": "ad_37|scope_586",
+   "low": -1.75,
+   "high": 1.46,
+   "cohort": 1100,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_510",
+   "pair": "ad_132|scope_590",
+   "low": -2.0299999999999994,
+   "high": 4.76,
+   "cohort": 250,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_512",
+   "pair": "ad_11|scope_980",
+   "low": 0.8200000000000003,
+   "high": 3.36,
+   "cohort": 864,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_512",
+   "pair": "ad_11|scope_981",
+   "low": 1.0599999999999996,
+   "high": 3.6,
+   "cohort": 812,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_514",
+   "pair": "ad_93|scope_983",
+   "low": 0.4800000000000004,
+   "high": 3.8899999999999997,
+   "cohort": 942,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_515",
+   "pair": "ad_72|scope_1437",
+   "low": -1.6300000000000008,
+   "high": 4.57,
+   "cohort": 300,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_515",
+   "pair": "ad_71|scope_1438",
+   "low": -5.220000000000001,
+   "high": 4.72,
+   "cohort": 132,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_516",
+   "pair": "ad_11|scope_1325",
+   "low": 1.2000000000000002,
+   "high": 4.21,
+   "cohort": 510,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_517",
+   "pair": "ad_33|scope_1328",
+   "low": 0.6199999999999992,
+   "high": 6.13,
+   "cohort": 297,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_518",
+   "pair": "ad_127|scope_594",
+   "low": -0.16999999999999993,
+   "high": 4.22,
+   "cohort": 572,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_519",
+   "pair": "ad_24|scope_984",
+   "low": -2.7699999999999996,
+   "high": 4.33,
+   "cohort": 189,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_520",
+   "pair": "ad_13|scope_596",
+   "low": 0.02999999999999936,
+   "high": 3.7800000000000002,
+   "cohort": 798,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_521",
+   "pair": "ad_75|scope_598",
+   "low": -3.6099999999999994,
+   "high": 3.119999999999999,
+   "cohort": 500,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_522",
+   "pair": "ad_93|scope_600",
+   "low": -8.170000000000002,
+   "high": 6.970000000000001,
+   "cohort": 52,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_523",
+   "pair": "ad_85|scope_1439",
+   "low": 0.6699999999999999,
+   "high": 3.21,
+   "cohort": 1757,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_523",
+   "pair": "ad_86|scope_1440",
+   "low": 0.09999999999999964,
+   "high": 3.9000000000000004,
+   "cohort": 770,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_525",
+   "pair": "ad_108|scope_601",
+   "low": 1.0,
+   "high": 2.0,
+   "cohort": 380,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_526",
+   "pair": "ad_97|scope_990",
+   "low": 1.8499999999999996,
+   "high": 5.78,
+   "cohort": 561,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_526",
+   "pair": "ad_98|scope_991",
+   "low": 0.7200000000000006,
+   "high": 5.84,
+   "cohort": 352,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_528",
+   "pair": "ad_174|scope_211",
+   "low": -1.0299999999999994,
+   "high": 2.9400000000000004,
+   "cohort": 791,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_529",
+   "pair": "ad_93|scope_994",
+   "low": 0.6199999999999992,
+   "high": 4.03,
+   "cohort": 920,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_529",
+   "pair": "ad_93|scope_995",
+   "low": 1.4600000000000009,
+   "high": 7.390000000000001,
+   "cohort": 210,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_531",
+   "pair": "ad_177|scope_219",
+   "low": -0.54,
+   "high": 1.46,
+   "cohort": 510,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_532",
+   "pair": "ad_11|scope_1441",
+   "low": 0.33999999999999986,
+   "high": 3.4,
+   "cohort": 624,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_533",
+   "pair": "ad_41|scope_1442",
+   "low": 1.58,
+   "high": 6.38,
+   "cohort": 360,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_533",
+   "pair": "ad_42|scope_1443",
+   "low": 1.0199999999999996,
+   "high": 5.09,
+   "cohort": 585,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_534",
+   "pair": "ad_131|scope_1331",
+   "low": -2.5199999999999996,
+   "high": 4.54,
+   "cohort": 240,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_535",
+   "pair": "ad_63|scope_605",
+   "low": -1.5700000000000003,
+   "high": 4.21,
+   "cohort": 130,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_536",
+   "pair": "ad_204|scope_1333",
+   "low": 0.6200000000000001,
+   "high": 2.0,
+   "cohort": 275,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_537",
+   "pair": "ad_55|scope_996",
+   "low": -2.6099999999999994,
+   "high": 9.59,
+   "cohort": 135,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_537",
+   "pair": "ad_55|scope_997",
+   "low": -2.530000000000001,
+   "high": 6.27,
+   "cohort": 288,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_538",
+   "pair": "ad_23|scope_999",
+   "low": 2.38,
+   "high": 5.83,
+   "cohort": 456,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_539",
+   "pair": "ad_143|scope_127",
+   "low": -1.5399999999999991,
+   "high": 3.08,
+   "cohort": 708,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_541",
+   "pair": "ad_139|scope_250",
+   "low": -3.09,
+   "high": 4.28,
+   "cohort": 276,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_542",
+   "pair": "ad_108|scope_606",
+   "low": 1.06,
+   "high": 2.0,
+   "cohort": 405,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_543",
+   "pair": "ad_85|scope_1003",
+   "low": 0.8100000000000005,
+   "high": 4.1,
+   "cohort": 976,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_544",
+   "pair": "ad_117|scope_1006",
+   "low": -0.08000000000000007,
+   "high": 4.6,
+   "cohort": 486,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_545",
+   "pair": "ad_98|scope_608",
+   "low": -5.52,
+   "high": 6.09,
+   "cohort": 88,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_546",
+   "pair": "ad_29|scope_1008",
+   "low": -3.380000000000001,
+   "high": 4.69,
+   "cohort": 188,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_546",
+   "pair": "ad_29|scope_1009",
+   "low": -0.0,
+   "high": 6.6,
+   "cohort": 204,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_547",
+   "pair": "ad_124|scope_1011",
+   "low": 0.03000000000000025,
+   "high": 4.9,
+   "cohort": 320,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_548",
+   "pair": "ad_113|scope_609",
+   "low": 0.02999999999999936,
+   "high": 4.71,
+   "cohort": 480,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_550",
+   "pair": "ad_145|scope_131",
+   "low": -1.1600000000000001,
+   "high": 2.01,
+   "cohort": 784,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_551",
+   "pair": "ad_136|scope_613",
+   "low": -2.25,
+   "high": 5.08,
+   "cohort": 260,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_552",
+   "pair": "ad_63|scope_1013",
+   "low": 0.7400000000000002,
+   "high": 3.4699999999999998,
+   "cohort": 546,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_552",
+   "pair": "ad_64|scope_1014",
+   "low": 1.8599999999999999,
+   "high": 3.87,
+   "cohort": 742,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_553",
+   "pair": "ad_139|scope_615",
+   "low": -3.6799999999999997,
+   "high": 2.91,
+   "cohort": 375,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_554",
+   "pair": "ad_114|scope_617",
+   "low": 1.4100000000000001,
+   "high": 4.31,
+   "cohort": 1200,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_555",
+   "pair": "ad_64|scope_619",
+   "low": -2.0,
+   "high": 4.45,
+   "cohort": 100,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_556",
+   "pair": "ad_28|scope_1015",
+   "low": -2.130000000000001,
+   "high": 4.72,
+   "cohort": 248,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_556",
+   "pair": "ad_29|scope_1016",
+   "low": -0.8000000000000007,
+   "high": 6.87,
+   "cohort": 153,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_557",
+   "pair": "ad_51|scope_1018",
+   "low": 0.21999999999999975,
+   "high": 4.0600000000000005,
+   "cohort": 558,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_559",
+   "pair": "ad_51|scope_622",
+   "low": -4.619999999999999,
+   "high": 5.55,
+   "cohort": 88,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_561",
+   "pair": "ad_67|scope_187",
+   "low": -1.5099999999999998,
+   "high": 2.4400000000000004,
+   "cohort": 672,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_562",
+   "pair": "ad_54|scope_623",
+   "low": -4.25,
+   "high": 3.6700000000000017,
+   "cohort": 390,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_565",
+   "pair": "ad_184|scope_239",
+   "low": -1.3800000000000008,
+   "high": 3.2800000000000002,
+   "cohort": 570,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_567",
+   "pair": "ad_37|scope_1025",
+   "low": 1.7000000000000002,
+   "high": 4.66,
+   "cohort": 783,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_568",
+   "pair": "ad_09|scope_627",
+   "low": -1.37,
+   "high": 4.84,
+   "cohort": 135,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_569",
+   "pair": "ad_51|scope_1444",
+   "low": 1.4500000000000002,
+   "high": 4.4399999999999995,
+   "cohort": 806,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_570",
+   "pair": "ad_12|scope_1335",
+   "low": 0.2400000000000002,
+   "high": 5.7,
+   "cohort": 322,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_571",
+   "pair": "ad_23|scope_628",
+   "low": -0.5199999999999996,
+   "high": 3.7199999999999998,
+   "cohort": 495,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_572",
+   "pair": "ad_131|scope_1337",
+   "low": -1.4000000000000004,
+   "high": 4.67,
+   "cohort": 306,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_573",
+   "pair": "ad_113|scope_1340",
+   "low": 0.03999999999999915,
+   "high": 4.67,
+   "cohort": 492,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_574",
+   "pair": "ad_33|scope_1027",
+   "low": 0.9199999999999999,
+   "high": 6.45,
+   "cohort": 280,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_575",
+   "pair": "ad_34|scope_1029",
+   "low": -1.7699999999999996,
+   "high": 3.91,
+   "cohort": 376,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_575",
+   "pair": "ad_34|scope_1030",
+   "low": 0.7200000000000006,
+   "high": 3.5300000000000002,
+   "cohort": 1392,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_576",
+   "pair": "ad_61|scope_1032",
+   "low": -0.5399999999999991,
+   "high": 5.3,
+   "cohort": 380,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_577",
+   "pair": "ad_51|scope_630",
+   "low": 0.5099999999999998,
+   "high": 3.21,
+   "cohort": 1200,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_578",
+   "pair": "ad_108|scope_632",
+   "low": 1.0,
+   "high": 2.0,
+   "cohort": 380,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_579",
+   "pair": "ad_210|scope_1342",
+   "low": -1.2200000000000006,
+   "high": 4.3,
+   "cohort": 289,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_580",
+   "pair": "ad_82|scope_634",
+   "low": 0.33000000000000007,
+   "high": 3.4000000000000004,
+   "cohort": 1200,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_581",
+   "pair": "ad_67|scope_1344",
+   "low": 0.6699999999999999,
+   "high": 4.62,
+   "cohort": 480,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_582",
+   "pair": "ad_72|scope_1347",
+   "low": -2.6500000000000004,
+   "high": 5.66,
+   "cohort": 160,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_584",
+   "pair": "ad_42|scope_1033",
+   "low": 1.6899999999999995,
+   "high": 5.33,
+   "cohort": 688,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_584",
+   "pair": "ad_42|scope_1034",
+   "low": 0.08999999999999986,
+   "high": 4.74,
+   "cohort": 483,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_585",
+   "pair": "ad_118|scope_1035",
+   "low": 0.10999999999999943,
+   "high": 5.56,
+   "cohort": 330,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_585",
+   "pair": "ad_118|scope_1036",
+   "low": 0.6400000000000006,
+   "high": 4.36,
+   "cohort": 755,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_586",
+   "pair": "ad_75|scope_638",
+   "low": -1.4699999999999989,
+   "high": 5.52,
+   "cohort": 415,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_587",
+   "pair": "ad_58|scope_1351",
+   "low": -2.4800000000000004,
+   "high": 4.61,
+   "cohort": 288,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_588",
+   "pair": "ad_218|scope_1353",
+   "low": -0.4900000000000002,
+   "high": 5.19,
+   "cohort": 322,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_589",
+   "pair": "ad_50|scope_1037",
+   "low": 1.21,
+   "high": 4.0600000000000005,
+   "cohort": 945,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_590",
+   "pair": "ad_131|scope_640",
+   "low": -4.800000000000001,
+   "high": 3.37,
+   "cohort": 210,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_591",
+   "pair": "ad_124|scope_1039",
+   "low": 0.040000000000000036,
+   "high": 4.15,
+   "cohort": 486,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_591",
+   "pair": "ad_124|scope_1040",
+   "low": 1.6500000000000004,
+   "high": 4.76,
+   "cohort": 704,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_592",
+   "pair": "ad_75|scope_315",
+   "low": -10.510000000000002,
+   "high": 9.66,
+   "cohort": 50,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_592",
+   "pair": "ad_76|scope_316",
+   "low": -10.219999999999999,
+   "high": 10.43,
+   "cohort": 46,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_593",
+   "pair": "ad_139|scope_1041",
+   "low": -1.5299999999999994,
+   "high": 4.35,
+   "cohort": 411,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_596",
+   "pair": "ad_41|scope_162",
+   "low": -1.3399999999999999,
+   "high": 3.38,
+   "cohort": 552,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_597",
+   "pair": "ad_11|scope_642",
+   "low": -2.75,
+   "high": 4.62,
+   "cohort": 113,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_598",
+   "pair": "ad_33|scope_303",
+   "low": -7.16,
+   "high": 7.8100000000000005,
+   "cohort": 47,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_598",
+   "pair": "ad_34|scope_304",
+   "low": -8.23,
+   "high": 7.65,
+   "cohort": 44,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_599",
+   "pair": "ad_58|scope_1358",
+   "low": -0.8200000000000003,
+   "high": 4.76,
+   "cohort": 434,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_600",
+   "pair": "ad_63|scope_1445",
+   "low": 0.75,
+   "high": 3.16,
+   "cohort": 749,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_600",
+   "pair": "ad_64|scope_1446",
+   "low": 0.8399999999999999,
+   "high": 3.31,
+   "cohort": 678,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_601",
+   "pair": "ad_13|scope_1361",
+   "low": 0.4800000000000004,
+   "high": 5.58,
+   "cohort": 368,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_602",
+   "pair": "ad_131|scope_1047",
+   "low": 1.25,
+   "high": 7.33,
+   "cohort": 205,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_603",
+   "pair": "ad_67|scope_1050",
+   "low": 1.0199999999999996,
+   "high": 3.92,
+   "cohort": 935,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_604",
+   "pair": "ad_71|scope_644",
+   "low": -0.7100000000000009,
+   "high": 5.92,
+   "cohort": 225,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_605",
+   "pair": "ad_68|scope_1053",
+   "low": 0.71,
+   "high": 3.9400000000000004,
+   "cohort": 770,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_605",
+   "pair": "ad_68|scope_1054",
+   "low": 0.4400000000000004,
+   "high": 3.4400000000000004,
+   "cohort": 952,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_606",
+   "pair": "ad_50|scope_1364",
+   "low": 0.3899999999999997,
+   "high": 5.4399999999999995,
+   "cohort": 270,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_607",
+   "pair": "ad_37|scope_1367",
+   "low": -0.05000000000000071,
+   "high": 4.4,
+   "cohort": 407,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_608",
+   "pair": "ad_29|scope_1056",
+   "low": 0.33000000000000007,
+   "high": 4.26,
+   "cohort": 696,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_609",
+   "pair": "ad_140|scope_646",
+   "low": -4.73,
+   "high": 6.43,
+   "cohort": 112,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_610",
+   "pair": "ad_123|scope_1369",
+   "low": 0.2400000000000002,
+   "high": 4.8100000000000005,
+   "cohort": 360,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_611",
+   "pair": "ad_135|scope_1058",
+   "low": -5.210000000000001,
+   "high": 5.98,
+   "cohort": 116,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_612",
+   "pair": "ad_197|scope_1371",
+   "low": 0.5800000000000001,
+   "high": 5.63,
+   "cohort": 372,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_613",
+   "pair": "ad_180|scope_225",
+   "low": -1.4600000000000009,
+   "high": 2.3600000000000003,
+   "cohort": 896,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_614",
+   "pair": "ad_21|scope_1373",
+   "low": 0.6699999999999999,
+   "high": 4.62,
+   "cohort": 480,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_617",
+   "pair": "ad_92|scope_1066",
+   "low": 0.2599999999999998,
+   "high": 4.4,
+   "cohort": 621,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_618",
+   "pair": "ad_41|scope_1447",
+   "low": 2.09,
+   "high": 6.13,
+   "cohort": 504,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_618",
+   "pair": "ad_42|scope_1448",
+   "low": 1.6600000000000001,
+   "high": 4.69,
+   "cohort": 1050,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_619",
+   "pair": "ad_82|scope_647",
+   "low": -4.73,
+   "high": 6.3100000000000005,
+   "cohort": 93,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_620",
+   "pair": "ad_64|scope_1068",
+   "low": 1.15,
+   "high": 3.24,
+   "cohort": 920,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_620",
+   "pair": "ad_64|scope_1069",
+   "low": 1.3199999999999998,
+   "high": 4.04,
+   "cohort": 424,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_621",
+   "pair": "ad_85|scope_648",
+   "low": -3.3499999999999996,
+   "high": 6.37,
+   "cohort": 113,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_622",
+   "pair": "ad_97|scope_1070",
+   "low": 1.9100000000000001,
+   "high": 5.39,
+   "cohort": 735,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_624",
+   "pair": "ad_117|scope_1074",
+   "low": 0.5099999999999998,
+   "high": 3.91,
+   "cohort": 945,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_625",
+   "pair": "ad_76|scope_1375",
+   "low": -1.7600000000000016,
+   "high": 7.869999999999999,
+   "cohort": 203,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_626",
+   "pair": "ad_81|scope_649",
+   "low": -0.08999999999999986,
+   "high": 3.6900000000000004,
+   "cohort": 800,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_627",
+   "pair": "ad_203|scope_1377",
+   "low": 0.14000000000000057,
+   "high": 6.45,
+   "cohort": 294,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_628",
+   "pair": "ad_81|scope_1449",
+   "low": 0.8699999999999992,
+   "high": 5.17,
+   "cohort": 525,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_628",
+   "pair": "ad_82|scope_1450",
+   "low": -0.3100000000000005,
+   "high": 3.99,
+   "cohort": 608,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_629",
+   "pair": "ad_76|scope_1078",
+   "low": -1.620000000000001,
+   "high": 6.58,
+   "cohort": 292,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_631",
+   "pair": "ad_97|scope_1451",
+   "low": -1.83,
+   "high": 5.08,
+   "cohort": 234,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_631",
+   "pair": "ad_98|scope_1452",
+   "low": 0.5199999999999996,
+   "high": 5.23,
+   "cohort": 444,
+   "reading": "interval wholly passes"
+  },
+  {
+   "case_id": "case_632",
+   "pair": "ad_168|scope_194",
+   "low": -3.039999999999999,
+   "high": 4.16,
+   "cohort": 420,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_634",
+   "pair": "ad_37|scope_653",
+   "low": -4.84,
+   "high": 5.13,
+   "cohort": 97,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_635",
+   "pair": "ad_139|scope_654",
+   "low": -6.300000000000001,
+   "high": 6.18,
+   "cohort": 95,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_638",
+   "pair": "ad_188|scope_1453",
+   "low": -5.220000000000001,
+   "high": 5.51,
+   "cohort": 107,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_640",
+   "pair": "ad_189|scope_1458",
+   "low": -1.2200000000000006,
+   "high": 2.66,
+   "cohort": 847,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_641",
+   "pair": "ad_190|scope_1460",
+   "low": -0.8800000000000008,
+   "high": 2.83,
+   "cohort": 904,
+   "reading": "interval straddles the limit"
+  },
+  {
+   "case_id": "case_643",
+   "pair": "ad_107|scope_1464",
+   "low": -3.4000000000000004,
+   "high": 1.83,
+   "cohort": 101,
+   "reading": "interval straddles the limit"
+  }
+ ],
+ "small_counts": [
+  {
+   "count": 0,
+   "exact": [
+    0.0,
+    3.688879454113936
+   ],
+   "byar": [
+    0.0,
+    3.668097492455418
+   ],
+   "used": [
+    0.0,
+    3.6889
+   ],
+   "byar_error_pct": 0.5633678713827597,
+   "used_error_pct": 0.0005569682154054962
+  },
+  {
+   "count": 1,
+   "exact": [
+    0.02531780798428984,
+    5.571643390938898
+   ],
+   "byar": [
+    0.013070134430727017,
+    5.563856329435072
+   ],
+   "used": [
+    0.02532,
+    5.5716
+   ],
+   "byar_error_pct": 48.375726528784504,
+   "used_error_pct": 0.008657999584800579
+  },
+  {
+   "count": 2,
+   "exact": [
+    0.24220927854396457,
+    7.224687667723961
+   ],
+   "byar": [
+    0.22461335506424127,
+    7.220981038504965
+   ],
+   "used": [
+    0.24221,
+    7.2247
+   ],
+   "byar_error_pct": 7.264760287260994,
+   "used_error_pct": 0.0002978647390297066
+  },
+  {
+   "count": 3,
+   "exact": [
+    0.6186721228956016,
+    8.767273069742323
+   ],
+   "byar": [
+    0.6029511669515212,
+    8.765485920438959
+   ],
+   "used": [
+    0.61867,
+    8.7673
+   ],
+   "byar_error_pct": 2.5410803820448287,
+   "used_error_pct": 0.0003431374265895123
+  },
+  {
+   "count": 4,
+   "exact": [
+    1.0898653736263246,
+    10.241588675403696
+   ],
+   "byar": [
+    1.07612038957476,
+    10.240882621538747
+   ],
+   "used": [
+    1.08987,
+    10.2416
+   ],
+   "byar_error_pct": 1.2611634780019458,
+   "used_error_pct": 0.00042449038085057907
+  },
+  {
+   "count": 5,
+   "exact": [
+    1.6234863901184207,
+    11.668332079322669
+   ],
+   "byar": [
+    1.6113098613144738,
+    11.668301569939704
+   ],
+   "used": [
+    1.6113098613144738,
+    11.668301569939704
+   ],
+   "byar_error_pct": 0.750023460502101,
+   "used_error_pct": 0.750023460502101
+  },
+  {
+   "count": 6,
+   "exact": [
+    2.2018942534908517,
+    13.059474022518684
+   ],
+   "byar": [
+    2.19094074068368,
+    13.05989526867776
+   ],
+   "used": [
+    2.19094074068368,
+    13.05989526867776
+   ],
+   "byar_error_pct": 0.4974586218119269,
+   "used_error_pct": 0.4974586218119269
+  },
+  {
+   "count": 7,
+   "exact": [
+    2.814363051519865,
+    14.422675361702376
+   ],
+   "byar": [
+    2.8043789005784183,
+    14.423413458288161
+   ],
+   "used": [
+    2.8043789005784183,
+    14.423413458288161
+   ],
+   "byar_error_pct": 0.3547570359145683,
+   "used_error_pct": 0.3547570359145683
+  },
+  {
+   "count": 8,
+   "exact": [
+    3.453832176748496,
+    15.763189220193315
+   ],
+   "byar": [
+    3.4446325636597144,
+    15.764157491981237
+   ],
+   "used": [
+    3.444632563659715,
+    15.764157491981237
+   ],
+   "byar_error_pct": 0.2663595860480515,
+   "used_error_pct": 0.2663595860480386
+  },
+  {
+   "count": 9,
+   "exact": [
+    4.115373097378328,
+    17.084803451419173
+   ],
+   "byar": [
+    4.10682098352216,
+    17.085943460735262
+   ],
+   "used": [
+    4.10682098352216,
+    17.085943460735262
+   ],
+   "byar_error_pct": 0.20780895568413985,
+   "used_error_pct": 0.20780895568413985
+  },
+  {
+   "count": 10,
+   "exact": [
+    4.795388696132424,
+    18.390356042017775
+   ],
+   "byar": [
+    4.787380215533601,
+    18.39162687405052
+   ],
+   "used": [
+    4.787380215533601,
+    18.39162687405052
+   ],
+   "byar_error_pct": 0.1670037843914782,
+   "used_error_pct": 0.1670037843914782
+  },
+  {
+   "count": 11,
+   "exact": [
+    5.491160367236844,
+    19.682038513301954
+   ],
+   "byar": [
+    5.483615098990785,
+    19.683410639413825
+   ],
+   "used": [
+    5.483615098990785,
+    19.683410639413825
+   ],
+   "byar_error_pct": 0.13740753759585214,
+   "used_error_pct": 0.13740753759585214
+  },
+  {
+   "count": 12,
+   "exact": [
+    6.2005751087222025,
+    20.961585048176953
+   ],
+   "byar": [
+    6.193429567871647,
+    20.96303662010955
+   ],
+   "used": [
+    6.193429567871648,
+    20.96303662010955
+   ],
+   "byar_error_pct": 0.11523996928130731,
+   "used_error_pct": 0.115239969281293
+  },
+  {
+   "count": 13,
+   "exact": [
+    6.921952491003802,
+    22.230395918158873
+   ],
+   "byar": [
+    6.915155693264528,
+    22.23191043125238
+   ],
+   "used": [
+    6.915155693264528,
+    22.23191043125238
+   ],
+   "byar_error_pct": 0.09819191547627289,
+   "used_error_pct": 0.09819191547627289
+  },
+  {
+   "count": 14,
+   "exact": [
+    7.653930276300618,
+    23.489621121835572
+   ],
+   "byar": [
+    7.647440650744202,
+    23.491185887422752
+   ],
+   "used": [
+    7.647440650744201,
+    23.491185887422752
+   ],
+   "byar_error_pct": 0.08478814572573272,
+   "used_error_pct": 0.08478814572574433
+  },
+  {
+   "count": 15,
+   "exact": [
+    8.395386132783285,
+    24.740218871485848
+   ],
+   "byar": [
+    8.389169326721431,
+    24.74182398731139
+   ],
+   "used": [
+    8.389169326721431,
+    24.74182398731139
+   ],
+   "byar_error_pct": 0.07405026955910722,
+   "used_error_pct": 0.07405026955910722
+  }
+ ]
+}

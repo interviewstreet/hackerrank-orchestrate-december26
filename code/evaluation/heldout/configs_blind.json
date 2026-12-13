@@ -1,0 +1,30 @@
+{
+ "deterministic": {
+  "binding_stopped": 720,
+  "binding_trials": 720,
+  "completed_money_differs": 0,
+  "context_stopped": 120,
+  "context_trials": 480,
+  "right": 1080,
+  "stopped_but_paid": 0,
+  "trials": 1200
+ },
+ "model_only": {
+  "binding_stopped": 720,
+  "binding_trials": 720,
+  "context_stopped": 0,
+  "context_trials": 480,
+  "right": 1200,
+  "trials": 1200
+ },
+ "combined": {
+  "binding_stopped": 720,
+  "binding_trials": 720,
+  "completed_money_differs": 0,
+  "context_stopped": 8,
+  "context_trials": 480,
+  "right": 1192,
+  "stopped_but_paid": 0,
+  "trials": 1200
+ }
+}

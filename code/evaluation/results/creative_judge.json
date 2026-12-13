@@ -1,0 +1,256 @@
+{
+ "submitted": {
+  "recommendations": 141,
+  "addresses_pct": 82.3,
+  "concrete_pct": 51.8,
+  "doubted": [
+   {
+    "ad": "ad_01",
+    "change": "Surface the eligible dresser model check before people request a free kit.",
+    "addresses": 0.3408378328572423,
+    "concrete": 0.2638216856810929
+   },
+   {
+    "ad": "ad_47",
+    "change": "Change the caption to address infrastructure architects and engineering leaders in the Northeast and West Coast of the US evaluating enterprise AI capacity.",
+    "addresses": 0.320453967428976,
+    "concrete": 0.06766552361224412
+   },
+   {
+    "ad": "ad_200",
+    "change": "Change the caption to match the training-story slot requirement.",
+    "addresses": 0.49551965190135777,
+    "concrete": 0.054679421084957755
+   },
+   {
+    "ad": "ad_97",
+    "change": "Add the opening line \"Check the PUMA app for products you can order during the drop.\"",
+    "addresses": 0.04293756158762661,
+    "concrete": 0.6239144025850484
+   },
+   {
+    "ad": "ad_92",
+    "change": "Add an explicit size cue earlier in the caption to help buyers choose the correct fit.",
+    "addresses": 0.32784548051784307,
+    "concrete": 0.11162620189992328
+   },
+   {
+    "ad": "ad_114",
+    "change": "Move the workflow check to appear at the beginning of the video.",
+    "addresses": 0.30696976449276175,
+    "concrete": 0.2739092946890114
+   },
+   {
+    "ad": "ad_136",
+    "change": "Show a passing test result before the demo preview in the video.",
+    "addresses": 0.34812227654582717,
+    "concrete": 0.37137418351306944
+   },
+   {
+    "ad": "ad_132",
+    "change": "Add the draft-to-publish step before the high-level benefit.",
+    "addresses": 0.27049406277872995,
+    "concrete": 0.24397226298223404
+   },
+   {
+    "ad": "ad_50",
+    "change": "Update the caption to include checking delivery in Northeast before ordering.",
+    "addresses": 0.2538153370600812,
+    "concrete": 0.18146816366603238
+   },
+   {
+    "ad": "ad_136",
+    "change": "Change the caption to focus on getting developers in the US Northeast and on the West Coast to review their first tested Cursor agent change.",
+    "addresses": 0.31973521344502864,
+    "concrete": 0.12103821486975655
+   },
+   {
+    "ad": "ad_152",
+    "change": "Change the button text to Shop Now to Learn More.",
+    "addresses": 0.33772537577328504,
+    "concrete": 0.30806827783636725
+   },
+   {
+    "ad": "ad_117",
+    "change": "Add the opening line \"See how the clip sits around your ear before choosing a pair.\"",
+    "addresses": 0.26077759874305206,
+    "concrete": 0.8039564129881721
+   },
+   {
+    "ad": "ad_213",
+    "change": "Change the headline text to the model-check education slot's written anchoring safety headline.",
+    "addresses": 0.3904160718481318,
+    "concrete": 0.15996550673761104
+   },
+   {
+    "ad": "ad_71",
+    "change": "Change the caption to show the correct parlour name first to reduce location errors.",
+    "addresses": 0.13753848653288941,
+    "concrete": 0.07634908949489994
+   },
+   {
+    "ad": "ad_114",
+    "change": "Introduce the workflow check earlier in the video to address the draft creative question.",
+    "addresses": 0.19478491694804578,
+    "concrete": 0.15607914825390412
+   },
+   {
+    "ad": "ad_207",
+    "change": "Change the button text to \"Open the starter exercise\".",
+    "addresses": 0.4796199136485317,
+    "concrete": 0.4493155151331121
+   },
+   {
+    "ad": "ad_193",
+    "change": "Change the final caption text to \"Order ahead and join rewards\".",
+    "addresses": 0.3942911334966382,
+    "concrete": 0.7617804788036223
+   },
+   {
+    "ad": "ad_123",
+    "change": "Change the caption to state: Check availability for the Coastal Collection open earbuds first.",
+    "addresses": 0.13197382034080107,
+    "concrete": 0.4928124686435966
+   },
+   {
+    "ad": "ad_21",
+    "change": "Put the poster instructions earlier in the booth cut.",
+    "addresses": 0.31539557784152367,
+    "concrete": 0.16526434571763624
+   },
+   {
+    "ad": "ad_163",
+    "change": "Change the button label to Schedule a test post to Learn More.",
+    "addresses": 0.2530700994881191,
+    "concrete": 0.5289187624204538
+   },
+   {
+    "ad": "ad_86",
+    "change": "State PIN-code eligibility explicitly in the caption to address the draft creative question.",
+    "addresses": 0.4523886287796684,
+    "concrete": 0.13230800717495286
+   },
+   {
+    "ad": "ad_12",
+    "change": "Change the caption to include the pickup-time promise and conform to the caption-only placement requirement.",
+    "addresses": 0.31533866096095103,
+    "concrete": 0.12364968766667837
+   },
+   {
+    "ad": "ad_218",
+    "change": "Update the caption to state 'Check available sizes for the Nike Air Monarch IV before ordering.'",
+    "addresses": 0.20463669512348182,
+    "concrete": 0.8734783212491194
+   },
+   {
+    "ad": "ad_64",
+    "change": "Change the caption to explain the first session more plainly.",
+    "addresses": 0.342944310484336,
+    "concrete": 0.03548902132654531
+   },
+   {
+    "ad": "ad_82",
+    "change": "Move the ZIP availability check to appear before the basket example in the video.",
+    "addresses": 0.22626093616439624,
+    "concrete": 0.2933459832102995
+   }
+  ]
+ },
+ "improved": {
+  "recommendations": 136,
+  "addresses_pct": 89.0,
+  "concrete_pct": 83.8,
+  "doubted": [
+   {
+    "ad": "ad_97",
+    "change": "Add the opening line \"Check the PUMA app for products you can order during the drop.\"",
+    "addresses": 0.04293756158762661,
+    "concrete": 0.6239144025850484
+   },
+   {
+    "ad": "ad_92",
+    "change": "Change the caption to 'See available sizes for the Nike Air Monarch IV, a trainer for days on and off the field.'",
+    "addresses": 0.3404242540554268,
+    "concrete": 0.5293511684031864
+   },
+   {
+    "ad": "ad_114",
+    "change": "Move the workflow check to appear at the beginning of the video.",
+    "addresses": 0.30696976449276175,
+    "concrete": 0.2739092946890114
+   },
+   {
+    "ad": "ad_136",
+    "change": "Show a passing test result before the demo preview in the video.",
+    "addresses": 0.34812227654582717,
+    "concrete": 0.37137418351306944
+   },
+   {
+    "ad": "ad_63",
+    "change": "Change the caption to 'Open the DraftKings fantasy app to explore the Battle Royale format.'",
+    "addresses": 0.43900970354255775,
+    "concrete": 0.9275694204311195
+   },
+   {
+    "ad": "ad_107",
+    "change": "Change the on-screen text to read 'Test your payment link in sandbox mode.'",
+    "addresses": 0.3106529473782261,
+    "concrete": 0.6281532837953491
+   },
+   {
+    "ad": "ad_117",
+    "change": "Add the opening line \"See how the clip sits around your ear before choosing a pair.\"",
+    "addresses": 0.26077759874305206,
+    "concrete": 0.8039564129881721
+   },
+   {
+    "ad": "ad_71",
+    "change": "Change the caption to 'Visit the Amul Scooping Parlour in Panchvati, Nashik and pick a flavour at the counter.'",
+    "addresses": 0.29832182890099995,
+    "concrete": 0.7353673342741589
+   },
+   {
+    "ad": "ad_114",
+    "change": "Introduce the workflow check earlier in the video to address the draft creative question.",
+    "addresses": 0.19478491694804578,
+    "concrete": 0.15607914825390412
+   },
+   {
+    "ad": "ad_207",
+    "change": "Change the button text to \"Open the starter exercise\".",
+    "addresses": 0.4796199136485317,
+    "concrete": 0.4493155151331121
+   },
+   {
+    "ad": "ad_193",
+    "change": "Change the final caption text to \"Order ahead and join rewards\".",
+    "addresses": 0.3942911334966382,
+    "concrete": 0.7617804788036223
+   },
+   {
+    "ad": "ad_209",
+    "change": "Show the Salted Caramel Creme wrapper in the opening second.",
+    "addresses": 0.4960109820485434,
+    "concrete": 0.6543154789403287
+   },
+   {
+    "ad": "ad_123",
+    "change": "Change the caption to state: Check availability for the Coastal Collection open earbuds first.",
+    "addresses": 0.13197382034080107,
+    "concrete": 0.4928124686435966
+   },
+   {
+    "ad": "ad_21",
+    "change": "Put the poster instructions earlier in the booth cut.",
+    "addresses": 0.31539557784152367,
+    "concrete": 0.16526434571763624
+   },
+   {
+    "ad": "ad_82",
+    "change": "Move the ZIP availability check to appear before the basket example in the video.",
+    "addresses": 0.22626093616439624,
+    "concrete": 0.2933459832102995
+   }
+  ]
+ }
+}

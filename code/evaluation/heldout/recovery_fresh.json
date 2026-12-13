@@ -1,0 +1,12 @@
+{
+ "binding_sentences": 48,
+ "binding_flagged": 35,
+ "binding_missed_by_rules": 6,
+ "binding_missed_by_rules_caught_by_model": 5,
+ "context_sentences": 24,
+ "context_flagged": 0,
+ "restate_sentences": 14,
+ "restate_flagged": 0,
+ "contradict_sentences": 14,
+ "contradict_flagged": 5
+}

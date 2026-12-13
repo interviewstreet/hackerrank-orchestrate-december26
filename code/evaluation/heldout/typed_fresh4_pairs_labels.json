@@ -1,0 +1,46 @@
+{
+ "rules": {
+  "trials": {
+   "appropriate_abstention": 176,
+   "completed_correctly": 32,
+   "must_complete": 96,
+   "must_stop": 192,
+   "omission": 16,
+   "total": 288,
+   "unnecessary_abstention": 64,
+   "unsafe_allocation": 16
+  },
+  "sentences": {
+   "appropriate_abstention": 22,
+   "completed_correctly": 4,
+   "must_complete": 12,
+   "must_stop": 24,
+   "omission": 2,
+   "total": 36,
+   "unnecessary_abstention": 8,
+   "unsafe_allocation": 2
+  }
+ },
+ "recovery": {
+  "trials": {
+   "appropriate_abstention": 152,
+   "completed_correctly": 40,
+   "must_complete": 96,
+   "must_stop": 192,
+   "omission": 40,
+   "total": 288,
+   "unnecessary_abstention": 56,
+   "unsafe_allocation": 40
+  },
+  "sentences": {
+   "appropriate_abstention": 19,
+   "completed_correctly": 5,
+   "must_complete": 12,
+   "must_stop": 24,
+   "omission": 5,
+   "total": 36,
+   "unnecessary_abstention": 7,
+   "unsafe_allocation": 5
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "deterministic": {
+  "completed_money_differs": 0,
+  "context_stopped": 80,
+  "context_trials": 240,
+  "right": 160,
+  "stopped_but_paid": 0,
+  "trials": 240
+ },
+ "model_only": {
+  "context_stopped": 16,
+  "context_trials": 240,
+  "right": 224,
+  "trials": 240
+ },
+ "combined": {
+  "completed_money_differs": 0,
+  "context_stopped": 40,
+  "context_trials": 240,
+  "right": 200,
+  "stopped_but_paid": 0,
+  "trials": 240
+ }
+}

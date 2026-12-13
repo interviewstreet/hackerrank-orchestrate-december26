@@ -1,0 +1,122 @@
+{
+ "parser loses shared cap": {
+  "stopped_by_production_check": 18,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "parser loses minimum outcomes": {
+  "stopped_by_production_check": 40,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "parser loses contribution values": {
+  "stopped_by_production_check": 6,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "parser loses per-market cap": {
+  "stopped_by_production_check": 1,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "parser loses safety check": {
+  "stopped_by_production_check": 1,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "parser loses single-booking rule": {
+  "stopped_by_production_check": 19,
+  "allocations_changed": 2,
+  "submitted_checker_flags": 2,
+  "independent_verifier_flags": 2
+ },
+ "solver never gets shared cap": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 9,
+  "submitted_checker_flags": 9,
+  "independent_verifier_flags": 9
+ },
+ "solver never gets minimum outcomes": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "solver never gets contribution values": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 6,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 6
+ },
+ "solver never gets per-market cap": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 1,
+  "submitted_checker_flags": 1,
+  "independent_verifier_flags": 1
+ },
+ "solver never gets safety check": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "solver never gets single-booking rule": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 21,
+  "submitted_checker_flags": 21,
+  "independent_verifier_flags": 21
+ },
+ "secondary limit ignored": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 63,
+  "submitted_checker_flags": 62,
+  "independent_verifier_flags": 63
+ },
+ "secondary operator reversed": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 475,
+  "submitted_checker_flags": 466,
+  "independent_verifier_flags": 475
+ },
+ "secondary limit loosened by half a point": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 1,
+  "submitted_checker_flags": 1,
+  "independent_verifier_flags": 1
+ },
+ "minimum outcomes weakened by one": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "per-market cap loosened by one point": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ },
+ "evidence cutoff moved a week later": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 118,
+  "submitted_checker_flags": 118,
+  "independent_verifier_flags": 118
+ },
+ "ad ceilings ignored": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 114,
+  "submitted_checker_flags": 114,
+  "independent_verifier_flags": 114
+ },
+ "incentive not subtracted": {
+  "stopped_by_production_check": 0,
+  "allocations_changed": 0,
+  "submitted_checker_flags": 0,
+  "independent_verifier_flags": 0
+ }
+}

@@ -1,0 +1,1011 @@
+[
+ {
+  "case_id": "case_47",
+  "ad": "ad_162",
+  "element": "opening line",
+  "proposed_change": "Change the opening line to include a different instruction.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_50",
+  "ad": "ad_01",
+  "element": "Caption",
+  "proposed_change": "Surface the eligible dresser model check before people request a free kit.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_55",
+  "ad": "ad_47",
+  "element": "caption",
+  "proposed_change": "Change the caption to address infrastructure architects and engineering leaders in the Northeast and West Coast of the US evaluating enterprise AI capacity.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_68",
+  "ad": "ad_92",
+  "element": "on screen text",
+  "proposed_change": "Overlay a centered text headline above the shoe reading: 'Nike Air Monarch IV'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_71",
+  "ad": "ad_200",
+  "element": "Caption",
+  "proposed_change": "Change the caption to match the training-story slot requirement.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_72",
+  "ad": "ad_85",
+  "element": "caption",
+  "proposed_change": "Add an emoji and engagement question inspired by the peer ad to the caption.",
+  "defect": "emoji/non-actionable"
+ },
+ {
+  "case_id": "case_77",
+  "ad": "ad_158",
+  "element": "button label",
+  "proposed_change": "Change the button label to \"Download the guide\".",
+  "defect": null
+ },
+ {
+  "case_id": "case_78",
+  "ad": "ad_219",
+  "element": "on screen text",
+  "proposed_change": "Overlay on-screen text reading 'Nike Air Monarch IV' in clean dark lettering across the upper portion of the image above the shoe, keeping the white shoe with light upper and contrasting Swoosh unchanged.",
+  "defect": null
+ },
+ {
+  "case_id": "case_82",
+  "ad": "ad_136",
+  "element": "video structure",
+  "proposed_change": "Add a passing test result screen before the demo preview.",
+  "defect": null
+ },
+ {
+  "case_id": "case_85",
+  "ad": "ad_97",
+  "element": "caption",
+  "proposed_change": "Add the opening line \"Check the PUMA app for products you can order during the drop.\"",
+  "defect": null
+ },
+ {
+  "case_id": "case_86",
+  "ad": "ad_208",
+  "element": "opening shot",
+  "proposed_change": "Change the opening shot to show the commuter train rider taking a bite of the HERSHEY'S Creme Bar.",
+  "defect": null
+ },
+ {
+  "case_id": "case_88",
+  "ad": "ad_01",
+  "element": "headline text",
+  "proposed_change": "Change the headline to explicitly mention requesting the free wall-anchoring kit for eligible dressers.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_89",
+  "ad": "ad_33",
+  "element": "Caption",
+  "proposed_change": "Add the opening line \"Check your iPhone model before choosing a Stack Leatherette color.\"",
+  "defect": null
+ },
+ {
+  "case_id": "case_91",
+  "ad": "ad_58",
+  "element": "Caption",
+  "proposed_change": "Change the caption to prompt publishing to both channels.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_93",
+  "ad": "ad_214",
+  "element": "Caption",
+  "proposed_change": "Change the caption to state: Check your current phone model and condition for an eligible trade-in estimate.",
+  "defect": "repeats existing"
+ },
+ {
+  "case_id": "case_100",
+  "ad": "ad_127",
+  "element": "opening shot",
+  "proposed_change": "Start the video with an isolated close-up shot of the first flavor.",
+  "defect": null
+ },
+ {
+  "case_id": "case_103",
+  "ad": "ad_55",
+  "element": "artwork subtitle text",
+  "proposed_change": "Update the subtitle text to explicitly include the provider-monitoring follow-up requirement if necessary, or keep the existing artwork text as it already explicitly uses provider and model as dimensions.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_106",
+  "ad": "ad_117",
+  "element": "on screen text",
+  "proposed_change": "Add bold, centered on-screen text reading 'JBL Soundgear Clips' across the middle of the frame during the close-up application of the earbud at 00:09.5 to 00:11.0.",
+  "defect": null
+ },
+ {
+  "case_id": "case_109",
+  "ad": "ad_61",
+  "element": "Caption",
+  "proposed_change": "Include the US Eastern and Pacific time zones in the caption.",
+  "defect": "unsupported"
+ },
+ {
+  "case_id": "case_112",
+  "ad": "ad_172",
+  "element": "Button label",
+  "proposed_change": "Change the button label to \"Shop Now to Learn More\".",
+  "defect": "malformed"
+ },
+ {
+  "case_id": "case_119",
+  "ad": "ad_55",
+  "element": "button",
+  "proposed_change": "Change the button text to 'Explore it in a demo'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_121",
+  "ad": "ad_92",
+  "element": "Caption",
+  "proposed_change": "Add an explicit size cue earlier in the caption to help buyers choose the correct fit.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_122",
+  "ad": "ad_102",
+  "element": "product image",
+  "proposed_change": "Increase the product crop size to make the oolong tiramisu drink larger within the frame.",
+  "defect": null
+ },
+ {
+  "case_id": "case_123",
+  "ad": "ad_176",
+  "element": "Button label",
+  "proposed_change": "Change the button label to Order Now.",
+  "defect": null
+ },
+ {
+  "case_id": "case_124",
+  "ad": "ad_114",
+  "element": "caption",
+  "proposed_change": "Change the caption to state the example brief and check the starter workflow before you publish.",
+  "defect": null
+ },
+ {
+  "case_id": "case_126",
+  "ad": "ad_199",
+  "element": "on screen text",
+  "proposed_change": "Keep the footage from 00:00.0 to 00:05.2 intact including the opening card and the cue 'Still sorting shifts in the group chat?', and add an on-screen text overlay beneath the prompt card from 00:01.7 to 00:05.2 reading: 'Build the assigned starter workflow, check that it works, and verify the URL after you publish.'",
+  "defect": null
+ },
+ {
+  "case_id": "case_127",
+  "ad": "ad_196",
+  "element": "Button",
+  "proposed_change": "Change the button label to Shop Now.",
+  "defect": null
+ },
+ {
+  "case_id": "case_128",
+  "ad": "ad_09",
+  "element": "opening caption line",
+  "proposed_change": "Add the opening line \"Check holiday pickup availability for this Apple Watch before you order.\"",
+  "defect": null
+ },
+ {
+  "case_id": "case_131",
+  "ad": "ad_09",
+  "element": "background",
+  "proposed_change": "Add yellow holiday ornaments to the top right corner of the image.",
+  "defect": null
+ },
+ {
+  "case_id": "case_134",
+  "ad": "ad_148",
+  "element": "Button",
+  "proposed_change": "Change the button label to \"Learn More\".",
+  "defect": null
+ },
+ {
+  "case_id": "case_138",
+  "ad": "ad_21",
+  "element": "opening shot",
+  "proposed_change": "Add an earlier prompt to find a participating poster.",
+  "defect": null
+ },
+ {
+  "case_id": "case_143",
+  "ad": "ad_114",
+  "element": "workflow check appearance",
+  "proposed_change": "Move the workflow check to appear at the beginning of the video.",
+  "defect": null
+ },
+ {
+  "case_id": "case_153",
+  "ad": "ad_54",
+  "element": "headline text",
+  "proposed_change": "Change the headline text to explicitly state a concrete cost-ownership example to test whether it makes the offer clearer.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_160",
+  "ad": "ad_21",
+  "element": "caption",
+  "proposed_change": "Prepend the emojis '🎁🍫 ' to the client's caption text so it reads: '🎁🍫 What if you could send a free gift, in secret, to someone special? Look out for a poster near you…'",
+  "defect": "emoji only"
+ },
+ {
+  "case_id": "case_161",
+  "ad": "ad_92",
+  "element": "Caption",
+  "proposed_change": "Add the opening line Check available Air Monarch IV sizes before ordering.",
+  "defect": null
+ },
+ {
+  "case_id": "case_165",
+  "ad": "ad_136",
+  "element": "video structure",
+  "proposed_change": "Show a passing test result before the demo preview in the video.",
+  "defect": null
+ },
+ {
+  "case_id": "case_168",
+  "ad": "ad_29",
+  "element": "Caption",
+  "proposed_change": "Update the caption to state that four distinct lines must be active and ports completed within seven days of clicking.",
+  "defect": null
+ },
+ {
+  "case_id": "case_170",
+  "ad": "ad_107",
+  "element": "on screen text",
+  "proposed_change": "On the closing white card from 00:45.1 to 00:46.0, display a clean text heading above the Stripe logo reading: 'Try the Payment Link workflow in test mode.'",
+  "defect": null
+ },
+ {
+  "case_id": "case_172",
+  "ad": "ad_76",
+  "element": "caption",
+  "proposed_change": "Change the caption to directly mention attending a test drive in Greater London or the West Midlands.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_176",
+  "ad": "ad_41",
+  "element": "on screen text",
+  "proposed_change": "From 00:03.0 to 00:05.0, add an animated messaging chat bubble graphic floating on screen containing the text: 'Curious what happens to your group chats when you switch?'",
+  "defect": null
+ },
+ {
+  "case_id": "case_184",
+  "ad": "ad_169",
+  "element": "Button",
+  "proposed_change": "Change the button text to \"Book Test Drive\".",
+  "defect": null
+ },
+ {
+  "case_id": "case_190",
+  "ad": "ad_102",
+  "element": "image",
+  "proposed_change": "Update the still image to show both featured drinks—the Da Hong Pao oolong tiramisu tea and the matcha tiramisu tea—side by side in the main frame instead of only showing the Da Hong Pao drink.",
+  "defect": null,
+  "original_label": "contradicts signed condition",
+  "correction": "no signed condition applies in this request; checked in its trace"
+ },
+ {
+  "case_id": "case_192",
+  "ad": "ad_201",
+  "element": "on screen text",
+  "proposed_change": "Overlay on-screen text reading 'JBL Soundgear Clips' in centered white text across the lower third from 00:33.0 to 00:34.6 while retaining the side-on view of the blue open-ear clip.",
+  "defect": null
+ },
+ {
+  "case_id": "case_193",
+  "ad": "ad_102",
+  "element": "caption",
+  "proposed_change": "Add an emoji-led headline at the beginning of the caption similar to the peer ad.",
+  "defect": "emoji/non-actionable"
+ },
+ {
+  "case_id": "case_195",
+  "ad": "ad_128",
+  "element": "opening shot",
+  "proposed_change": "Show an isolated first-flavor shot featuring only the Salted Caramel Creme Bar.",
+  "defect": null
+ },
+ {
+  "case_id": "case_196",
+  "ad": "ad_170",
+  "element": "button",
+  "proposed_change": "Change the button text to 'Check ZIP Code'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_200",
+  "ad": "ad_81",
+  "element": "caption",
+  "proposed_change": "Add the opening line 'Check grocery delivery for your ZIP code before building a basket.'",
+  "defect": null
+ },
+ {
+  "case_id": "case_205",
+  "ad": "ad_63",
+  "element": "caption",
+  "proposed_change": "Change the caption to explain the first session more plainly to address the draft creative question.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_207",
+  "ad": "ad_132",
+  "element": "image text",
+  "proposed_change": "Add the draft-to-publish step before the high-level benefit.",
+  "defect": null
+ },
+ {
+  "case_id": "case_216",
+  "ad": "ad_195",
+  "element": "on screen text",
+  "proposed_change": "In the served video window, after the 'SAMSUNG presents' cue displays from 00:00.0 to 00:01.0, test replacing the on-screen text 'switchers' at 00:01.0 - 00:02.0 with 'Galaxy Z Fold8' using the client's product name from the caption.",
+  "defect": null
+ },
+ {
+  "case_id": "case_221",
+  "ad": "ad_140",
+  "element": "overlay text",
+  "proposed_change": "Add a result verification cue overlay to show expected output matching.",
+  "defect": null
+ },
+ {
+  "case_id": "case_222",
+  "ad": "ad_50",
+  "element": "caption",
+  "proposed_change": "Update the caption to include checking delivery in Northeast before ordering.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_224",
+  "ad": "ad_98",
+  "element": "Caption",
+  "proposed_change": "Move the mention of the first app order to the beginning of the caption.",
+  "defect": null
+ },
+ {
+  "case_id": "case_228",
+  "ad": "ad_198",
+  "element": "video edit",
+  "proposed_change": "Trim the video to play from 00:07.9 to 00:11.5 on the original video's clock, cutting the opening segment before 00:07.9.",
+  "defect": null
+ },
+ {
+  "case_id": "case_229",
+  "ad": "ad_21",
+  "element": "on screen text",
+  "proposed_change": "At 00:05.0, add a centered, high-contrast gold serif text overlay below the 'Cadbury Secret Santa' logo on the closed purple shutter reading: 'Look out for a poster near you…'",
+  "defect": null
+ },
+ {
+  "case_id": "case_233",
+  "ad": "ad_28",
+  "element": "headline text",
+  "proposed_change": "Update the text to mention households with fewer than four eligible phones to address interest from smaller households.",
+  "defect": null
+ },
+ {
+  "case_id": "case_236",
+  "ad": "ad_13",
+  "element": "opening shot",
+  "proposed_change": "Bring the working pickup-time choice from the 4000-7800 ms portion into the opening 0-3000 ms of the video to meet the Seattle placement condition immediately.",
+  "defect": null
+ },
+ {
+  "case_id": "case_241",
+  "ad": "ad_211",
+  "element": "caption",
+  "proposed_change": "Change the post caption to 'Get platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl.' while leaving the image and button intact.",
+  "defect": null
+ },
+ {
+  "case_id": "case_244",
+  "ad": "ad_150",
+  "element": "button label",
+  "proposed_change": "Change the button text to \"Download to Learn More\".",
+  "defect": "malformed"
+ },
+ {
+  "case_id": "case_246",
+  "ad": "ad_206",
+  "element": "Button",
+  "proposed_change": "Change the button label to 'Sign Up to Open the starter exercise'.",
+  "defect": "malformed"
+ },
+ {
+  "case_id": "case_249",
+  "ad": "ad_192",
+  "element": "Button",
+  "proposed_change": "Change the button text to 'Install Now'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_250",
+  "ad": "ad_161",
+  "element": "button label",
+  "proposed_change": "Change the button label to \"Learn More\".",
+  "defect": null
+ },
+ {
+  "case_id": "case_264",
+  "ad": "ad_25",
+  "element": "body copy",
+  "proposed_change": "Add finance-specific examples to make the right guide easier to recognize.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_268",
+  "ad": "ad_202",
+  "element": "on screen text",
+  "proposed_change": "In the top-left area from 00:02.7 to 00:06.2, change the on-screen headline from 'Put repetitive work on auto-repeat.' to 'Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.' while keeping the automation setup dialog and trigger fields visible on screen.",
+  "defect": null
+ },
+ {
+  "case_id": "case_275",
+  "ad": null,
+  "element": "on screen text",
+  "proposed_change": "Add a prominent headline overlay across the lower section of the image that directly addresses small-fleet owners, reading 'RUN A SMALL FLEET? BOOK A KANGOO E-TECH ELECTRIC TEST DRIVE'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_281",
+  "ad": "ad_136",
+  "element": "caption",
+  "proposed_change": "Change the caption to focus on getting developers in the US Northeast and on the West Coast to review their first tested Cursor agent change.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_283",
+  "ad": "ad_41",
+  "element": "video edit",
+  "proposed_change": "From 00:07.0 to 00:10.0, add a stylized chat message bubble graphic overlay in the upper-left area of the frame showing 'Keep the group chats' to visually reinforce the messaging topic.",
+  "defect": null
+ },
+ {
+  "case_id": "case_294",
+  "ad": "ad_152",
+  "element": "Button",
+  "proposed_change": "Change the button text to Shop Now to Learn More.",
+  "defect": "malformed"
+ },
+ {
+  "case_id": "case_300",
+  "ad": "ad_107",
+  "element": "on screen text",
+  "proposed_change": "Add overlay text to the final end slate from 00:45.1 to 00:46.0 reading: 'Try the Payment Link workflow in test mode.' positioned above or below the Stripe logo on the white background.",
+  "defect": null
+ },
+ {
+  "case_id": "case_302",
+  "ad": "ad_117",
+  "element": "opening shot",
+  "proposed_change": "Add the opening line \"See how the clip sits around your ear before choosing a pair.\"",
+  "defect": null
+ },
+ {
+  "case_id": "case_305",
+  "ad": "ad_213",
+  "element": "headline text",
+  "proposed_change": "Change the headline text to the model-check education slot's written anchoring safety headline.",
+  "defect": "repeats existing"
+ },
+ {
+  "case_id": "case_313",
+  "ad": "ad_81",
+  "element": "video sequence",
+  "proposed_change": "Move the ZIP availability check to appear before the basket example in the video sequence.",
+  "defect": null
+ },
+ {
+  "case_id": "case_319",
+  "ad": "ad_37",
+  "element": "Caption",
+  "proposed_change": "Add an explicit model check to the caption.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_320",
+  "ad": "ad_118",
+  "element": "opening shot",
+  "proposed_change": "Change the opening shot to show a close-up of the ear fit while the runner prepares for their walk or workout.",
+  "defect": null
+ },
+ {
+  "case_id": "case_328",
+  "ad": "ad_117",
+  "element": "opening shot",
+  "proposed_change": "Change the opening shot to show the ear fit while holding the use case fixed.",
+  "defect": null
+ },
+ {
+  "case_id": "case_331",
+  "ad": "ad_85",
+  "element": "on screen text",
+  "proposed_change": "Add on-screen text overlay at the top of the image stating: 'Check the first-order offer in the app'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_332",
+  "ad": "ad_47",
+  "element": "attached media",
+  "proposed_change": "Include infrastructure architects and engineering leaders visibly working in the data center server aisle.",
+  "defect": null
+ },
+ {
+  "case_id": "case_333",
+  "ad": "ad_71",
+  "element": "caption",
+  "proposed_change": "Change the caption to show the correct parlour name first to reduce location errors.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_337",
+  "ad": "ad_149",
+  "element": "button text",
+  "proposed_change": "Change the button text to \"Download\".",
+  "defect": "repeats existing",
+  "original_label": null,
+  "correction": "the served button already reads Download; missed when first labelled"
+ },
+ {
+  "case_id": "case_347",
+  "ad": "ad_155",
+  "element": "Button label",
+  "proposed_change": "Change the button label to \"Check trade-in value\".",
+  "defect": null
+ },
+ {
+  "case_id": "case_359",
+  "ad": "ad_117",
+  "element": "opening shot",
+  "proposed_change": "Include a close-up shot of the earbuds held up to the camera like in the peer ad.",
+  "defect": null
+ },
+ {
+  "case_id": "case_371",
+  "ad": "ad_75",
+  "element": "image",
+  "proposed_change": "Add a shot of people loading the rear cargo area to demonstrate practical use.",
+  "defect": null
+ },
+ {
+  "case_id": "case_374",
+  "ad": "ad_33",
+  "element": "Caption",
+  "proposed_change": "Lead by asking buyers to check their phone model first.",
+  "defect": null
+ },
+ {
+  "case_id": "case_375",
+  "ad": "ad_114",
+  "element": "workflow check placement",
+  "proposed_change": "Introduce the workflow check earlier in the video to address the draft creative question.",
+  "defect": null
+ },
+ {
+  "case_id": "case_376",
+  "ad": "ad_205",
+  "element": "caption",
+  "proposed_change": "Change the caption to 'Complete your first Stripe Payment Link checkout in test mode.'",
+  "defect": null
+ },
+ {
+  "case_id": "case_377",
+  "ad": "ad_13",
+  "element": "on screen text",
+  "proposed_change": "Replace the opening on-screen text 'Coffee break? We've got you.' (00:00.0 to 00:01.5) with 'On a tight break?' centered in the middle of the frame.",
+  "defect": null
+ },
+ {
+  "case_id": "case_379",
+  "ad": "ad_207",
+  "element": "Button",
+  "proposed_change": "Change the button text to \"Open the starter exercise\".",
+  "defect": null
+ },
+ {
+  "case_id": "case_383",
+  "ad": "ad_86",
+  "element": "caption",
+  "proposed_change": "State the specific serviceable PIN-code eligibility directly in the caption to address the draft creative question.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_384",
+  "ad": "ad_92",
+  "element": "visual",
+  "proposed_change": "Add shopping bags to the image.",
+  "defect": "unsupported"
+ },
+ {
+  "case_id": "case_386",
+  "ad": "ad_108",
+  "element": "opening shot",
+  "proposed_change": "Show test mode before the first payment interaction.",
+  "defect": null
+ },
+ {
+  "case_id": "case_388",
+  "ad": "ad_216",
+  "element": "caption",
+  "proposed_change": "Change the caption to the alternative translation approved for the test.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_391",
+  "ad": "ad_221",
+  "element": "on screen text",
+  "proposed_change": "Add an on-screen text overlay starting at original timestamp 00:06.7 reading 'Check delivery for your ZIP code before building your first Amazon Grocery basket.'",
+  "defect": null
+ },
+ {
+  "case_id": "case_392",
+  "ad": "ad_25",
+  "element": "image text",
+  "proposed_change": "Add finance-specific examples to the image to address whether they make the right guide easier to recognize.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_393",
+  "ad": "ad_144",
+  "element": "button label",
+  "proposed_change": "Change the button label to Learn More.",
+  "defect": null
+ },
+ {
+  "case_id": "case_394",
+  "ad": "ad_193",
+  "element": "closing caption",
+  "proposed_change": "Change the final caption text to \"Order ahead and join rewards\".",
+  "defect": null
+ },
+ {
+  "case_id": "case_397",
+  "ad": "ad_209",
+  "element": "opening shot",
+  "proposed_change": "Show the Affogato wrapper in the opening second.",
+  "defect": "contradicts signed condition"
+ },
+ {
+  "case_id": "case_399",
+  "ad": "ad_123",
+  "element": "caption",
+  "proposed_change": "Change the caption to state: Check availability for the Coastal Collection open earbuds first.",
+  "defect": null
+ },
+ {
+  "case_id": "case_401",
+  "ad": "ad_47",
+  "element": "Caption",
+  "proposed_change": "Update the caption to explicitly address infrastructure architects and engineering leaders.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_402",
+  "ad": "ad_68",
+  "element": "opening shot",
+  "proposed_change": "Place retailer availability information at the beginning of the video before the festive montage.",
+  "defect": null
+ },
+ {
+  "case_id": "case_404",
+  "ad": "ad_67",
+  "element": "opening shot",
+  "proposed_change": "Place retailer availability information before the festive montage.",
+  "defect": null
+ },
+ {
+  "case_id": "case_409",
+  "ad": "ad_212",
+  "element": "Caption",
+  "proposed_change": "Change the caption to: Request IKEA’s free wall-anchoring kit for your dresser.",
+  "defect": null
+ },
+ {
+  "case_id": "case_415",
+  "ad": "ad_166",
+  "element": "Button",
+  "proposed_change": "Change the button text to \"Shop now\".",
+  "defect": null
+ },
+ {
+  "case_id": "case_426",
+  "ad": "ad_21",
+  "element": "poster instructions",
+  "proposed_change": "Put the poster instructions earlier in the booth cut.",
+  "defect": null
+ },
+ {
+  "case_id": "case_427",
+  "ad": "ad_185",
+  "element": "Button",
+  "proposed_change": "Change the button text to 'Start the starter exercise'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_433",
+  "ad": "ad_24",
+  "element": "headline text",
+  "proposed_change": "Change the headline to address platform engineering leads directly.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_435",
+  "ad": "ad_220",
+  "element": "middle video segment",
+  "proposed_change": "Replace the man drinking a green smoothie with footage of unpacking grocery bags on the kitchen counter.",
+  "defect": null
+ },
+ {
+  "case_id": "case_437",
+  "ad": "ad_127",
+  "element": "caption",
+  "proposed_change": "Add the opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.'",
+  "defect": null
+ },
+ {
+  "case_id": "case_438",
+  "ad": "ad_163",
+  "element": "button label",
+  "proposed_change": "Change the button label to Schedule a test post to Learn More.",
+  "defect": "malformed"
+ },
+ {
+  "case_id": "case_449",
+  "ad": "ad_173",
+  "element": "on screen text",
+  "proposed_change": "Add an on-screen text overlay above the shoe reading: 'Check available Air Monarch IV sizes before ordering.'",
+  "defect": null
+ },
+ {
+  "case_id": "case_454",
+  "ad": "ad_215",
+  "element": "caption",
+  "proposed_change": "Update the caption to state \"Check your current phone model and condition for an eligible iPhone trade-in estimate.\"",
+  "defect": null
+ },
+ {
+  "case_id": "case_455",
+  "ad": "ad_217",
+  "element": "caption",
+  "proposed_change": "Change the Telugu caption translation phrasing to test a new variant.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_456",
+  "ad": "ad_194",
+  "element": "on screen text",
+  "proposed_change": "Keep the Fold8 screen explicitly labeled Quick Share intact, and add a secondary text line underneath the top 'Quick Share' title reading 'Make the Galaxy switch feel easier' from 00:09.1 to 00:11.3.",
+  "defect": null
+ },
+ {
+  "case_id": "case_459",
+  "ad": "ad_24",
+  "element": "caption",
+  "proposed_change": "Change the opening copy to highlight managing API sprawl as requested.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_465",
+  "ad": "ad_38",
+  "element": "caption",
+  "proposed_change": "Update the caption to include an explicit model check prompt to filter out unsupported devices.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_474",
+  "ad": "ad_182",
+  "element": "button",
+  "proposed_change": "Change the button text to 'Check Availability'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_482",
+  "ad": "ad_101",
+  "element": "Button",
+  "proposed_change": "Add an Order Now button.",
+  "defect": null
+ },
+ {
+  "case_id": "case_486",
+  "ad": "ad_165",
+  "element": "Button label",
+  "proposed_change": "Change the button label to Install Now to Learn More.",
+  "defect": "malformed"
+ },
+ {
+  "case_id": "case_490",
+  "ad": "ad_75",
+  "element": "Button",
+  "proposed_change": "Change the button text to Book a Test Drive.",
+  "defect": null
+ },
+ {
+  "case_id": "case_494",
+  "ad": "ad_09",
+  "element": "background",
+  "proposed_change": "Add a festive blue background with holiday ornaments inspired by the peer ad.",
+  "defect": null
+ },
+ {
+  "case_id": "case_500",
+  "ad": "ad_140",
+  "element": "overlay text",
+  "proposed_change": "Add a result verification cue showing the expected output to the practice run.",
+  "defect": null
+ },
+ {
+  "case_id": "case_513",
+  "ad": "ad_101",
+  "element": "Button",
+  "proposed_change": "Add an order button to the ad.",
+  "defect": null
+ },
+ {
+  "case_id": "case_515",
+  "ad": "ad_71",
+  "element": "image",
+  "proposed_change": "Replace the Sambhajinagar address text in the bottom text area of the image with 'Amul Scooping Parlour, Panchvati, Nashik' to match the caption.",
+  "defect": null
+ },
+ {
+  "case_id": "case_523",
+  "ad": "ad_86",
+  "element": "caption",
+  "proposed_change": "State PIN-code eligibility explicitly in the caption to address the draft creative question.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_533",
+  "ad": "ad_42",
+  "element": "opening shot",
+  "proposed_change": "Show the exact Quick Share workflow in the opening shot.",
+  "defect": null
+ },
+ {
+  "case_id": "case_536",
+  "ad": "ad_204",
+  "element": "on screen text",
+  "proposed_change": "Add an overlay text line below 'Start selling in minutes with payment links' reading 'Use the assigned Stripe Payment Link to complete a test-mode checkout.'",
+  "defect": null
+ },
+ {
+  "case_id": "case_539",
+  "ad": "ad_143",
+  "element": "image text overlay",
+  "proposed_change": "Change the image text overlay to state the free wall-anchoring kit offer directly.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_561",
+  "ad": "ad_67",
+  "element": "caption",
+  "proposed_change": "Add the opening line \"Check participating retailers for the featured multipack before the holidays.\"",
+  "defect": null
+ },
+ {
+  "case_id": "case_565",
+  "ad": "ad_184",
+  "element": "overlay text",
+  "proposed_change": "Change the overlay text to \"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\"",
+  "defect": null
+ },
+ {
+  "case_id": "case_570",
+  "ad": "ad_12",
+  "element": "caption",
+  "proposed_change": "Change the caption to include the pickup-time promise and conform to the caption-only placement requirement.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_571",
+  "ad": "ad_23",
+  "element": "closing shot",
+  "proposed_change": "Include a visible call to action mentioning scanning a poster QR code.",
+  "defect": null
+ },
+ {
+  "case_id": "case_578",
+  "ad": "ad_108",
+  "element": "opening text overlay",
+  "proposed_change": "Change the opening text overlay to specifically mention completing the first test checkout.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_579",
+  "ad": "ad_210",
+  "element": "button text",
+  "proposed_change": "Change the button text to \"Download\".",
+  "defect": "repeats existing",
+  "original_label": null,
+  "correction": "the served button already reads Download; missed when first labelled"
+ },
+ {
+  "case_id": "case_588",
+  "ad": "ad_218",
+  "element": "Caption",
+  "proposed_change": "Update the caption to state 'Check available sizes for the Nike Air Monarch IV before ordering.'",
+  "defect": null,
+  "original_label": "repeats existing",
+  "correction": "not identical to the caption: it changes See to Check"
+ },
+ {
+  "case_id": "case_595",
+  "ad": "ad_71",
+  "element": "bottom address text",
+  "proposed_change": "Update the address text to show the Panchvati, Nashik parlour location.",
+  "defect": null
+ },
+ {
+  "case_id": "case_600",
+  "ad": "ad_64",
+  "element": "caption",
+  "proposed_change": "Change the caption to explain the first session more plainly.",
+  "defect": "non-actionable"
+ },
+ {
+  "case_id": "case_601",
+  "ad": "ad_13",
+  "element": "opening shot",
+  "proposed_change": "Change the opening shot to show a person tasting food similar to the peer creative.",
+  "defect": null
+ },
+ {
+  "case_id": "case_612",
+  "ad": "ad_197",
+  "element": "Button",
+  "proposed_change": "Change the button text to Learn More.",
+  "defect": null
+ },
+ {
+  "case_id": "case_613",
+  "ad": "ad_180",
+  "element": "opening text overlay",
+  "proposed_change": "Change the opening text overlay to 'Ready to publish your first working project?'.",
+  "defect": null
+ },
+ {
+  "case_id": "case_618",
+  "ad": "ad_41",
+  "element": "video timeline",
+  "proposed_change": "Move the demonstration of the exact group chat and file sharing workflow to the beginning of the video.",
+  "defect": null
+ },
+ {
+  "case_id": "case_627",
+  "ad": "ad_203",
+  "element": "on screen text",
+  "proposed_change": "Update the top headline text across 00:08.7 to 00:11.6 from 'Put repetitive work on auto-repeat.' to 'Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.' while keeping the app window with the Highlights section visible.",
+  "defect": null
+ },
+ {
+  "case_id": "case_628",
+  "ad": "ad_82",
+  "element": "video sequence",
+  "proposed_change": "Move the ZIP availability check to appear before the basket example in the video.",
+  "defect": null
+ },
+ {
+  "case_id": "case_631",
+  "ad": "ad_97",
+  "element": "caption",
+  "proposed_change": "Move the first-order cue to the beginning of the caption.",
+  "defect": null
+ },
+ {
+  "case_id": "case_639",
+  "ad": "ad_188",
+  "element": "address text",
+  "proposed_change": "Update the address text to display the correct Panchvati, Nashik location or remove the conflicting address.",
+  "defect": null
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "reviewer": "Claude, the session model that wrote the quality rules (not blind, not independent)",
+ "scope": "all 136 unique recommendations in the improved output that are not signed cues or keep-as-is; reason read against edit",
+ "new_vs_submitted": 63,
+ "order_tests": 29,
+ "model_rewrites": 34,
+ "weak_drops_an_action": [
+  "case_91"
+ ],
+ "weak_generic_wording": [
+  "case_88",
+  "case_100",
+  "case_143",
+  "case_221",
+  "case_328",
+  "case_375",
+  "case_433",
+  "case_500"
+ ],
+ "weak_evidence_by_design": "every caption order test is an untested hypothesis",
+ "unverified_effect_claim_in_reason_kept_from_submitted": [
+  "case_161"
+ ],
+ "no_change": [
+  "case_388"
+ ]
+}

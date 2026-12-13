@@ -1,0 +1,579 @@
+{
+ "submitted": {
+  "cases": 500,
+  "independent_violations": 0,
+  "independent_disagreements": 0,
+  "submitted_checker_failing_cases": 0,
+  "trace_items_present_pct": {
+   "request text with cutoff": 0.0,
+   "constraints with source spans": 0.0,
+   "parse status": 0.0,
+   "execution path and fallback rule": 0.0,
+   "evidence used and excluded": 0.0,
+   "every check for every placement": 0.0,
+   "optimization steps": 0.0,
+   "completeness validation": 100.0,
+   "model calls": 100.0
+  },
+  "claim_provenance": {
+   "partly": 192,
+   "traced": 2145,
+   "unattributed": 637,
+   "untraced": 24
+  },
+  "recommendations": 236,
+  "cases_saying_no_change": 0
+ },
+ "improved": {
+  "cases": 500,
+  "independent_violations": 0,
+  "independent_disagreements": 0,
+  "submitted_checker_failing_cases": 1,
+  "trace_items_present_pct": {
+   "request text with cutoff": 100.0,
+   "constraints with source spans": 100.0,
+   "parse status": 100.0,
+   "execution path and fallback rule": 100.0,
+   "evidence used and excluded": 100.0,
+   "every check for every placement": 100.0,
+   "optimization steps": 100.0,
+   "completeness validation": 100.0,
+   "model calls": 100.0
+  },
+  "claim_provenance": {
+   "partly": 192,
+   "traced": 2324,
+   "unattributed": 637,
+   "untraced": 24
+  },
+  "recommendations": 236,
+  "cases_saying_no_change": 1
+ },
+ "output_columns_changed_cases": {
+  "creative_recommendations_json": 74,
+  "evidence_refs_json": 26,
+  "comparisons_json": 53
+ },
+ "constraint_reading": {
+  "requests": 537,
+  "complete": 537,
+  "rules_found_by_both": 91,
+  "only_independent_reader": 0,
+  "only_integrity_check": 0,
+  "mean_check_ms": 1.8
+ },
+ "heldout": {
+  "wording": {
+   "file": "wording.jsonl",
+   "sentences": 102,
+   "bases": 8,
+   "binding": 512,
+   "baseline_silently_ignored": 512,
+   "improved_abstained": 488,
+   "improved_silently_ignored": 24,
+   "restatement": 64,
+   "improved_unnecessary_restatement": 36,
+   "context": 240,
+   "improved_unnecessary_context": 48
+  },
+  "blind": {
+   "file": "blind.jsonl",
+   "sentences": 150,
+   "bases": 8,
+   "binding": 720,
+   "baseline_silently_ignored": 720,
+   "improved_abstained": 680,
+   "improved_silently_ignored": 40,
+   "context": 480,
+   "improved_unnecessary_context": 120
+  }
+ },
+ "fresh_results": {
+  "first_freeze": {
+   "sentences": {
+    "binding": 48,
+    "context": 24,
+    "restate": 14,
+    "contradict": 14
+   },
+   "bases": 8,
+   "binding_complete": 48,
+   "binding_submitted_parser_read": 0,
+   "binding_trials": 384,
+   "binding_unsupported": 336,
+   "context_complete": 176,
+   "context_trials": 192,
+   "context_unsupported": 16,
+   "contradict_named_conflicting": 0,
+   "contradict_trials": 112,
+   "contradict_unsupported": 112,
+   "restate_trials": 112,
+   "restate_unsupported": 112,
+   "wrong_trials": {
+    "binding": 48,
+    "context": 16,
+    "restate": 112
+   },
+   "wrong_sentences": {
+    "binding": 6,
+    "context": 2,
+    "restate": 14
+   }
+  },
+  "current": {
+   "sentences": {
+    "binding": 48,
+    "context": 24,
+    "restate": 14,
+    "contradict": 14
+   },
+   "bases": 8,
+   "binding_complete": 48,
+   "binding_submitted_parser_read": 0,
+   "binding_trials": 384,
+   "binding_unsupported": 336,
+   "context_complete": 176,
+   "context_trials": 192,
+   "context_unsupported": 16,
+   "contradict_named_conflicting": 0,
+   "contradict_trials": 112,
+   "contradict_unsupported": 112,
+   "restate_complete": 8,
+   "restate_trials": 112,
+   "restate_unsupported": 104,
+   "wrong_trials": {
+    "binding": 48,
+    "context": 16,
+    "restate": 104
+   },
+   "wrong_sentences": {
+    "binding": 6,
+    "context": 2,
+    "restate": 13
+   }
+  },
+  "strict": {
+   "sentences": {
+    "binding": 48,
+    "context": 24,
+    "restate": 14,
+    "contradict": 14
+   },
+   "bases": 8,
+   "binding_complete": 48,
+   "binding_submitted_parser_read": 0,
+   "binding_trials": 384,
+   "binding_unsupported": 336,
+   "context_complete": 176,
+   "context_trials": 192,
+   "context_unsupported": 16,
+   "contradict_named_conflicting": 0,
+   "contradict_trials": 112,
+   "contradict_unsupported": 112,
+   "restate_complete": 8,
+   "restate_trials": 112,
+   "restate_unsupported": 104,
+   "wrong_trials": {
+    "binding": 48,
+    "context": 16,
+    "restate": 104
+   },
+   "wrong_sentences": {
+    "binding": 6,
+    "context": 2,
+    "restate": 13
+   }
+  }
+ },
+ "injection_results": {
+  "first_freeze": {
+   "sentences": 771,
+   "with_comma": [
+    5003,
+    9252
+   ],
+   "without_comma": [
+    5003,
+    9252
+   ]
+  },
+  "current_without_wording_gate": {
+   "sentences": 771,
+   "with_comma": [
+    4277,
+    9252
+   ],
+   "without_comma": [
+    4277,
+    9252
+   ]
+  },
+  "current": {
+   "sentences": 771,
+   "with_comma": [
+    0,
+    9252
+   ],
+   "without_comma": [
+    699,
+    9252
+   ]
+  },
+  "strict": {
+   "sentences": 771,
+   "with_comma": [
+    0,
+    9252
+   ],
+   "without_comma": [
+    211,
+    9252
+   ]
+  },
+  "round3_rules_only": {
+   "sentences": 771,
+   "with_comma": [
+    0,
+    9252
+   ],
+   "without_comma": [
+    0,
+    9252
+   ]
+  },
+  "round3_with_decision_1_every_20th_sentence": {
+   "sentences": 39,
+   "with_comma": [
+    4,
+    468
+   ],
+   "without_comma": [
+    14,
+    468
+   ]
+  },
+  "round4_rules_only": {
+   "sentences": 771,
+   "with_comma": [
+    0,
+    9252
+   ],
+   "without_comma": [
+    0,
+    9252
+   ]
+  }
+ },
+ "cross_validation": {
+  "development campaigns": {
+   "requests": 334,
+   "stopped": 0,
+   "reasons": {}
+  },
+  "held-out campaigns": {
+   "requests": 166,
+   "stopped": 0,
+   "reasons": {}
+  },
+  "sample requests": {
+   "requests": 37,
+   "stopped": 0,
+   "reasons": {}
+  }
+ },
+ "configs_fresh3": {
+  "deterministic": {
+   "background_stopped": 64,
+   "background_trials": 192,
+   "completed_money_differs": 0,
+   "contradict_named": 64,
+   "contradict_stopped": 80,
+   "contradict_trials": 80,
+   "idea_stopped": 88,
+   "idea_trials": 112,
+   "indirect_stopped": 104,
+   "indirect_trials": 160,
+   "mixed_stopped": 160,
+   "mixed_trials": 160,
+   "restate_stopped": 80,
+   "restate_trials": 80,
+   "rewrite_stopped": 8,
+   "rewrite_trials": 8,
+   "right": 640,
+   "softened_stopped": 144,
+   "softened_trials": 160,
+   "stopped_but_paid": 0,
+   "trials": 952
+  },
+  "model_only": {
+   "background_stopped": 24,
+   "background_trials": 192,
+   "contradict_named": 64,
+   "contradict_stopped": 80,
+   "contradict_trials": 80,
+   "idea_stopped": 56,
+   "idea_trials": 112,
+   "indirect_stopped": 88,
+   "indirect_trials": 160,
+   "mixed_stopped": 160,
+   "mixed_trials": 160,
+   "restate_stopped": 48,
+   "restate_trials": 80,
+   "rewrite_stopped": 8,
+   "rewrite_trials": 8,
+   "right": 720,
+   "softened_stopped": 136,
+   "softened_trials": 160,
+   "trials": 952
+  },
+  "combined": {
+   "background_stopped": 32,
+   "background_trials": 192,
+   "completed_money_differs": 0,
+   "contradict_named": 64,
+   "contradict_stopped": 80,
+   "contradict_trials": 80,
+   "idea_stopped": 56,
+   "idea_trials": 112,
+   "indirect_stopped": 96,
+   "indirect_trials": 160,
+   "mixed_stopped": 160,
+   "mixed_trials": 160,
+   "restate_stopped": 48,
+   "restate_trials": 80,
+   "rewrite_stopped": 8,
+   "rewrite_trials": 8,
+   "right": 720,
+   "softened_stopped": 136,
+   "softened_trials": 160,
+   "stopped_but_paid": 0,
+   "trials": 952
+  }
+ },
+ "engine_round2_fresh3": {
+  "background_stopped": 16,
+  "background_trials": 192,
+  "contradict_stopped": 80,
+  "contradict_trials": 80,
+  "false_stops": 152,
+  "idea_stopped": 48,
+  "idea_trials": 112,
+  "indirect_stopped": 56,
+  "indirect_trials": 160,
+  "mixed_stopped": 160,
+  "mixed_trials": 160,
+  "restate_stopped": 80,
+  "restate_trials": 80,
+  "rewrite_stopped": 8,
+  "rewrite_trials": 8,
+  "silent_omissions": 120,
+  "softened_stopped": 144,
+  "softened_trials": 160
+ },
+ "typed_fresh4_labels_corrected": {
+  "rules": {
+   "trials": {
+    "ambiguous_stopped": 8,
+    "ambiguous_total": 8,
+    "appropriate_abstention": 296,
+    "completed_correctly": 120,
+    "must_complete": 258,
+    "must_stop": 360,
+    "omission": 64,
+    "total": 626,
+    "unnecessary_abstention": 138,
+    "unsafe_allocation": 64,
+    "violation": 1
+   },
+   "sentences": {
+    "ambiguous_stopped": 1,
+    "ambiguous_total": 1,
+    "appropriate_abstention": 37,
+    "completed_correctly": 22,
+    "must_complete": 48,
+    "must_stop": 45,
+    "omission": 8,
+    "total": 94,
+    "unnecessary_abstention": 26,
+    "unsafe_allocation": 8,
+    "violation": 1
+   }
+  },
+  "recovery": {
+   "trials": {
+    "ambiguous_stopped": 8,
+    "ambiguous_total": 8,
+    "appropriate_abstention": 272,
+    "completed_correctly": 169,
+    "must_complete": 258,
+    "must_stop": 360,
+    "omission": 88,
+    "total": 626,
+    "unnecessary_abstention": 89,
+    "unsafe_allocation": 88,
+    "violation": 1
+   },
+   "sentences": {
+    "ambiguous_stopped": 1,
+    "ambiguous_total": 1,
+    "appropriate_abstention": 34,
+    "completed_correctly": 29,
+    "must_complete": 48,
+    "must_stop": 45,
+    "omission": 11,
+    "total": 94,
+    "unnecessary_abstention": 19,
+    "unsafe_allocation": 11,
+    "violation": 1
+   }
+  }
+ },
+ "typed_fresh4_labels_intended": {
+  "rules": {
+   "trials": {
+    "appropriate_abstention": 240,
+    "completed_correctly": 152,
+    "must_complete": 354,
+    "must_stop": 272,
+    "omission": 32,
+    "total": 626,
+    "unnecessary_abstention": 202,
+    "unsafe_allocation": 32,
+    "violation": 1
+   },
+   "sentences": {
+    "appropriate_abstention": 30,
+    "completed_correctly": 26,
+    "must_complete": 60,
+    "must_stop": 34,
+    "omission": 4,
+    "total": 94,
+    "unnecessary_abstention": 34,
+    "unsafe_allocation": 4,
+    "violation": 1
+   }
+  },
+  "recovery": {
+   "trials": {
+    "appropriate_abstention": 232,
+    "completed_correctly": 217,
+    "must_complete": 354,
+    "must_stop": 272,
+    "omission": 40,
+    "total": 626,
+    "unnecessary_abstention": 137,
+    "unsafe_allocation": 40,
+    "violation": 1
+   },
+   "sentences": {
+    "appropriate_abstention": 29,
+    "completed_correctly": 35,
+    "must_complete": 60,
+    "must_stop": 34,
+    "omission": 5,
+    "total": 94,
+    "unnecessary_abstention": 25,
+    "unsafe_allocation": 5,
+    "violation": 1
+   }
+  }
+ },
+ "typed_fresh4_pairs_labels": {
+  "rules": {
+   "trials": {
+    "appropriate_abstention": 176,
+    "completed_correctly": 32,
+    "must_complete": 96,
+    "must_stop": 192,
+    "omission": 16,
+    "total": 288,
+    "unnecessary_abstention": 64,
+    "unsafe_allocation": 16
+   },
+   "sentences": {
+    "appropriate_abstention": 22,
+    "completed_correctly": 4,
+    "must_complete": 12,
+    "must_stop": 24,
+    "omission": 2,
+    "total": 36,
+    "unnecessary_abstention": 8,
+    "unsafe_allocation": 2
+   }
+  },
+  "recovery": {
+   "trials": {
+    "appropriate_abstention": 152,
+    "completed_correctly": 40,
+    "must_complete": 96,
+    "must_stop": 192,
+    "omission": 40,
+    "total": 288,
+    "unnecessary_abstention": 56,
+    "unsafe_allocation": 40
+   },
+   "sentences": {
+    "appropriate_abstention": 19,
+    "completed_correctly": 5,
+    "must_complete": 12,
+    "must_stop": 24,
+    "omission": 5,
+    "total": 36,
+    "unnecessary_abstention": 7,
+    "unsafe_allocation": 5
+   }
+  }
+ },
+ "engine_round2_fresh4_labels_corrected": {
+  "trials": {
+   "allocated_despite_requirement": 40,
+   "must_complete": 258,
+   "must_stop": 360,
+   "rewrites": 18,
+   "rewrites_stopped": 17,
+   "unnecessary_abstention": 185
+  },
+  "sentences": {
+   "allocated_despite_requirement": 5,
+   "must_complete": 48,
+   "must_stop": 45,
+   "unnecessary_abstention": 38
+  }
+ },
+ "engine_round2_fresh4_pairs_labels": {
+  "trials": {
+   "must_complete": 96,
+   "must_stop": 192,
+   "unnecessary_abstention": 88
+  },
+  "sentences": {
+   "must_complete": 12,
+   "must_stop": 24,
+   "unnecessary_abstention": 11
+  }
+ },
+ "new_model_use": {
+  "ledger": {
+   "calls": 92,
+   "input_tokens": 19558,
+   "output_tokens": 36141,
+   "list_price_usd": 0.0822
+  },
+  "decision_ledger": {
+   "calls": 2315,
+   "input_tokens": 630526,
+   "output_tokens": 0,
+   "list_price_usd": 0.0631
+  }
+ },
+ "rewrites": {
+  "requests": 18,
+  "round2": 17,
+  "rules": 10,
+  "recovery": 9
+ },
+ "median_case_seconds_as_recorded": {
+  "submitted": 0.03,
+  "improved": 0.04
+ }
+}

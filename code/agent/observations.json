@@ -1,0 +1,6 @@
+[
+ {"ad_id": "ad_107", "element": "closing Stripe card", "mentions": ["end slate", "closing white card", "closing card", "final screen", "stripe logo"],
+  "visible_ms": [45087, 46315], "verified": "frames inspected 2026-12-13: last speaker frame 45.045 s, first card frame 45.087 s"},
+ {"ad_id": "ad_194", "element": "Quick Share title", "mentions": ["quick share"],
+  "visible_ms": [9051, 11345], "verified": "frames inspected 2026-12-13: title first at 9.051 s, last at 11.303 s"}
+]

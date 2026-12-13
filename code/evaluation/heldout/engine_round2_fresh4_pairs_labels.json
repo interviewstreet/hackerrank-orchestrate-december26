@@ -1,0 +1,12 @@
+{
+ "trials": {
+  "must_complete": 96,
+  "must_stop": 192,
+  "unnecessary_abstention": 88
+ },
+ "sentences": {
+  "must_complete": 12,
+  "must_stop": 24,
+  "unnecessary_abstention": 11
+ }
+}

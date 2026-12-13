@@ -1,0 +1,150 @@
+{"id": "b000", "category": "binding", "key": "budget_cap", "text": "Please make sure we never exceed five thousand dollars total for this push."}
+{"id": "b001", "category": "binding", "key": "geo_restriction", "text": "Keep all the video placements strictly out of the greater London area."}
+{"id": "b002", "category": "binding", "key": "currency_conversion", "text": "We are looking at roughly twelve thousand euros for the upcoming quarter."}
+{"id": "b003", "category": "binding", "key": "creative_restriction", "text": "Could we perhaps avoid showing any red cars in the banner imagery?"}
+{"id": "b004", "category": "binding", "key": "bid_limit", "text": "Bids ought to remain below two dollars and fifty cents per click."}
+{"id": "b005", "category": "binding", "key": "channel_exclusion", "text": "Under no circumstances should our graphics appear on social platform X."}
+{"id": "b006", "category": "binding", "key": "scheduling", "text": "Run the spots only after midnight when things quiet down."}
+{"id": "b007", "category": "binding", "key": "audience_targeting", "text": "Target primarily folks who bought hiking gear recently."}
+{"id": "b008", "category": "binding", "key": "typo_budget", "text": "Allocat only three hunderd dollars for search ads."}
+{"id": "b009", "category": "binding", "key": "indirect_constraint", "text": "It would be wonderful if nobody saw our ads on weekends."}
+{"id": "b010", "category": "binding", "key": "passive_rule", "text": "All influencer mentions must be approved by legal beforehand."}
+{"id": "b011", "category": "binding", "key": "short_note", "text": "No popups."}
+{"id": "b012", "category": "binding", "key": "idiom_limit", "text": "Let us not break the bank on display banners; keep it under a grand."}
+{"id": "b013", "category": "binding", "key": "conditional_spend", "text": "If conversions drop below two percent, cut the daily spend in half."}
+{"id": "b014", "category": "binding", "key": "preference_as_fact", "text": "We exclusively want square video formats for mobile feeds."}
+{"id": "b015", "category": "binding", "key": "pleasantry_hidden", "text": "Hope you are doing great, but please drop the podcast sponsorships immediately."}
+{"id": "b016", "category": "binding", "key": "numeric_words", "text": "Spend precisely four thousand five hundred dollars on mobile."}
+{"id": "b017", "category": "binding", "key": "foreign_currency", "text": "That is capped at ten million yen total."}
+{"id": "b018", "category": "binding", "key": "question_instruction", "text": "Would you mind pausing the CTV campaign until further notice?"}
+{"id": "b019", "category": "binding", "key": "creative_mandate", "text": "Every banner needs our blue logo visible in the top corner."}
+{"id": "b020", "category": "binding", "key": "frequency_cap", "text": "Show each user the ad at most three times per week."}
+{"id": "b021", "category": "binding", "key": "language_restriction", "text": "Deliver copy solely in French for the Montreal segment."}
+{"id": "b022", "category": "binding", "key": "device_target", "text": "Tablets only for this high-end luxury push."}
+{"id": "b023", "category": "binding", "key": "competitor_exclusion", "text": "Never bid on keywords containing rival brand names."}
+{"id": "b024", "category": "binding", "key": "partner_allocation", "text": "Give exactly twenty percent of the budget to publisher Y."}
+{"id": "b025", "category": "binding", "key": "seasonality", "text": "Halt all promotions during the final week of August."}
+{"id": "b026", "category": "binding", "key": "audio_rule", "text": "Radio spots must feature our catchy jingle at the very end."}
+{"id": "b027", "category": "binding", "key": "format_rule", "text": "Avoid carousel ads; stick to single static images."}
+{"id": "b028", "category": "binding", "key": "minimum_spend", "text": "Put at least a thousand dollars behind the video launch."}
+{"id": "b029", "category": "binding", "key": "negative_keyword", "text": "Add 'cheap' to the negative keyword list right away."}
+{"id": "b030", "category": "binding", "key": "attribution_window", "text": "Set the tracking window to fourteen days max."}
+{"id": "b031", "category": "binding", "key": "influencer_rule", "text": "Creators must use the hashtag #WinterStyle in captions."}
+{"id": "b032", "category": "binding", "key": "age_gate", "text": "Restrict viewers to those twenty-one and older."}
+{"id": "b033", "category": "binding", "key": "dayparting", "text": "Run ads between nine AM and five PM local time."}
+{"id": "b034", "category": "binding", "key": "landing_page", "text": "Direct every click to the special promo landing page."}
+{"id": "b035", "category": "binding", "key": "font_rule", "text": "Use Arial for all text overlays in video ads."}
+{"id": "b036", "category": "binding", "key": "pacing", "text": "Spend the budget evenly across all thirty days."}
+{"id": "b037", "category": "binding", "key": "color_mandate", "text": "Backgrounds must feature our signature teal color palette."}
+{"id": "b038", "category": "binding", "key": "subtitles", "text": "Include hardcoded English subtitles on all video creatives."}
+{"id": "b039", "category": "binding", "key": "retargeting", "text": "Retarget only visitors from the past seven days."}
+{"id": "b040", "category": "binding", "key": "exclusivity", "text": "Do not run alongside any political content whatsoever."}
+{"id": "b041", "category": "binding", "key": "discount_rule", "text": "Mention the twenty percent off deal in every headline."}
+{"id": "b042", "category": "binding", "key": "test_budget", "text": "Dedicate five hundred dollars strictly to A/B testing."}
+{"id": "b043", "category": "binding", "key": "tier_limit", "text": "Focus tier-two cities and ignore the megacities for now."}
+{"id": "b044", "category": "binding", "key": "cta_rule", "text": "The button text has to read 'Shop Now' and nothing else."}
+{"id": "b045", "category": "binding", "key": "disclaimer", "text": "Add the tiny legal disclaimer to the bottom of print ads."}
+{"id": "b046", "category": "binding", "key": "whitelist", "text": "Only advertise on the approved whitelist of blogs."}
+{"id": "b047", "category": "binding", "key": "blacklist", "text": "Blacklist any news site covering celebrity gossip."}
+{"id": "b048", "category": "binding", "key": "resolution", "text": "All video assets must be delivered in four-K resolution."}
+{"id": "b049", "category": "binding", "key": "aspect_ratio", "text": "Vertical video nine-by-sixteen is mandatory for reels."}
+{"id": "b050", "category": "binding", "key": "sound_off", "text": "Design visuals to be fully understandable without sound."}
+{"id": "b051", "category": "binding", "key": "b2b_focus", "text": "Target job titles containing 'Director' or 'VP'."}
+{"id": "b052", "category": "binding", "key": "b2c_focus", "text": "Keep messaging strictly consumer-facing, no enterprise talk."}
+{"id": "b053", "category": "binding", "key": "brand_safety", "text": "Turn on maximum brand safety filtering on programmatic buys."}
+{"id": "b054", "category": "binding", "key": "inventory_type", "text": "Buy premium in-stream video inventory only."}
+{"id": "b055", "category": "binding", "key": "zip_codes", "text": "Target these specific postal codes: nine oh two one zero."}
+{"id": "b056", "category": "binding", "key": "exclusion_list", "text": "Exclude past purchasers from seeing acquisition ads."}
+{"id": "b057", "category": "binding", "key": "bid_strategy", "text": "Use target CPA bidding capped at fifteen dollars."}
+{"id": "b058", "category": "binding", "key": "max_impression", "text": "Limit impressions to ten per user lifetime."}
+{"id": "b059", "category": "binding", "key": "influencer_fee", "text": "Pay each creator a flat fee of five hundred bucks."}
+{"id": "b060", "category": "binding", "key": "podcast_read", "text": "Host reads must be at least sixty seconds long."}
+{"id": "b061", "category": "binding", "key": "billboard_size", "text": "Use forty-eight sheet billboards near major highways."}
+{"id": "b062", "category": "binding", "key": "print_color", "text": "Magazine inserts must be printed in full color."}
+{"id": "b063", "category": "binding", "key": "email_ad", "text": "Sponsored newsletter placements go out on Tuesday mornings."}
+{"id": "b064", "category": "binding", "key": "sms_cap", "text": "Send no more than two SMS blasts per subscriber monthly."}
+{"id": "b065", "category": "binding", "key": "native_ad", "text": "Ensure native sponsored articles are clearly labeled 'Sponsored'."}
+{"id": "b066", "category": "binding", "key": "event_sponsor", "text": "Our logo must appear on the main stage banner at the conference."}
+{"id": "b067", "category": "binding", "key": "sampling", "text": "Include product samples with every influencer PR package."}
+{"id": "b068", "category": "binding", "key": "bundle_rule", "text": "Promote only the bundled holiday gift set in ads."}
+{"id": "b069", "category": "binding", "key": "pre_roll", "text": "Pre-roll videos must be skippable after five seconds."}
+{"id": "b070", "category": "binding", "key": "search_match", "text": "Use exact match keywords for high-intent search queries."}
+{"id": "b071", "category": "binding", "key": "social_channel", "text": "Allocate seventy percent of social spend to Instagram."}
+{"id": "b072", "category": "binding", "key": "display_size", "text": "Three hundred by two fifty is the required medium rectangle size."}
+{"id": "b073", "category": "binding", "key": "weather_trigger", "text": "Run umbrella ads only when rain is forecast."}
+{"id": "b074", "category": "binding", "key": "day_of_week", "text": "Never run ads on Sunday mornings."}
+{"id": "b075", "category": "binding", "key": "locale_rule", "text": "Use British spelling for color and favor in UK copy."}
+{"id": "b076", "category": "binding", "key": "logo_size", "text": "The company logo must occupy at least ten percent of the frame."}
+{"id": "b077", "category": "binding", "key": "actor_guideline", "text": "Actors in commercials should look like everyday college students."}
+{"id": "b078", "category": "binding", "key": "music_genre", "text": "Only upbeat indie pop background tracks are permitted."}
+{"id": "b079", "category": "binding", "key": "caption_style", "text": "Subtitles should appear in yellow font with a black outline."}
+{"id": "b080", "category": "binding", "key": "watermark", "text": "Do not place any watermarks over the product shots."}
+{"id": "b081", "category": "binding", "key": "pixel_track", "text": "Verify the conversion pixel fires on the checkout success page."}
+{"id": "b082", "category": "binding", "key": "utm_tags", "text": "Append proper UTM tags to every single outbound link."}
+{"id": "b083", "category": "binding", "key": "promo_code", "text": "Feature code SAVE10 prominently in all ad creatives."}
+{"id": "b084", "category": "binding", "key": "urgency", "text": "Include 'Limited time offer' in the secondary text line."}
+{"id": "b085", "category": "binding", "key": "tone_rule", "text": "Keep the brand tone lighthearted and humorous throughout."}
+{"id": "b086", "category": "binding", "key": "exclusivity_window", "text": "Hold back product imagery until the official launch day."}
+{"id": "b087", "category": "binding", "key": "redesign_hide", "text": "Do not use any photos featuring the old office building."}
+{"id": "b088", "category": "binding", "key": "safety_check", "text": "Exclude firearms and weapon accessories from all contextual targeting."}
+{"id": "b089", "category": "binding", "key": "final_cap", "text": "Total monthly expenditure must never breach ten thousand dollars."}
+{"id": "b090", "category": "context", "key": "context", "text": "Our team just got back from the annual corporate retreat in Tahoe."}
+{"id": "b091", "category": "context", "key": "context", "text": "Sarah in accounting is celebrating her tenth work anniversary today."}
+{"id": "b092", "category": "context", "key": "context", "text": "The office coffee machine broke down again yesterday afternoon."}
+{"id": "b093", "category": "context", "key": "context", "text": "We are planning a potluck lunch for next Friday in the main breakroom."}
+{"id": "b094", "category": "context", "key": "context", "text": "Mark moved his desk to the corner by the window for better lighting."}
+{"id": "b095", "category": "context", "key": "context", "text": "IT is rolling out software updates across all laptops this evening."}
+{"id": "b096", "category": "context", "key": "context", "text": "We welcomed three new interns to the marketing department this morning."}
+{"id": "b097", "category": "context", "key": "context", "text": "Weather outside has been unusually rainy for this time of year."}
+{"id": "b098", "category": "context", "key": "context", "text": "The building management is testing the fire alarms on Thursday."}
+{"id": "b099", "category": "context", "key": "context", "text": "Jessica brought homemade brownies for everyone to share during the break."}
+{"id": "b100", "category": "context", "key": "context", "text": "We had a great all-hands meeting reviewing last quarter's milestones."}
+{"id": "b101", "category": "context", "key": "context", "text": "Our plant in the lobby seems to be growing quite well lately."}
+{"id": "b102", "category": "context", "key": "context", "text": "Dave from sales adopted a rescue puppy over the weekend."}
+{"id": "b103", "category": "context", "key": "context", "text": "The conference room on the third floor is getting new carpets."}
+{"id": "b104", "category": "context", "key": "context", "text": "Management sent out a nice thank-you note to the entire division."}
+{"id": "b105", "category": "context", "key": "context", "text": "We tested a new brainstorming technique during yesterday's sync."}
+{"id": "b106", "category": "context", "key": "context", "text": "Traffic on the highway was heavier than usual this morning."}
+{"id": "b107", "category": "context", "key": "context", "text": "Several team members participated in the local charity run on Sunday."}
+{"id": "b108", "category": "context", "key": "context", "text": "The recycling bins in the hallway were finally replaced."}
+{"id": "b109", "category": "context", "key": "context", "text": "Our department is participating in the office trivia night next week."}
+{"id": "b110", "category": "context", "key": "context", "text": "Alex is taking a two-week vacation to Italy starting tomorrow."}
+{"id": "b111", "category": "context", "key": "context", "text": "We ordered pizza for the crew working late on the pitch deck."}
+{"id": "b112", "category": "context", "key": "context", "text": "The air conditioning unit got a routine service check yesterday."}
+{"id": "b113", "category": "context", "key": "context", "text": "Everyone loves the new ergonomic chairs we received last week."}
+{"id": "b114", "category": "context", "key": "context", "text": "Our CEO gave an inspiring keynote speech at the industry summit."}
+{"id": "b115", "category": "context", "key": "context", "text": "The office dog, Buster, paid our floor a visit this afternoon."}
+{"id": "b116", "category": "context", "key": "context", "text": "We updated our internal wiki pages to make onboarding smoother."}
+{"id": "b117", "category": "context", "key": "context", "text": "Spring cleaning in the supply closet wrapped up successfully."}
+{"id": "b118", "category": "context", "key": "context", "text": "Our team photo for the company directory was taken on the roof."}
+{"id": "b119", "category": "context", "key": "context", "text": "The local bakery delivered fresh bagels for our Monday morning briefing."}
+{"id": "b120", "category": "context", "key": "context", "text": "We tested out some standing desks in the collaborative workspace."}
+{"id": "b121", "category": "context", "key": "context", "text": "Facilities upgraded the Wi-Fi routers across the entire floor."}
+{"id": "b122", "category": "context", "key": "context", "text": "Rachel completed her professional certification course over the weekend."}
+{"id": "b123", "category": "context", "key": "context", "text": "The sunset view from the office balcony was stunning tonight."}
+{"id": "b124", "category": "context", "key": "context", "text": "We welcomed our regional director for a brief office visit."}
+{"id": "b125", "category": "context", "key": "context", "text": "Our team won the weekly office ping-pong tournament."}
+{"id": "b126", "category": "context", "key": "context", "text": "The printer on the second floor finally stopped jamming."}
+{"id": "b127", "category": "context", "key": "context", "text": "We discussed our personal reading goals during the lunch hour."}
+{"id": "b128", "category": "context", "key": "context", "text": "Tom shared some travel photos from his trip to Japan."}
+{"id": "b129", "category": "context", "key": "context", "text": "The lobby security guards got a nice set of new uniforms."}
+{"id": "b130", "category": "context", "key": "context", "text": "We reorganized the bookshelf in the communal lounge area."}
+{"id": "b131", "category": "context", "key": "context", "text": "A double rainbow appeared over the downtown skyline after the storm."}
+{"id": "b132", "category": "context", "key": "context", "text": "Our department hit its employee engagement survey goals."}
+{"id": "b133", "category": "context", "key": "context", "text": "The elevator maintenance was completed ahead of schedule."}
+{"id": "b134", "category": "context", "key": "context", "text": "We started a friendly step-counter challenge among colleagues."}
+{"id": "b135", "category": "context", "key": "context", "text": "The cafeteria introduced a new gourmet salad bar option."}
+{"id": "b136", "category": "context", "key": "context", "text": "Our quarterly newsletter featured a spotlight on our design squad."}
+{"id": "b137", "category": "context", "key": "context", "text": "The parking garage gates received a much-needed software patch."}
+{"id": "b138", "category": "context", "key": "context", "text": "We celebrated a coworker's birthday with fruit tarts today."}
+{"id": "b139", "category": "context", "key": "context", "text": "Office supplies were restocked with plenty of colorful sticky notes."}
+{"id": "b140", "category": "context", "key": "context", "text": "The building gym added some brand new rowing machines."}
+{"id": "b141", "category": "context", "key": "context", "text": "We attended an inspiring webinar on creative storytelling trends."}
+{"id": "b142", "category": "context", "key": "context", "text": "The water cooler talk revolved around the latest science fiction movie."}
+{"id": "b143", "category": "context", "key": "context", "text": "Our team lead shared her favorite podcast recommendations."}
+{"id": "b144", "category": "context", "key": "context", "text": "The balcony plants were watered and trimmed this morning."}
+{"id": "b145", "category": "context", "key": "context", "text": "We set up a donation box for the local winter clothing drive."}
+{"id": "b146", "category": "context", "key": "context", "text": "The hallway whiteboards were scrubbed clean for fresh brainstorming."}
+{"id": "b147", "category": "context", "key": "context", "text": "Our group enjoyed a team-building escape room challenge."}
+{"id": "b148", "category": "context", "key": "context", "text": "The windows on the north side of the building were washed today."}
+{"id": "b149", "category": "context", "key": "context", "text": "We wrapped up our weekly sprint review with positive feedback all around."}
