@@ -4,7 +4,7 @@
 
 No real Postman allocation is defensible from the supplied source records. The source-backed formula remains blocked at the evidence and operations gates. The deliverables distinguish the real result from the isolated synthetic pipeline test; the synthetic result is not campaign evidence.
 
-The original Phase 3E implementation had three material limitations: its “all schemas” claim was not backed by a deterministic eight-database inventory, settlement audit calls hardcoded linkage and reporting states, and the synthetic test injected in-memory events plus a prepared metric/secondary result. This remediation replaces those shortcuts with source-derived audit fields and an isolated SQLite event relation read by the calculator.
+The original Phase 3E implementation had material limitations: its “all schemas” claim was not backed by a deterministic eight-database inventory, settlement audit calls hardcoded linkage and reporting states, the accepted-definition helper treated any non-open text as accepted when no key was supplied, and the synthetic test injected in-memory events plus prepared spend/secondary/capacity values. This remediation replaces those shortcuts with source-derived audit fields, explicit definition keys, timezone-safe cutoff handling, and an isolated SQLite event/report/capacity path.
 
 ## Source findings
 
@@ -26,7 +26,7 @@ The applicable `ad_limits` rows contain `max_spend_usd`, but `remaining_capacity
 
 ## Synthetic proof
 
-The synthetic test creates isolated SQLite fixtures for request, scope, delivery, ad, click/download events, outcome, settlement, secondary evidence, and USD capacity. It includes two people, repeated clicks, a repeated qualifying download for one person, a non-qualifying guide, an outside-48-hour download, and cutoff filtering. The calculator reads `synthetic_events.sqlite`, derives one unique qualifying person and a USD 10 metric from fixture spend, validates the settled secondary constraint, applies USD 15 capacity, and reaches a USD 15 allocation through the normal RecommendationEngine path and output writer. Its approval and records are isolated to the test fixture.
+The synthetic test creates isolated SQLite fixtures for request, scope, delivery, ad, click/download events, outcome, settlement, secondary evidence, and USD capacity. It includes two people, repeated clicks, a repeated qualifying download for one person, a non-qualifying guide, an outside-48-hour download, and cutoff filtering. The calculator reads `synthetic_events.sqlite`; spend, secondary rate, and candidate caps are independently read from the synthetic delivery, secondary, and ad-limit tables. It derives one unique qualifying person and a USD 10 metric, validates the settled secondary constraint, applies USD 15 capacity, and reaches a USD 15 allocation through the normal RecommendationEngine path and output writer. Its approval and records are isolated to the test fixture.
 
 ## Results
 
@@ -45,7 +45,7 @@ Validation runs:
 
 ```text
 python -m pytest -p no:cacheprovider -q code/tests
-158 passed, 1 skipped, 1 xfailed
+159 passed, 1 skipped, 1 xfailed
 
 python -m recommendation.run --source sample --output outputs/phase3e/sample_output_validation.csv
 37 requests, 37 successful, 0 failed

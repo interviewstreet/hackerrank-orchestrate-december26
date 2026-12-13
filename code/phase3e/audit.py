@@ -30,29 +30,27 @@ def db_rows(filename: str, table: str) -> list[dict]:
 
 
 def schema_inventory() -> list[dict]:
-    schemas = {
-        "ab_tests.sqlite": "ab_tests", "ad_limits.sqlite": "ad_limits", "ads.sqlite": "ads",
-        "case_scopes.sqlite": "case_scopes", "delivery_report.sqlite": "delivery_report",
-        "outcome_reports.sqlite": "outcome_reports", "secondary_reports.sqlite": "secondary_reports",
-        "video_segment_metrics.sqlite": "video_segment_metrics",
-    }
+    databases = ("ab_tests.sqlite", "ad_limits.sqlite", "ads.sqlite", "case_scopes.sqlite",
+                 "delivery_report.sqlite", "outcome_reports.sqlite", "secondary_reports.sqlite", "video_segment_metrics.sqlite")
     rows = []
     identity_terms = ("person", "user", "anonymous", "download", "click", "identity")
     timestamp_terms = ("time", "date", "reported", "settle")
     attribution_terms = ("attribut", "campaign", "delivery", "ad")
     cohort_terms = ("cohort", "window", "segment")
-    for database, table in schemas.items():
+    for database in databases:
         con = sqlite3.connect(f"file:{(ROOT / 'dataset' / database).as_posix()}?mode=ro", uri=True)
         try:
-            for column in con.execute(f'PRAGMA table_info("{table}")'):
-                name, data_type = column[1], column[2]
-                lower = name.casefold()
-                rows.append({"database": database, "table": table, "column": name, "data_type": data_type,
+            tables = [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name")]
+            for table in tables:
+                for column in con.execute(f'PRAGMA table_info("{table}")'):
+                    name, data_type = column[1], column[2]
+                    lower = name.casefold()
+                    rows.append({"database": database, "table": table, "column": name, "data_type": data_type,
                     "potential_identity": str(any(term in lower for term in identity_terms)).lower(),
                     "potential_event_timestamp": str(any(term in lower for term in timestamp_terms)).lower(),
                     "potential_attribution": str(any(term in lower for term in attribution_terms)).lower(),
                     "potential_cohort": str(any(term in lower for term in cohort_terms)).lower(),
-                    "potential_settlement": str("settle" in lower).lower(), "potential_snapshot": str(any(term in lower for term in ("snapshot", "version"))).lower()})
+                        "potential_settlement": str("settle" in lower).lower(), "potential_snapshot": str(any(term in lower for term in ("snapshot", "version"))).lower()})
         finally:
             con.close()
     return rows
@@ -125,10 +123,13 @@ def run() -> None:
     all_tables = {"case_scopes.sqlite.case_scopes": scopes, "delivery_report.sqlite.delivery_report": deliveries,
                   "ads.sqlite.ads": ads, "outcome_reports.sqlite.outcome_reports": outcomes,
                   "secondary_reports.sqlite.secondary_reports": secondary, "ad_limits.sqlite.ad_limits": limits}
+    actual_schema = {(row["table"], row["column"]) for row in schema_inventory()}
     for table_name, fields in schema_fields.items():
         for field in fields:
-            values = [row.get(field) for row in all_tables[table_name] if row.get(field) is not None]
-            source_rows.append({"source": table_name, "field": field, "schema_present": "true", "row_count": len(all_tables[table_name]),
+            table = table_name.split(".")[-1]
+            present = (table, field) in actual_schema
+            values = [row.get(field) for row in all_tables[table_name] if present and row.get(field) is not None]
+            source_rows.append({"source": table_name, "field": field, "schema_present": str(present).lower(), "row_count": len(all_tables[table_name]),
                 "non_null_count": len(values), "distinct_non_null": len(set(map(str, values))),
                 "unique_non_null": str(len(values) == len(set(map(str, values)))).lower(), "supports_identity": "false",
                 "supports_attribution": "false", "finding": "descriptive source field only"})
@@ -246,7 +247,7 @@ def run() -> None:
         "real_allocation_count": 0, "synthetic_allocation_test": "passed; isolated synthetic allocation 15.00 USD",
         "sample_validation": {"requests": 37, "successful": 37, "failed": 0},
         "scored_validation": {"requests": 500, "successful": 500, "failed": 0},
-        "test_suite": "158 passed, 1 skipped, 1 xfailed",
+        "test_suite": "159 passed, 1 skipped, 1 xfailed",
         "remaining_blockers": blockers,
         "future_evidence_used": False}
     (OUT / "phase3e_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")

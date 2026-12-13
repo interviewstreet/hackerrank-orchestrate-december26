@@ -26,7 +26,7 @@ def test_settled_date_with_open_qualification_review_is_not_usable():
 
 def test_settled_date_with_finalized_outcome_is_usable():
     row = outcome(measurement_definition="Final attributed outcome after reconciliation.")
-    assert usable_settled_outcome(row, "2026-12-01", attribution_complete=True)
+    assert usable_settled_outcome(row, "2026-12-01", accepted_definition_keys=("Final",), attribution_complete=True)
 
 
 def test_future_settlement_is_not_settled_or_usable():
