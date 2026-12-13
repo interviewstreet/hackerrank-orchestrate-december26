@@ -23,6 +23,7 @@ class ScopedAgentTools:
         self.req = request
         self.multimodal_inspector = multimodal_inspector
         self.inspected_media: Dict[str, Dict[str, Any]] = {}
+        self._tool_result_cache: Dict[str, str] = {}
         self.case_id = request["case_id"]
         self.campaign_id = request["campaign_id"]
         self.as_of = request["as_of"]
@@ -249,8 +250,70 @@ class ScopedAgentTools:
         self.inspected_media[ad_id] = res
         return json.dumps(res, ensure_ascii=False)
 
+    def get_case_evidence_bundle(self) -> str:
+        """
+        Batched retrieval of campaign brief, case scopes, deliveries, deterministic scope-ad summaries,
+        ad_limits, completed A/B comparisons, ad creative metadata, and video segment metrics up to as_of.
+        """
+        brief = self.brief_ret.get_brief(self.campaign_id)
+        scopes_out = json.loads(self.get_case_scopes())
+        ab_out = json.loads(self.get_ab_comparisons())
+        summaries = []
+        limits = []
+        creatives = {}
+        video_segments = {}
+
+        for sid, scope in self._scopes.items():
+            ds = self.ret.get_deliveries_for_scope(sid, self.as_of)
+            by_ad: Dict[str, List[Dict[str, Any]]] = {}
+            for d in ds:
+                aid = d["ad_id"]
+                if aid in self._campaign_ads:
+                    by_ad.setdefault(aid, []).append(d)
+                segs = self.ret.get_video_segments(d["delivery_id"], self.as_of)
+                if segs:
+                    video_segments[d["delivery_id"]] = [
+                        {
+                            "segment_report_id": s["segment_report_id"],
+                            "timestamp": f"{_ms_to_ts(s['segment_start_ms'])}–{_ms_to_ts(s['segment_end_ms'])}",
+                            "playbacks_at_start": s["playbacks_at_start"],
+                            "playbacks_at_end": s["playbacks_at_end"],
+                            "cta_clicks": s["cta_clicks"],
+                        }
+                        for s in segs
+                    ]
+            for aid, ad_ds in sorted(by_ad.items()):
+                m = compute_scope_ad_metrics(self.ret, self.req, scope, self._campaign_ads[aid], ad_ds)
+                if m is not None:
+                    summaries.append(m)
+                lim = self.ret.get_effective_ad_limit(sid, aid, self.as_of)
+                if lim:
+                    limits.append(lim)
+                if aid not in creatives:
+                    ad = self._campaign_ads[aid]
+                    creatives[aid] = {
+                        "ad_id": aid,
+                        "ad_copy": ad.get("ad_copy"),
+                        "cta": ad.get("cta"),
+                        "media_path": ad.get("media_path"),
+                        "ad_source": ad.get("ad_source"),
+                    }
+
+        return json.dumps({
+            "campaign_id": self.campaign_id,
+            "brief_title": brief["title"] if brief else self.campaign_id,
+            "brief_summary": (brief["raw_text"][:600] if brief else ""),
+            "scopes": scopes_out,
+            "scope_ad_summaries": summaries,
+            "ad_limits": limits,
+            "ab_comparisons": ab_out,
+            "creatives": list(creatives.values()),
+            "video_segments_by_delivery": video_segments,
+        }, ensure_ascii=False)
+
     def get_callable_map(self) -> Dict[str, Callable]:
         return {
+            "get_case_evidence_bundle": self.get_case_evidence_bundle,
             "get_campaign_brief": self.get_campaign_brief,
             "get_case_scopes": self.get_case_scopes,
             "get_delivery_performance": self.get_delivery_performance,

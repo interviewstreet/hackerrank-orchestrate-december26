@@ -11,6 +11,7 @@ if str(CODE_DIR) not in sys.path:
 
 from tools.brief_retriever import BriefRetriever
 from tools.evidence_retriever import EvidenceRetriever
+from agent.agent_tools import ScopedAgentTools
 from agent.llm_client import GeminiLLMClient
 from agent.llm_reasoner import LLMReasoner
 from agent.orchestrator import CampaignOrchestrator
@@ -213,6 +214,65 @@ class TestLLMValidation(unittest.TestCase):
             self.assertTrue(row["_llm_status"].startswith("llm_error:RuntimeError:503"))
             self.assertTrue(row["rationale"].startswith("[LLM_FALLBACK:"))
             self.assertTrue(any(s.get("turn") == "model_fallback" for s in row["_trajectory"]))
+
+    def test_batched_bundle_and_drilldown_tools_respect_as_of(self):
+        req = {
+            "case_id": "case_01",
+            "campaign_id": "campaign_03",
+            "question": "q",
+            "as_of": "2026-06-05",
+            "decision_deadline": "2026-06-07",
+            "budget_usd": "180.0",
+            "objective": "cost_per_outcome",
+            "success_event": "first_fulfilled_attributed_app_order",
+            "secondary_metric": "seven_day_uninstall_rate",
+            "secondary_operator": "<=",
+            "secondary_limit_pct": "10.0",
+        }
+        tools = ScopedAgentTools(self.briefs, self.ret, req)
+        bundle = json.loads(tools.get_case_evidence_bundle())
+        self.assertEqual(bundle["campaign_id"], "campaign_03")
+        self.assertEqual(len(bundle["scopes"]), 2)
+        self.assertEqual(len(bundle["scope_ad_summaries"]), 4)
+        self.assertTrue(len(bundle["ab_comparisons"]) >= 1)
+        # Missing/pending evidence drill-down works independently
+        sec_pend = json.loads(tools.get_secondary_metrics("delivery_04"))
+        self.assertEqual(sec_pend["status"], "pending")
+        self.assertIsNone(sec_pend["value_pct"])
+
+    def test_media_claim_without_inspection_still_rejected(self):
+        bad = {
+            "allocations": [],
+            "unallocated_budget_usd": 180,
+            "creative_recommendations": [
+                {
+                    "ad_variant_id": "ad_13",
+                    "element": "image scene",
+                    "proposed_change": "Change background",
+                    "reference": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+                }
+            ],
+            "comparisons": [],
+            "evidence_refs": [],
+            "rationale": "Test rationale",
+        }
+        reasoner = LLMReasoner(_RejectingDummyClient(bad))
+        req = {
+            "case_id": "case_01",
+            "campaign_id": "campaign_03",
+            "question": "q",
+            "as_of": "2026-06-05",
+            "decision_deadline": "2026-06-07",
+            "budget_usd": "180.0",
+            "objective": "cost_per_outcome",
+            "success_event": "first_fulfilled_attributed_app_order",
+            "secondary_metric": "seven_day_uninstall_rate",
+            "secondary_operator": "<=",
+            "secondary_limit_pct": "10.0",
+        }
+        res = reasoner.run_agent(self.briefs, self.ret, req, "[]")
+        self.assertIsNone(res["decision"])
+        self.assertTrue(any("requires calling inspect_creative_media" in e for e in res["trajectory"][0]["errors"]))
 
 
 if __name__ == "__main__":

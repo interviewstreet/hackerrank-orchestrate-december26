@@ -63,7 +63,7 @@ class AgentDecisionOutput(BaseModel):
 class GeminiLLMClient:
     """Multi-turn Google Gen AI SDK client with real function calling, structured JSON, cache, and explicit fallback."""
 
-    PROMPT_VERSION = "v2_agentic"
+    PROMPT_VERSION = "v3_batched"
 
     def __init__(
         self,
@@ -253,6 +253,9 @@ class GeminiLLMClient:
         contents: List[Any] = [types.Content(role="user", parts=[types.Part.from_text(text=initial_prompt)])]
         trajectory: List[Dict[str, Any]] = []
         model_used = self.model
+        direct_decision = None
+        final_resp_text = ""
+        seen_tool_calls: Dict[str, str] = {}
 
         try:
             for turn in range(1, max_tool_turns + 1):
@@ -261,6 +264,15 @@ class GeminiLLMClient:
                 if not fcs:
                     if resp.candidates:
                         contents.append(resp.candidates[0].content)
+                    txt = (getattr(resp, "text", None) or "").strip()
+                    if txt.startswith("```"):
+                        txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt, flags=re.S).strip()
+                    if txt.startswith("{"):
+                        try:
+                            direct_decision = AgentDecisionOutput.model_validate_json(txt).model_dump()
+                            final_resp_text = txt
+                        except Exception:
+                            direct_decision = None
                     break
 
                 contents.append(resp.candidates[0].content)
@@ -271,11 +283,15 @@ class GeminiLLMClient:
                     if self.usage_tracker:
                         self.usage_tracker.record_tool_call()
                     fn = callable_map.get(fn_name)
+                    dedup_key = f"{fn_name}:{json.dumps(fn_args, sort_keys=True)}"
                     if fn is None:
                         res_str = json.dumps({"error": f"Unknown tool {fn_name}"})
+                    elif dedup_key in seen_tool_calls:
+                        res_str = seen_tool_calls[dedup_key]
                     else:
                         try:
                             res_str = fn(**fn_args)
+                            seen_tool_calls[dedup_key] = res_str
                         except Exception as tex:
                             res_str = json.dumps({"error": f"{type(tex).__name__}: {tex}"})
                     trajectory.append({
@@ -289,20 +305,23 @@ class GeminiLLMClient:
                     )
                 contents.append(types.Content(role="user", parts=fn_response_parts))
 
-            # Final structured JSON decision turn
-            contents.append(types.Content(
-                role="user",
-                parts=[types.Part.from_text(
-                    text="Now output the final decision strictly matching the AgentDecisionOutput JSON schema."
-                )],
-            ))
             json_cfg = types.GenerateContentConfig(
                 temperature=0.0,
                 response_mime_type="application/json",
                 response_schema=AgentDecisionOutput,
             )
-            final_resp, model_used = self._call_with_model_fallback(contents, json_cfg, active_model=model_used, trajectory=trajectory)
-            decision = json.loads(final_resp.text)
+            if direct_decision is not None:
+                decision = direct_decision
+            else:
+                contents.append(types.Content(
+                    role="user",
+                    parts=[types.Part.from_text(
+                        text="Now output the final decision strictly matching the AgentDecisionOutput JSON schema."
+                    )],
+                ))
+                final_resp, model_used = self._call_with_model_fallback(contents, json_cfg, active_model=model_used, trajectory=trajectory)
+                final_resp_text = final_resp.text
+                decision = json.loads(final_resp_text)
 
             # Hard-constraint validation & up to 2 correction turns
             if validator_fn is not None:
@@ -311,7 +330,7 @@ class GeminiLLMClient:
                     if not errs:
                         break
                     trajectory.append({"turn": f"validation_reject_{corr_idx + 1}", "errors": errs})
-                    contents.append(types.Content(role="model", parts=[types.Part.from_text(text=final_resp.text)]))
+                    contents.append(types.Content(role="model", parts=[types.Part.from_text(text=final_resp_text)]))
                     contents.append(types.Content(
                         role="user",
                         parts=[types.Part.from_text(
