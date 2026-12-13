@@ -79,3 +79,25 @@ def test_synthetic_allocation_runs_through_request_evidence_engine_and_writer(tm
         stored = next(csv.DictReader(f))
     assert stored["case_id"] == "synthetic_case"
     assert json.loads(stored["decision_metrics_json"])[0]["primary"]["status"] == "confirmed"
+
+    # The reasoning layer can enrich a synthetic verified allocation without
+    # changing any deterministic financial or metric output.
+    from llm.context import build_reasoning_context
+    from llm.pipeline import LLMReasoningPipeline, enrich_output_row
+    from llm.provider import MockProvider
+    reasoning = {
+        "request_interpretation": {"summary": "The test request seeks a confirmed campaign outcome.",
+            "objective": "cost_per_outcome", "constraints": [], "status": "understood"},
+        "decision_summary": {"status": "partially_allocated", "summary": "The deterministic engine partially allocated the budget."},
+        "recommendations": [], "comparisons": [], "creative_recommendations": [], "experiment_proposals": [],
+        "limitations": ["This isolated result uses synthetic test evidence."],
+        "supporting_evidence_refs": [], "rationale": "The allocation remains exactly as produced by the deterministic engine.",
+    }
+    reasoning_context = build_reasoning_context(request, row, engine.last_reasoning_context)
+    outcome = LLMReasoningPipeline(MockProvider([json.dumps(reasoning)])).reason(reasoning_context)
+    assert outcome.response is not None
+    enriched = enrich_output_row(row, outcome.response)
+    assert enriched["allocations_json"] == row["allocations_json"]
+    assert enriched["unallocated_budget_usd"] == row["unallocated_budget_usd"]
+    assert enriched["decision_metrics_json"] == row["decision_metrics_json"]
+    write_output(root / "synthetic_reasoned_output.csv", [enriched], {"synthetic_case": Decimal("20")})
