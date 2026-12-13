@@ -1,0 +1,50 @@
+{
+ "requests": 500,
+ "request_kinds": {
+  "signed_unit_value": 6,
+  "planning_deck": 34,
+  "general": 36,
+  "single_edit_claim": 30,
+  "minimum_outcomes": 40,
+  "past_reference": 38,
+  "breakdown": 44,
+  "priced_test": 20,
+  "assignment_audit": 12,
+  "fixed_block": 20,
+  "launch_review": 20,
+  "placement_cue": 20,
+  "current_capacity": 34,
+  "reported_discrepancy": 12,
+  "peer_reference": 19,
+  "placement_handoff": 42,
+  "audited_share": 10,
+  "shared_cap": 18,
+  "ab_review": 18,
+  "draft_question": 16,
+  "signed_reconciliation": 2,
+  "new_still_brief": 1,
+  "fixed_options": 2,
+  "address_check": 2,
+  "language_test": 2,
+  "bounded_rate": 2
+ },
+ "tool_calls": 6596,
+ "intents_refereed": 33,
+ "creative_checks_decided_by": {
+  "models": 124
+ },
+ "second_opinions": {
+  "same plan": 446,
+  "other ads": 44,
+  "same ads, other amounts": 10
+ },
+ "explanations": {
+  "first_try": 499,
+  "second_try": 0,
+  "rules": 1,
+  "restored": 76
+ },
+ "model_calls": 520,
+ "wall_seconds": 5.42,
+ "output_sha256": "e4972ff469f9c9fcc89e2e39587239b8a7c169eb57524a7ca26cc447663e9132"
+}

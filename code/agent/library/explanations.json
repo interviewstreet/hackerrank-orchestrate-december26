@@ -1,0 +1,7016 @@
+{
+ "00105b980c1e33b840800f5f": {
+  "case_id": "case_178",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "004d234f10fda6e8e1f78231": {
+  "case_id": "case_358",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": []
+ },
+ "005663f46e838036bde23930": {
+  "case_id": "case_247",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "00a01d8ef4c924984c9e2248": {
+  "case_id": "case_459",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ "010b9eb0e642352fe0cc5ea3": {
+  "case_id": "case_383",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "038ebebab256da3a74ff12f0": {
+  "case_id": "case_162",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "038eeaa5263b44e7a44db086": {
+  "case_id": "case_311",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "042b6a6663821b1a59a717bc": {
+  "case_id": "case_21",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "04837abd2d46637920b006cb": {
+  "case_id": "case_04",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "04cf69ca34d859ec53b07fb4": {
+  "case_id": "case_567",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "04e4b9138eb4859beceab5cb": {
+  "case_id": "case_495",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "0580f61578d38cb0aa214efc": {
+  "case_id": "case_537",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "0591e4f22a4b5555908c900d": {
+  "case_id": "case_435",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "06b5ba08f69249dfa6e3839d": {
+  "case_id": "case_254",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "07470ae8f9aeff4f5b10635f": {
+  "case_id": "case_85",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "074856e1fe1ef0d0c2bcf4d6": {
+  "case_id": "case_581",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "07f11c8fee08901ccaa6313a": {
+  "case_id": "case_274",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "084904992d80bcb3bf4cd82c": {
+  "case_id": "case_202",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "086670b3851d93327461aaed": {
+  "case_id": "case_201",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "090a9da7dac215d70e731f18": {
+  "case_id": "case_305",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ "091a026d903d2ef6f54f6360": {
+  "case_id": "case_585",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "09c487aad54077409a8dbda0": {
+  "case_id": "case_642",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4
+  ]
+ },
+ "09dcc0d2d42d6fd07599ec16": {
+  "case_id": "case_90",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "0a817092bcec73b53c2b3a30": {
+  "case_id": "case_231",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "0b67eb5eab77bb753b02ed3f": {
+  "case_id": "case_55",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "0ba31df8124a3157482a5d25": {
+  "case_id": "case_15",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "0c435c5e646f55c950d10b24": {
+  "case_id": "case_323",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "0c598a366e869b04bff99d09": {
+  "case_id": "case_240",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "0d4592f7d0d4309f72a55875": {
+  "case_id": "case_261",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "0ff18983a8493a6848d406f4": {
+  "case_id": "case_91",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "100e9175b8f054226c7c92da": {
+  "case_id": "case_161",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   1,
+   5,
+   6,
+   7
+  ]
+ },
+ "1037ab93967d09be1f709301": {
+  "case_id": "case_535",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "1064f0b4151b3151dd4623b7": {
+  "case_id": "case_243",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": []
+ },
+ "110b5bce0050cb282749de8b": {
+  "case_id": "case_317",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "11bd02fa9820f8cf4ed17d0a": {
+  "case_id": "case_318",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "11d890481885ecbb2d36b074": {
+  "case_id": "case_59",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4
+  ]
+ },
+ "11eec87830ba031951edc8f3": {
+  "case_id": "case_568",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "121d7e3718ea0249b79f73f0": {
+  "case_id": "case_545",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   3,
+   4,
+   6
+  ]
+ },
+ "12257c62d30a760d4a9dce1b": {
+  "case_id": "case_600",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   6,
+   7
+  ]
+ },
+ "1338acd7e5588b4c1aca68a2": {
+  "case_id": "case_452",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "1341f77306fcd2527b9d8626": {
+  "case_id": "case_622",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "1344b18340c98da4a6cda1c2": {
+  "case_id": "case_267",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "1390378b6bc6b2ccf4bff848": {
+  "case_id": "case_429",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "14bcf97d87234b067b8b7daa": {
+  "case_id": "case_516",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "14f3f401d0c98879578d4459": {
+  "case_id": "case_603",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "151f66f54b373ab235a186fa": {
+  "case_id": "case_448",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "15959ea9727766a1c6991d56": {
+  "case_id": "case_639",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "15d19be2fd8b9b1fbb49fff6": {
+  "case_id": "case_618",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   5,
+   6
+  ]
+ },
+ "160fd9dc446213dca699b545": {
+  "case_id": "case_245",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "1622b0c3fdb6da235a3f5617": {
+  "case_id": "case_596",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5
+  ]
+ },
+ "16f7bafbd34e9e01a3a01518": {
+  "case_id": "case_592",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "1752400e3f0058b3b6ffe43a": {
+  "case_id": "case_156",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "18bcc10d0634afde6254ef14": {
+  "case_id": "case_631",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "18caed732abfab7a6f7e0af6": {
+  "case_id": "case_637",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "19e0dc3a0f3e5b9f1081d529": {
+  "case_id": "case_212",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "1c6d4e6697702f8a80b351a7": {
+  "case_id": "case_235",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "1c89f6051ac3eb6c7ad5972a": {
+  "case_id": "case_436",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "1cde68b34d23d6b97738b326": {
+  "case_id": "case_561",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   1,
+   3
+  ]
+ },
+ "1d92bc7be59cca6af7638ec5": {
+  "case_id": "case_388",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   6,
+   8
+  ]
+ },
+ "1e4214696045aa002d0fc298": {
+  "case_id": "case_218",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": []
+ },
+ "1e8b5ab822bd36fc193bd0b9": {
+  "case_id": "case_399",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   1,
+   3
+  ]
+ },
+ "1e8bb99e3bceeff9f080c2c6": {
+  "case_id": "case_360",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "1eea787b6987f553795b380e": {
+  "case_id": "case_520",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "1f7f6018abfad883f6b2a972": {
+  "case_id": "case_456",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   8
+  ]
+ },
+ "201dd0d43b27793ea8da1f47": {
+  "case_id": "case_24",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "207f6b9aafc53e8102b91323": {
+  "case_id": "case_443",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "214efd082e72b2f1b2dbb3bd": {
+  "case_id": "case_536",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   5,
+   6,
+   7
+  ]
+ },
+ "217572559453402980385a54": {
+  "case_id": "case_415",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "226380d529b51cce0aeafee3": {
+  "case_id": "case_312",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "231087f677909ffd670f7040": {
+  "case_id": "case_297",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   5
+  ]
+ },
+ "23b0d05036478d375def9a0c": {
+  "case_id": "case_195",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   4,
+   6,
+   7
+  ]
+ },
+ "247f4ee3e0cbb0c3372ccd18": {
+  "case_id": "case_354",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "24c399df115e2d36d6e712bf": {
+  "case_id": "case_604",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "24e2629d226c97608eeaaf0f": {
+  "case_id": "case_32",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "250a380cec7cd2215a231c2d": {
+  "case_id": "case_531",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "2599f6aba8958a540bf0e8f0": {
+  "case_id": "case_551",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "25a718858f68032ff9f535d5": {
+  "case_id": "case_189",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "2622e99a8e9aa31cc08961a2": {
+  "case_id": "case_411",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "263427c2ac2094d492d104cf": {
+  "case_id": "case_285",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "2668bdafb3499f2c6a14cf3b": {
+  "case_id": "case_613",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "26bdacdeaebbdbc738a51ecf": {
+  "case_id": "case_434",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "276c93fef5ea60e08c7f2598": {
+  "case_id": "case_384",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "2799b3e9472b5041d672ae6a": {
+  "case_id": "case_372",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "27d178ae4e5c13977c109bf3": {
+  "case_id": "case_392",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "2850f97445a25613921d564c": {
+  "case_id": "case_109",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "28a79fb13cfcfb10284c7957": {
+  "case_id": "case_241",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ "2913a711389bd0a966ced916": {
+  "case_id": "case_276",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "296956166c1f0ebd31ebea54": {
+  "case_id": "case_416",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "2a12944fa82841b015b27f17": {
+  "case_id": "case_88",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9,
+   11
+  ]
+ },
+ "2a26c3f06506c9bc5dbaecab": {
+  "case_id": "case_433",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   4,
+   5,
+   6
+  ]
+ },
+ "2a2acc93e0886a2e80614055": {
+  "case_id": "case_18",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "2b19948c8744025f9bece2f2": {
+  "case_id": "case_449",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ "2bd56de193c872ddb3e8cf97": {
+  "case_id": "case_554",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   1,
+   6
+  ]
+ },
+ "2bf7717e4709512f82f42c40": {
+  "case_id": "case_389",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "2c3a191da3045d1af0020c21": {
+  "case_id": "case_367",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "2c412143c676eb8d2fcda465": {
+  "case_id": "case_291",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4
+  ]
+ },
+ "2c454e8155b291bb96c3cb53": {
+  "case_id": "case_208",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "2d2d987346a907eb22dda4fe": {
+  "case_id": "case_468",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "2d3778b87450cbf5b8a0b936": {
+  "case_id": "case_590",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "2d38e59b0a6526b89dfa32e2": {
+  "case_id": "case_593",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "2e174a25fd61dd08626d0e23": {
+  "case_id": "case_543",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "2e52261902fbb1be204f2f4a": {
+  "case_id": "case_528",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "2e9864499dee667f0881c434": {
+  "case_id": "case_173",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "2ef1445640f7c87a0455fd74": {
+  "case_id": "case_316",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "2f23dc37ac2716c2dbc695f3": {
+  "case_id": "case_02",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "2f53eca6bbdc3957e2809209": {
+  "case_id": "case_147",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "2fb420818e1f90551d62d6da": {
+  "case_id": "case_315",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "30a07c616e67fdb94faa60f3": {
+  "case_id": "case_534",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "30a5c9e61dde104bc1220e64": {
+  "case_id": "case_394",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   6,
+   7
+  ]
+ },
+ "30bbb9fa56989ef32d8be303": {
+  "case_id": "case_219",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5
+  ]
+ },
+ "311e1675e6552f0fa20565ee": {
+  "case_id": "case_361",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "31594f0ca2e5cd94afe51802": {
+  "case_id": "case_29",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "315e0ee49b54bdd3aff1b695": {
+  "case_id": "case_352",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "31b6889e1d86ebaacb9614b2": {
+  "case_id": "case_595",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "31d02b8a66ccf5658a3ea89b": {
+  "case_id": "case_282",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4
+  ]
+ },
+ "3367df34dd69de66c258dbc9": {
+  "case_id": "case_61",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "336d8101d3dbc0a0ccdd0193": {
+  "case_id": "case_197",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "343eb0541b0153e600eb517e": {
+  "case_id": "case_170",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "352122be1badb863fd1bc198": {
+  "case_id": "case_27",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "36daeaa4f8b6d69fc7e47e13": {
+  "case_id": "case_460",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "379799054a8f70ce64aa2fee": {
+  "case_id": "case_628",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   4,
+   6
+  ]
+ },
+ "37eb99d2f8d86e8b9c1d8d40": {
+  "case_id": "case_298",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "38301fee4ba7809c366e187d": {
+  "case_id": "case_11",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "38323b078637ba3fdd3a0e9f": {
+  "case_id": "case_304",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "388de1e5320e95c99115247a": {
+  "case_id": "case_17",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": [
+   5,
+   6
+  ]
+ },
+ "391350d29b1d8b7a5768b447": {
+  "case_id": "case_101",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "396a1713edf144022e89fb16": {
+  "case_id": "case_547",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "39b4dcf3474cb75ebf6ed187": {
+  "case_id": "case_339",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   5
+  ]
+ },
+ "39dfbd42d8f57a72a5823df5": {
+  "case_id": "case_64",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "3a7a555840c9d39eb08966e7": {
+  "case_id": "case_632",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "3c30a05245bbf62254059dc6": {
+  "case_id": "case_303",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "3cc0af2b19f511d11db0803e": {
+  "case_id": "case_288",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "3ce2f1533fb928e4d603cca5": {
+  "case_id": "case_515",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "3d2adc300a2eabe9ca3eaaa3": {
+  "case_id": "case_385",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "3d9349a42faec627273f7e15": {
+  "case_id": "case_199",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "3df5169338a956a53912fe4a": {
+  "case_id": "case_481",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": []
+ },
+ "3e960ede3cd295e378c8ccd6": {
+  "case_id": "case_599",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "4085b014d7ffc4c3ff852e24": {
+  "case_id": "case_08",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "40e1bc7e3772bbdde5e3dd54": {
+  "case_id": "case_406",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "40f13f928d31c1736ea846f0": {
+  "case_id": "case_281",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "4174ed687092d2f4122ae5f1": {
+  "case_id": "case_293",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "4176c80ab6e7987799ddee44": {
+  "case_id": "case_432",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "41851d2cdf89418495845ca0": {
+  "case_id": "case_464",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "429d6105f1c47b42c2b8c56d": {
+  "case_id": "case_408",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "44506ba1e569e254303e66ec": {
+  "case_id": "case_397",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   6,
+   8
+  ]
+ },
+ "4465f16cdb5cd8c4afd94c88": {
+  "case_id": "case_213",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "44987499dcda1c88b969318f": {
+  "case_id": "case_413",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "453ebdf47520433b7fe6d6d4": {
+  "case_id": "case_453",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "46659b95a992d5e2f9ce7817": {
+  "case_id": "case_12",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "46d06a4c441f9c2955d63073": {
+  "case_id": "case_422",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "47519a56623281343d2aa236": {
+  "case_id": "case_296",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "47fb13faf34125908115f62c": {
+  "case_id": "case_329",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "4816c1bc325d6ee14163c51d": {
+  "case_id": "case_446",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "48b97e6a5e8b55ee88fb215d": {
+  "case_id": "case_610",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "48c3b8ad204fe6338a8cef82": {
+  "case_id": "case_215",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "490b48755cd3f401a9307e13": {
+  "case_id": "case_139",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "4993cda00385333275354d96": {
+  "case_id": "case_473",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "4a63a3262264c96db330990b": {
+  "case_id": "case_221",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "4b0ac93022bbc40c67fb196a": {
+  "case_id": "case_25",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "4b9074ce9ca4112af10a583c": {
+  "case_id": "case_591",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "4c572b91653bfa34e70b0a8c": {
+  "case_id": "case_606",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "4daa087d252de108e1a931da": {
+  "case_id": "case_314",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "4db0d1eb61a98123b445db59": {
+  "case_id": "case_58",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4
+  ]
+ },
+ "4f10b351009c2589f9fbdac0": {
+  "case_id": "case_638",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ "50fb472e18c6a0def7af7ee6": {
+  "case_id": "case_635",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "513b9483f83a80694c221cca": {
+  "case_id": "case_180",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": []
+ },
+ "513ba5da2da568ddf4b3937b": {
+  "case_id": "case_169",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "51ff76077736e412781c306e": {
+  "case_id": "case_332",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "5269a27af140df6669d06127": {
+  "case_id": "case_268",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   6,
+   8
+  ]
+ },
+ "52bf3ca03cec08e8d169349d": {
+  "case_id": "case_114",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "532a01025484a2f139962c56": {
+  "case_id": "case_300",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "5375da38abeca762b73a7f52": {
+  "case_id": "case_417",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "53a4c77a4a157f2f7bed08d9": {
+  "case_id": "case_87",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "53ddcb606fb855de5fe8c7f4": {
+  "case_id": "case_409",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   2,
+   5,
+   8
+  ]
+ },
+ "54277b1429e44e9efb378f26": {
+  "case_id": "case_379",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   5,
+   6,
+   7
+  ]
+ },
+ "55aad1c50a91095de31f8c3d": {
+  "case_id": "case_54",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "55eb9641792b0b947978f315": {
+  "case_id": "case_370",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "563e016edd767bb9ddeb0244": {
+  "case_id": "case_569",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "5719f02de594052dcead330a": {
+  "case_id": "case_523",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "572867d587a24acdc56aaae0": {
+  "case_id": "case_299",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": []
+ },
+ "5732c093d05b7750c8409737": {
+  "case_id": "case_73",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "587d1b51c9fc79c83c4b6f71": {
+  "case_id": "case_65",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "58a3ea2f57bd8cd573ecfdcd": {
+  "case_id": "case_346",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "598b831cc835e560032b1c42": {
+  "case_id": "case_100",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "59cc0f3542befa1522c552b8": {
+  "case_id": "case_550",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "5a0e5a800221f1f81db14885": {
+  "case_id": "case_155",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "5a6672f93c59bafbcd048263": {
+  "case_id": "case_224",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   6,
+   7
+  ]
+ },
+ "5ab22dbe06889df54e306cca": {
+  "case_id": "case_365",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "5afe173b64228f2e38f8446e": {
+  "case_id": "case_490",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "5b292488ef596e952f57d46d": {
+  "case_id": "case_519",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "5b7af9895c2b50627628cf53": {
+  "case_id": "case_106",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "5bad8ee684dd606b1c4e1061": {
+  "case_id": "case_313",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   5,
+   6
+  ]
+ },
+ "5c29f3ab18341fbc871742f9": {
+  "case_id": "case_148",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "5e831fd9da2f0e8ca75aed62": {
+  "case_id": "case_43",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "5eae14550e223957668cd71f": {
+  "case_id": "case_118",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "5ed09f3e5228c8a75267f28d": {
+  "case_id": "case_612",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "60ff1c9cfda3a1bcd9f14669": {
+  "case_id": "case_470",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "618025e0e021f49b8b280642": {
+  "case_id": "case_393",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "62604ebabe1a1a490b1acefe": {
+  "case_id": "case_52",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5,
+   7
+  ]
+ },
+ "62b14c98fd8c84deb94a8b6a": {
+  "case_id": "case_233",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "62ccc04ec3e3e809b0fe82e2": {
+  "case_id": "case_01",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "6321c199ea1008437fd02e9b": {
+  "case_id": "case_374",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "63f85024507506bee554fd39": {
+  "case_id": "case_34",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "63f86f6512fe50eaeaf6613b": {
+  "case_id": "case_47",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "64ab4ffb33308ea24ba9e8ad": {
+  "case_id": "case_457",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   5,
+   7
+  ]
+ },
+ "64cd3f13fe70785267651051": {
+  "case_id": "case_277",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "6528cddab9461740e2a7fc05": {
+  "case_id": "case_115",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "653934156d1478a1462860da": {
+  "case_id": "case_355",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ "6587e2993dbc178515225200": {
+  "case_id": "case_172",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "6593d03bc997704100152e9b": {
+  "case_id": "case_117",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "65da413c922c8e9bf68a5adc": {
+  "case_id": "case_196",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "65f9de42f1a74f65088c233b": {
+  "case_id": "case_577",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "6651dfc25f41e9d9ff34441c": {
+  "case_id": "case_505",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "66ae04ce1788f45853c43ba1": {
+  "case_id": "case_05",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "677128b03c564485ddaaa4b4": {
+  "case_id": "case_302",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "6842a8e2b1db0b5fdfafa419": {
+  "case_id": "case_14",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "68512e84d984c5f225cd0f8d": {
+  "case_id": "case_16",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "68bf59e458a1d5237aadf3ff": {
+  "case_id": "case_33",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "68dcc7e400b718a9bf269b12": {
+  "case_id": "case_273",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "69b1aea6ccb83619078857f7": {
+  "case_id": "case_188",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "69bc58bf7a9e86903269065b": {
+  "case_id": "case_112",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "69ceed1efb22f11077154720": {
+  "case_id": "case_507",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": []
+ },
+ "6a3d9648014efa91330844c1": {
+  "case_id": "case_427",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "6a6ebe57b9873cd9763d71a4": {
+  "case_id": "case_60",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "6bf5a01477f5843a25d3eb7d": {
+  "case_id": "case_122",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "6c2baf7874f7d0cb6abebb48": {
+  "case_id": "case_454",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   8
+  ]
+ },
+ "6c33e9292b9af31fb9b08d4c": {
+  "case_id": "case_625",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "6c74d6b0dba4101cb1b6896d": {
+  "case_id": "case_580",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "6cc785bea8f47c042c4d8412": {
+  "case_id": "case_601",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "6d0ad5124530df29c88220ae": {
+  "case_id": "case_320",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   6,
+   7
+  ]
+ },
+ "6d6be12ff015c485ab85f0ef": {
+  "case_id": "case_76",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "6d9679ae9a607e705dbab906": {
+  "case_id": "case_128",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "6e9232be52cbfa4b973e983f": {
+  "case_id": "case_35",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "6f5a202c685eb2c86d2649f0": {
+  "case_id": "case_23",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "6fb256f561adfdfc644b3ab1": {
+  "case_id": "case_226",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "701105b3d41e7df1a739664c": {
+  "case_id": "case_250",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "70859cd29d6417f979aefe7d": {
+  "case_id": "case_483",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "711bc0b42493700f6f28242a": {
+  "case_id": "case_210",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "71240a10265e1eedcbdb7aa2": {
+  "case_id": "case_387",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "71405425937caf9be8eeca04": {
+  "case_id": "case_82",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "718500dd119c21b48972901f": {
+  "case_id": "case_500",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "71925694a5d4c7b87c1aae86": {
+  "case_id": "case_86",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "71af874b7fe2cba7b554354e": {
+  "case_id": "case_521",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": []
+ },
+ "725146957043ae1dbd7770bb": {
+  "case_id": "case_391",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   8
+  ]
+ },
+ "725f3fb7d9c2c917cbbab352": {
+  "case_id": "case_548",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "7313920e8037ca56aedb2b1a": {
+  "case_id": "case_421",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "74597faff0f885e296ed2be4": {
+  "case_id": "case_135",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "7483342f2c76d2f38ab6f826": {
+  "case_id": "case_217",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "752a53214ccb76ca0dc409cb": {
+  "case_id": "case_131",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "7600ec82b490f116eb3a1ea2": {
+  "case_id": "case_209",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "76a7f3eb29cad0247ed71919": {
+  "case_id": "case_340",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "7717cbdae48e8f4e38fbaa72": {
+  "case_id": "case_283",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "774c1b3e3ac2efb306e0b503": {
+  "case_id": "case_272",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "775d6ccd884ba70532fe9291": {
+  "case_id": "case_477",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "784d1b62fcb8d8d60c129728": {
+  "case_id": "case_164",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "791ba01ef5ead32c7cdd0941": {
+  "case_id": "case_102",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "7940382b6d56245552e6ee51": {
+  "case_id": "case_138",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "796f139c0602fd91ecb078bd": {
+  "case_id": "case_205",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   4,
+   5,
+   6
+  ]
+ },
+ "7a67a74d4dcf700a1b4cd760": {
+  "case_id": "case_234",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "7a6c76ab067b7fde0106fd0f": {
+  "case_id": "case_75",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "7a7b67e53f3c036bdaefd2b5": {
+  "case_id": "case_588",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "7c04c1cbf993dff0fbb1c1c8": {
+  "case_id": "case_207",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "7cb8b8a2746a27e9d8de9607": {
+  "case_id": "case_249",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "7d6f6a4aa7a4e7301f837bf9": {
+  "case_id": "case_619",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "7e2564b49deae7051974f27b": {
+  "case_id": "case_375",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "7e8857265f237c88a9c298a0": {
+  "case_id": "case_126",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "7e9b718da56b61d6be983b00": {
+  "case_id": "case_412",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   1,
+   3,
+   5,
+   6
+  ]
+ },
+ "7ea6c2b235b6b577e8852543": {
+  "case_id": "case_06",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "7ecea9e43c31852a397072b6": {
+  "case_id": "case_552",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "80a098b885527b171e42400d": {
+  "case_id": "case_482",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "80cd93e73aa3325b251aa3d8": {
+  "case_id": "case_09",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "814c8719c9cf50320ef21c15": {
+  "case_id": "case_501",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "814f3f542aa1a823283caead": {
+  "case_id": "case_636",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "81eb4026f09d17a377f718d9": {
+  "case_id": "case_348",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "81ed6a6ac327e0014fd55498": {
+  "case_id": "case_472",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "82256b32069c2e70d0c7a5bd": {
+  "case_id": "case_232",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "84aecb6f795bcd98318b24cc": {
+  "case_id": "case_426",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "850548a0b554f62dccf26521": {
+  "case_id": "case_624",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "852459dbf4677da9e94159fc": {
+  "case_id": "case_78",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "855e0aac9a539c452ecb047a": {
+  "case_id": "case_559",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "855e732f341f243cc5b484b5": {
+  "case_id": "case_597",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   3,
+   4,
+   6
+  ]
+ },
+ "8570cffb8b933176e2523a19": {
+  "case_id": "case_153",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "85d15be8b752c5fcb4747bde": {
+  "case_id": "case_270",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "85f45560eff446a1279204e9": {
+  "case_id": "case_77",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "85ffb8e9adaf07b937845322": {
+  "case_id": "case_562",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "8657f9a66d1759e0e7f3bb89": {
+  "case_id": "case_158",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "8796f31f2af6cbff5ed19b44": {
+  "case_id": "case_514",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "87b3d59a1fae52788563f1b4": {
+  "case_id": "case_382",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "87e111f23ddf68566f75346c": {
+  "case_id": "case_294",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "8892993936a2b192fdb89029": {
+  "case_id": "case_589",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "88c0311e67cb60e3d7bf16a8": {
+  "case_id": "case_529",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "8923a43da9cd2af9ed84e42b": {
+  "case_id": "case_20",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "893261e74bbb9831dee7c054": {
+  "case_id": "case_425",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "89449bcc09e62462f004e709": {
+  "case_id": "case_532",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "89a943a4a0f1b5b3211742bc": {
+  "case_id": "case_447",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "8a048b89142504a7f3869d9e": {
+  "case_id": "case_37",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "8a60110facc00d7c47b6a8cb": {
+  "case_id": "case_134",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "8b2206b4592374e7e8a94ffd": {
+  "case_id": "case_471",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "8b51ab2e8800162d52fc8f79": {
+  "case_id": "case_390",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "8b5e1c4913e50f3ce0f0c1a7": {
+  "case_id": "case_74",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "8b7d1a7f97b29a729571c887": {
+  "case_id": "case_522",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   3,
+   4,
+   6
+  ]
+ },
+ "8cc09b853d6745293dca18e4": {
+  "case_id": "case_140",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "8ddb1ff9aeaa5062c9edee26": {
+  "case_id": "case_244",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "8e23f9e17384875182f2a5cd": {
+  "case_id": "case_396",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "8e9b45eb011f3b6848c3994d": {
+  "case_id": "case_441",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "8ece2e3a3a47e896e1d89bc3": {
+  "case_id": "case_49",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "90381b03306da30fd8b684a9": {
+  "case_id": "case_182",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "910e572baf4b9a590d5481d4": {
+  "case_id": "case_13",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "925533b0ed250d9746de99d1": {
+  "case_id": "case_517",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "9257c2ddccf6216d6fc2efaf": {
+  "case_id": "case_614",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "926b4f5fc058de079b1d63fb": {
+  "case_id": "case_308",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "92e9ceef1b9af240263c3cc9": {
+  "case_id": "case_44",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9312a76f3a957f0edb4387f8": {
+  "case_id": "case_431",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9334dbed731b27e39630c669": {
+  "case_id": "case_127",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "93895f6e093b0c12b458fa89": {
+  "case_id": "case_328",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   5,
+   6
+  ]
+ },
+ "93b1a4cf676afb77054d7ad0": {
+  "case_id": "case_607",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "93b1f90e4eea9bb5b1892089": {
+  "case_id": "case_525",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "9423bd7c69b6d9835494f364": {
+  "case_id": "case_438",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   1,
+   4,
+   5
+  ]
+ },
+ "947e296fbc6034390b720c3f": {
+  "case_id": "case_634",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "950b4e08dd8e636c7b35e681": {
+  "case_id": "case_319",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   5,
+   6
+  ]
+ },
+ "95442d1a0feb666632dd58a2": {
+  "case_id": "case_322",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": []
+ },
+ "954d1f519803ec2bd3ffa034": {
+  "case_id": "case_237",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "95bcd1ebc5abb1261b945f76": {
+  "case_id": "case_168",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "95c270013811cc1865b619e0": {
+  "case_id": "case_461",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "95dadb1bdee94cd17733d8c0": {
+  "case_id": "case_343",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "9691e1b6eedec68444974e51": {
+  "case_id": "case_103",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "96fac81a594d60e8ae64e959": {
+  "case_id": "case_38",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": []
+ },
+ "971b82b19fbdfc310319064d": {
+  "case_id": "case_62",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "971ca014a3278dbab7d5ab41": {
+  "case_id": "case_63",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9766d6a0e31f759b43fb8601": {
+  "case_id": "case_184",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "979dec40aa775dcd181e7ec7": {
+  "case_id": "case_602",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "97d4fea049501aa36a3658ad": {
+  "case_id": "case_336",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "9958a11f8594aa25f1a6183c": {
+  "case_id": "case_533",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   6,
+   7
+  ]
+ },
+ "996fb79f9cd7a130e14ea3a1": {
+  "case_id": "case_266",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "9a34870d673711cee1687363": {
+  "case_id": "case_93",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ "9a351b8ab3480bab5c818ac6": {
+  "case_id": "case_571",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "9a4e8f1ae93b16ebe39b5d70": {
+  "case_id": "case_258",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "9ae7537d7dacc78f5125d401": {
+  "case_id": "case_253",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "9c99e91e1a0f84aa27099f66": {
+  "case_id": "case_200",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "9c9ada644e1c2e2663b025a5": {
+  "case_id": "case_94",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "9d8b9583bfb4215ab113df43": {
+  "case_id": "case_111",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9e159abae90d0a6b42761d44": {
+  "case_id": "case_160",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "9ea43fc0b7c44199633e3c8d": {
+  "case_id": "case_395",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9ebcccda55d9c577f70c4eb6": {
+  "case_id": "case_183",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9f3a790ce76629ac9676289a": {
+  "case_id": "case_228",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "9f3f1b3eb225257730b05ae3": {
+  "case_id": "case_333",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "9f4edb72b03e1528c4b261d3": {
+  "case_id": "case_555",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "9f5d5e391fae183a19d6d3e9": {
+  "case_id": "case_574",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "9ff50098d4d55fd46bd87c57": {
+  "case_id": "case_198",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "a13fab2c7d47ad858def6748": {
+  "case_id": "case_121",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "a151511216e9e65bb96c1b87": {
+  "case_id": "case_485",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "a1cd297a4395bc762156236c": {
+  "case_id": "case_57",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "a2150f8de2358e3dd5c627de": {
+  "case_id": "case_556",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "a21ca385c170691a6e769814": {
+  "case_id": "case_72",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "a23694980efc44921e62585f": {
+  "case_id": "case_256",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "a3caf02d95c69fd79daa9740": {
+  "case_id": "case_402",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   4,
+   6,
+   7
+  ]
+ },
+ "a3ef5bf013dafe59c0998f05": {
+  "case_id": "case_28",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "a4c77b258ce5a64ad3d6ea57": {
+  "case_id": "case_124",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "a4d0b609122be49d9b99617b": {
+  "case_id": "case_575",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "a4f0ad8c474814c2019f7a72": {
+  "case_id": "case_331",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "a5d467c7f41ecdaf8c5feea3": {
+  "case_id": "case_152",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "a635c06cedf4f4378e3eeb55": {
+  "case_id": "case_565",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   1,
+   3,
+   5,
+   6
+  ]
+ },
+ "a64e128f98bfc2e743fb4ab0": {
+  "case_id": "case_113",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "a6d0712573629d629d6c7f94": {
+  "case_id": "case_579",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "a6e23166666484ac2a0981f2": {
+  "case_id": "case_157",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "a712e805bae47aea0743de92": {
+  "case_id": "case_643",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "a79f15d1c5bd765ff6bf59e0": {
+  "case_id": "case_289",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "a9100e859d5e631339a43b75": {
+  "case_id": "case_518",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "a999e69d5598358288f2fe8b": {
+  "case_id": "case_287",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "aaea8e106ab1f4f217f5868e": {
+  "case_id": "case_492",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "ab6bcf5f8d105d64fbee4cba": {
+  "case_id": "case_578",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "ac88ce609d192e11d12f5f9a": {
+  "case_id": "case_145",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "acb4c332a5af6d29b1a41704": {
+  "case_id": "case_608",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "acc559505f0f97acf5c6f6fe": {
+  "case_id": "case_609",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   3,
+   4,
+   6
+  ]
+ },
+ "acca91e6092eec70577f0ce2": {
+  "case_id": "case_309",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "ad1eb53fc1dd484a931fb7a3": {
+  "case_id": "case_621",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "ad68dcbbb56eaaffc49ed76d": {
+  "case_id": "case_211",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "adcd643e0787b42e2056cc53": {
+  "case_id": "case_419",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "adf261e9ec3d1b217b40d529": {
+  "case_id": "case_263",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "ae131a3942c1b767b096e59d": {
+  "case_id": "case_143",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "ae3dce935e238dfac6c78e77": {
+  "case_id": "case_629",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "ae778a2d9cec7aa3146d829c": {
+  "case_id": "case_465",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   6
+  ]
+ },
+ "ae8250e389d34e0fccc865d0": {
+  "case_id": "case_378",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "af4cb2adbcd8d7fc440d9134": {
+  "case_id": "case_366",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "afceb9f89a8d99f32f28ea8e": {
+  "case_id": "case_440",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "aff9435014140524c7fbc368": {
+  "case_id": "case_462",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "b0ae8d6a8b674606e4523570": {
+  "case_id": "case_376",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   5,
+   6,
+   7
+  ]
+ },
+ "b0e031406f878273312c884f": {
+  "case_id": "case_07",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "b173d2606b56e97b3585b93f": {
+  "case_id": "case_119",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "b1a445871e283b3809d45411": {
+  "case_id": "case_22",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "b24b093587a5a681f4d1aaa8": {
+  "case_id": "case_488",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "b2e933bdfaf6530bd277c324": {
+  "case_id": "case_584",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "b3d2e761fa90cd3a6bddccdd": {
+  "case_id": "case_400",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "b3e86db54a85b7c5b59946f2": {
+  "case_id": "case_275",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   4,
+   5,
+   6
+  ]
+ },
+ "b3f50789a06f5ddd479a8b41": {
+  "case_id": "case_31",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "b41aecf9c5c424018771ce30": {
+  "case_id": "case_466",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "b440a2c12b737a48c837d740": {
+  "case_id": "case_377",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "b54fb7ed6e9c4465a3438c1a": {
+  "case_id": "case_347",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "b5d931668708243ef8747c4b": {
+  "case_id": "case_149",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "b66349fcf295738c310974b3": {
+  "case_id": "case_10",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": []
+ },
+ "b7bddbee0d07c94ddcbaac19": {
+  "case_id": "case_257",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "b7fe605f5a5529d6ce9d28ec": {
+  "case_id": "case_640",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "b854e7a189ea6abfecc1aca8": {
+  "case_id": "case_99",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "b89beea0a197c87757022781": {
+  "case_id": "case_498",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   3,
+   4,
+   6
+  ]
+ },
+ "b8e0da6dd3fa69440419c5ae": {
+  "case_id": "case_469",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "b971b82dd2ff0cae8fe0d0f0": {
+  "case_id": "case_641",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "bb82265db504af1112f8be55": {
+  "case_id": "case_216",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "bc0432fc741eda4a9ca90099": {
+  "case_id": "case_190",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": []
+ },
+ "bc652b73a96f1155a07366d2": {
+  "case_id": "case_407",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "bde13e0f60cbd3a29df1b146": {
+  "case_id": "case_414",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "be2784c19e69c9ed4468c922": {
+  "case_id": "case_225",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "bee3c221d77b29b5ddaa239a": {
+  "case_id": "case_36",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "bf2e4a920e49ab55ee63ee29": {
+  "case_id": "case_450",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "bfc4e6a3e1b1a4ceb93fe36e": {
+  "case_id": "case_26",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "c0a18b64304a530f180f0f95": {
+  "case_id": "case_222",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "c1129dbfdcc38e8f338e23a3": {
+  "case_id": "case_491",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "c13d71dda063cc094e5b4f4c": {
+  "case_id": "case_351",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "c22c4bdf17125b57f65a36bd": {
+  "case_id": "case_214",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "c22db9de5c3afb29a3fdc6e0": {
+  "case_id": "case_467",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "c33b87ca659afa162bb8d18d": {
+  "case_id": "case_307",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "c373a73b2b0d89ad04fa61aa": {
+  "case_id": "case_398",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "c502d602fdf136afac9f0837": {
+  "case_id": "case_246",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "c585114c74f0568ef7af5c85": {
+  "case_id": "case_586",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "c5e705eb481d3aec399828da": {
+  "case_id": "case_123",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "c5f7e6166d38f1cbf6b928e8": {
+  "case_id": "case_295",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "c6671bffc249016231bbc4d5": {
+  "case_id": "case_362",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "c6fc5a90be1f8871c1c40fae": {
+  "case_id": "case_41",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "c80163ed57ef03c075acd08c": {
+  "case_id": "case_557",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "c815fc9d4b0fbd898d6e1e1c": {
+  "case_id": "case_80",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "c881555df9be07079f9eecae": {
+  "case_id": "case_573",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "c8c2dadc11baab01a789c308": {
+  "case_id": "case_19",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "c9725fd9958f9dbfe7271c12": {
+  "case_id": "case_542",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "c9b0669ffe3d6b90d71c5fb0": {
+  "case_id": "case_513",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "caa271e1a87bcaef44b61dc3": {
+  "case_id": "case_499",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "cb0ce8f765da7e9db205e410": {
+  "case_id": "case_626",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   2,
+   4
+  ]
+ },
+ "cb14860ae7862a0b479672fc": {
+  "case_id": "case_617",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "cb87d4f9fea70f5979ba5c72": {
+  "case_id": "case_236",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "cbd660b1e4c8740cc74002f2": {
+  "case_id": "case_48",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "cbf41f5f29240cfb47ca62e4": {
+  "case_id": "case_430",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "cc12b0f4a4ab21bc191ee3a4": {
+  "case_id": "case_546",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "cc7e12ab7fd7d0f646aac1fe": {
+  "case_id": "case_337",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "cca019f77a5d0594b7dcc38f": {
+  "case_id": "case_30",
+  "source": "gemini-3.8-flash",
+  "call": 462,
+  "attempt": 1,
+  "keep": []
+ },
+ "ccd78627e2e263c400435bac": {
+  "case_id": "case_67",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "cd7b2249818f58081d431e87": {
+  "case_id": "case_165",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "cf8375d764447e0c52cde79b": {
+  "case_id": "case_166",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "cf8775bbe68a6663e0799625": {
+  "case_id": "case_526",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "d09167ab99071f3b5626fa5d": {
+  "case_id": "case_538",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "d09240898d61cf40bfe1d291": {
+  "case_id": "case_171",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "d0d446b64df3e2895383d584": {
+  "case_id": "case_306",
+  "source": "gemini-3.8-flash",
+  "call": 473,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "d18c844aa0bde1dcf8f90f8b": {
+  "case_id": "case_141",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "d268c2b464e219aa54859e51": {
+  "case_id": "case_326",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "d282724e3790d1b21c3aa6af": {
+  "case_id": "case_474",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "d299d322a8362b96d4f1b3ec": {
+  "case_id": "case_497",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": []
+ },
+ "d4ba062281cb63fae494e7df": {
+  "case_id": "case_442",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "d4e07591d70e2896057389e2": {
+  "case_id": "case_553",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "d527080e07c2fbcbf90ceb18": {
+  "case_id": "case_418",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "d62f007a55e3f2da30be2006": {
+  "case_id": "case_176",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "d67715a542da9e68b2fe782f": {
+  "case_id": "case_611",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "d743a2ee472a993c1b34b07c": {
+  "case_id": "case_260",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "d74e0d0198f8f7b8da10e8e9": {
+  "case_id": "case_444",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "d761584a6d21757879bc9973": {
+  "case_id": "case_455",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   8
+  ]
+ },
+ "d80d49a0ac020727fdca4ca9": {
+  "case_id": "case_486",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "d813a3ec0fc96fa3c890f968": {
+  "case_id": "case_81",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "d8613c62abbd2e28685b289d": {
+  "case_id": "case_133",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "d89c7e6f92dff518316a3a01": {
+  "case_id": "case_334",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "d91af6672c1a032ffb7927e2": {
+  "case_id": "case_386",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "d95a0b0f47cb5a63da714f57": {
+  "case_id": "case_251",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "d95e2d6671c5d61a04c0f39d": {
+  "case_id": "case_463",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "d9e146aa52db25a189e15c81": {
+  "case_id": "case_451",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "d9f9196a6b852987d8397cab": {
+  "case_id": "case_03",
+  "source": "gemini-3.8-flash",
+  "call": 461,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "daa1ab144f373021b764f366": {
+  "case_id": "case_350",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "db4296bbec802e8c83b063af": {
+  "case_id": "case_68",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "db67a49616481640098e7ca1": {
+  "case_id": "case_83",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "dd4f7f165b1b131c130e62dd": {
+  "case_id": "case_89",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "de030558591b2b2094f74a73": {
+  "case_id": "case_116",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": []
+ },
+ "de235770d704d562e33dcca5": {
+  "case_id": "case_539",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "dee3b8bae590454bea6795e0": {
+  "case_id": "case_107",
+  "source": "gemini-3.8-flash",
+  "call": 465,
+  "attempt": 1,
+  "keep": [
+   1,
+   3,
+   5,
+   6
+  ]
+ },
+ "df43eac6dc546dd826742022": {
+  "case_id": "case_342",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "dfd44f2b2c672a64dc7f2d39": {
+  "case_id": "case_541",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5
+  ]
+ },
+ "e02c9be44ccf55de3a543846": {
+  "case_id": "case_487",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   3,
+   4,
+   6
+  ]
+ },
+ "e0676e17dcab928b797d9594": {
+  "case_id": "case_191",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "e14d62ac81637391e3016f7b": {
+  "case_id": "case_70",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "e17e188b7cc57bca66b6370f": {
+  "case_id": "case_265",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "e35b6e46f1523fc6b53dafd4": {
+  "case_id": "case_380",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "e36e89773d9d31c147cb3220": {
+  "case_id": "case_353",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "e395127a3ff784e37983c848": {
+  "case_id": "case_327",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   3,
+   4,
+   6
+  ]
+ },
+ "e3facf41a4f797caf3771669": {
+  "case_id": "case_177",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "e51e706a785384e219470676": {
+  "case_id": "case_371",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "e6338212915d5f29f7084ade": {
+  "case_id": "case_229",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "e7137c388d647f84d5917d07": {
+  "case_id": "case_150",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "e7f300c1dc41c317789ac99a": {
+  "case_id": "case_50",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "e823ca6b3d659d6ee817fd0a": {
+  "case_id": "case_423",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "e83c78a9e062470b0cb6acb6": {
+  "case_id": "case_502",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "e87aaa191e37da1b5be1ac14": {
+  "case_id": "case_627",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   6,
+   8
+  ]
+ },
+ "e87d762cfb88fb1d4db31f0e": {
+  "case_id": "case_151",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "e8d4643602fbbabd14938e4b": {
+  "case_id": "case_227",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "e8e09945fc5c14db65b8cb0e": {
+  "case_id": "case_404",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   4,
+   5,
+   6
+  ]
+ },
+ "e93f3e40956d64cb5c48db70": {
+  "case_id": "case_264",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "e996ba96123017bbc7ee6bc4": {
+  "case_id": "case_132",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "e9c42a54680a65c0ea5d1ee4": {
+  "case_id": "case_512",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "e9d4cf6581e94b0ee3da0768": {
+  "case_id": "case_290",
+  "source": "gemini-3.8-flash",
+  "call": 472,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "ea34be1aeeaffa28154c9fb6": {
+  "case_id": "case_192",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ "ea48e308131d9aeca6c32095": {
+  "case_id": "case_255",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "ea6a9d1fb73424596b0410c7": {
+  "case_id": "case_572",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "ea791ffa97303214f13cc597": {
+  "case_id": "case_494",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "eb59f89257b4724d5c6b70bf": {
+  "case_id": "case_503",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "eb64e689484bcd918b067577": {
+  "case_id": "case_570",
+  "source": "gemini-3.5-flash-lite",
+  "call": 484,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "eb7fa8b1876de1459212b703": {
+  "case_id": "case_510",
+  "source": "gemini-3.5-flash-lite",
+  "call": 482,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "ec8a3800edec3e07cf6b5926": {
+  "case_id": "case_238",
+  "source": "gemini-3.8-flash",
+  "call": 470,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "eca305ba7c05632c0946def0": {
+  "case_id": "case_349",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": []
+ },
+ "ee9c3c602a9cdf478529497c": {
+  "case_id": "case_620",
+  "source": "gemini-3.5-flash-lite",
+  "call": 487,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "ef0b4d65db1ccc4cef987093": {
+  "case_id": "case_479",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "ef1a3ebb0ee4307e012dc7ac": {
+  "case_id": "case_142",
+  "source": "gemini-3.8-flash",
+  "call": 467,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "ef4a252e4586fe265e155564": {
+  "case_id": "case_46",
+  "source": "gemini-3.8-flash",
+  "call": 463,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "efaad2661d5803adbc516dc7": {
+  "case_id": "case_587",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "f0104b04303a626a5169bbdf": {
+  "case_id": "case_480",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "f15830ad69a682de596e5152": {
+  "case_id": "case_598",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "f230025eb964ccff00616767": {
+  "case_id": "case_582",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "f3073d0bd94a0e6eae67093b": {
+  "case_id": "case_359",
+  "source": "gemini-3.5-flash-lite",
+  "call": 475,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "f34e4bb392521edb55ffd229": {
+  "case_id": "case_458",
+  "source": "gemini-3.5-flash-lite",
+  "call": 480,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "f377ec0bd48782d6d37b1163": {
+  "case_id": "case_576",
+  "source": "gemini-3.5-flash-lite",
+  "call": 485,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "f4ab22e7945da2b0fe390443": {
+  "case_id": "case_193",
+  "source": "gemini-3.8-flash",
+  "call": 469,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "f610f218e9ff9219449a074d": {
+  "case_id": "case_175",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "f668b1a84551182c93470936": {
+  "case_id": "case_335",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "f7dcdba44dfab291aa4d1c98": {
+  "case_id": "case_437",
+  "source": "gemini-3.5-flash-lite",
+  "call": 479,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "f83078752fec82c19bcc9278": {
+  "case_id": "case_424",
+  "source": "gemini-3.5-flash-lite",
+  "call": 478,
+  "attempt": 1,
+  "keep": [
+   1,
+   5
+  ]
+ },
+ "fa3dd4a347f5e915f507df5b": {
+  "case_id": "case_242",
+  "source": "gemini-3.8-flash",
+  "call": 471,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "fb123766733f5451161301da": {
+  "case_id": "case_71",
+  "source": "gemini-3.8-flash",
+  "call": 464,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "fb5882967cd9012840d935a1": {
+  "case_id": "case_129",
+  "source": "gemini-3.8-flash",
+  "call": 466,
+  "attempt": 1,
+  "keep": [
+   3,
+   6
+  ]
+ },
+ "fb7cef18a4bad175f0b906df": {
+  "case_id": "case_325",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "fc243dbc8d859e17789187d9": {
+  "case_id": "case_544",
+  "source": "gemini-3.5-flash-lite",
+  "call": 483,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "fc60250505620d12b3433675": {
+  "case_id": "case_401",
+  "source": "gemini-3.5-flash-lite",
+  "call": 477,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "fc9d061840c0d8d70831d479": {
+  "case_id": "case_364",
+  "source": "gemini-3.5-flash-lite",
+  "call": 476,
+  "attempt": 1,
+  "keep": []
+ },
+ "fd7dafecdfe1cbc93510539d": {
+  "case_id": "case_484",
+  "source": "gemini-3.5-flash-lite",
+  "call": 481,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "fe870ab1dbb4c76edf9d1b78": {
+  "case_id": "case_330",
+  "source": "gemini-3.5-flash-lite",
+  "call": 474,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "ff0870ce1ba5e353d62bb7dc": {
+  "case_id": "case_605",
+  "source": "gemini-3.5-flash-lite",
+  "call": 486,
+  "attempt": 1,
+  "keep": [
+   4
+  ]
+ },
+ "ff5e0253e223215a0808b20d": {
+  "case_id": "case_179",
+  "source": "gemini-3.8-flash",
+  "call": 468,
+  "attempt": 1,
+  "keep": []
+ },
+ "7271ffc1219a85c131ce0b02": {
+  "case_id": "case_85",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "1709caabe01a7c9828b09587": {
+  "case_id": "case_89",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "b9abf6804f9bd8df23647f91": {
+  "case_id": "case_128",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "10061e2d74c37b85e16affde": {
+  "case_id": "case_196",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "1c7c5c28347f0a97ee2e6b70": {
+  "case_id": "case_638",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ "dd50f7e55ea1ac18bb7668d8": {
+  "case_id": "case_639",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "faaddb616a482ffab4d0a3b9": {
+  "case_id": "case_52",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ]
+ },
+ "5d712d25212cf8af8ee0ed4f": {
+  "case_id": "case_58",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4
+  ]
+ },
+ "d7593a573a6f65b93e3378ca": {
+  "case_id": "case_107",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ "6f2c18950a42c30e94fc6191": {
+  "case_id": "case_161",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ]
+ },
+ "52fc0771c686acdd40d13029": {
+  "case_id": "case_76",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "0de8c75816d7c4a711d6d396": {
+  "case_id": "case_189",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "88edf86950c0a8781f17ffed": {
+  "case_id": "case_209",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "4c4df7cf9b680bfacd89c56b": {
+  "case_id": "case_349",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9238c9b3b69b335fc05fbf7b": {
+  "case_id": "case_642",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "f7c9e34d5fd9fbe500b566af": {
+  "case_id": "case_643",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "14d80399dc14ccfeabdb2bd1": {
+  "case_id": "case_49",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "1c4457d064bcdef556104352": {
+  "case_id": "case_90",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "0572e38c0629dab2b3036d8b": {
+  "case_id": "case_94",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "f15475c6b868686d9e50f44e": {
+  "case_id": "case_117",
+  "source": "gemini-3.5-flash-lite",
+  "call": 579,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "0027e817f26e2cce87d00109": {
+  "case_id": "case_62",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": []
+ },
+ "82a6e984d1629a2d6fc0a79c": {
+  "case_id": "case_115",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "4013e0288fc4ef87cdea2a7d": {
+  "case_id": "case_148",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": []
+ },
+ "049d9949a445eb850d5a8471": {
+  "case_id": "case_191",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": []
+ },
+ "bc5c3ba279cd241646040020": {
+  "case_id": "case_100",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "549d4c29cdcb45eb76caed24": {
+  "case_id": "case_195",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   4,
+   6
+  ]
+ },
+ "4d2e8886f884eed8214d3306": {
+  "case_id": "case_205",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "2c7d4f3b0ffffd13d8ceb3dc": {
+  "case_id": "case_224",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   5,
+   6
+  ]
+ },
+ "1f8f732c87ff32958677e9b2": {
+  "case_id": "case_54",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9f5c8b7243a5fcfb31c98b4f": {
+  "case_id": "case_59",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "99e3371262a2c11586921422": {
+  "case_id": "case_63",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "f63c524c92b190faded3b26b": {
+  "case_id": "case_145",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "25dca2e70745476edbf1e3a6": {
+  "case_id": "case_293",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "49edc0465426085739859d86": {
+  "case_id": "case_442",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "4098a92c2412df461ba4ccad": {
+  "case_id": "case_38",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "d71309d3833c69be658493ab": {
+  "case_id": "case_60",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "e00fcf063425c6e1fff8a2a2": {
+  "case_id": "case_111",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "62aa3c91a61921b2c3b4aae9": {
+  "case_id": "case_116",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "78f68130848b7c032c90891d": {
+  "case_id": "case_640",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "0496640fc90129c14ba93fe0": {
+  "case_id": "case_641",
+  "source": "gemini-3.5-flash-lite",
+  "call": 580,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "b0fa17f2e2a3f7808cb7a643": {
+  "case_id": "case_55",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "08a57b0c55e313d611573898": {
+  "case_id": "case_83",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "ffe29985a87e61fc07737180": {
+  "case_id": "case_109",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "d90c528e369d94799499282f": {
+  "case_id": "case_119",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "4db3b9f96485e074938cd93a": {
+  "case_id": "case_43",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "6c212ec99f0989cc2f9615ff": {
+  "case_id": "case_70",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "68ee1c339deeea70ed238473": {
+  "case_id": "case_74",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "85feb81d60b83c866cef1307": {
+  "case_id": "case_81",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "8aaad4e6ac85da74d28288b2": {
+  "case_id": "case_275",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2,
+   4,
+   5,
+   6
+  ]
+ },
+ "5dcf3a51b5e8e91b0efe62a4": {
+  "case_id": "case_46",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "dea091c5fa90762522c29cd1": {
+  "case_id": "case_57",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "ab97281c6d13b94c1b010997": {
+  "case_id": "case_73",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "725868e3514de060ee24df90": {
+  "case_id": "case_99",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "df703dcfdabf6365b22c1e73": {
+  "case_id": "case_68",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "0a295fc091a1fb33582e38cd": {
+  "case_id": "case_72",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9d0c4470602103b8edc9a9dc": {
+  "case_id": "case_106",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "525818e8ff77f10b8ea5e553": {
+  "case_id": "case_131",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "e494cb23229d8f5fe2fd365b": {
+  "case_id": "case_61",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "895a4f20beee70a8eaafdd36": {
+  "case_id": "case_64",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "3b7934e7d9cc878e9135095c": {
+  "case_id": "case_132",
+  "source": "gemini-3.5-flash-lite",
+  "call": 581,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "34cb0fe30d5b7aed346ebbbd": {
+  "case_id": "case_157",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "574fd61bf33ae6f0fc3a8267": {
+  "case_id": "case_71",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "afbb27449312ab40922e8f15": {
+  "case_id": "case_75",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "ad6f489c51e0bcd87ba15e47": {
+  "case_id": "case_78",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "62b79f8aac2a5bd2b40ea027": {
+  "case_id": "case_86",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "642316317e7818bbf3aed1dd": {
+  "case_id": "case_37",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "9d2c79ee50b668155978e325": {
+  "case_id": "case_150",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "dad753e9335ac3e5e7a3cd73": {
+  "case_id": "case_156",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "ae81139ccf72a00999bd2723": {
+  "case_id": "case_201",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "4cc8c86338c5acbc7bb16dd6": {
+  "case_id": "case_50",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "5f10e9f5ea7230cc9b7d4d36": {
+  "case_id": "case_88",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "8fc298dcf9412f2dd2a0eeca": {
+  "case_id": "case_91",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "208dc0d4cf2575ebfc36c20c": {
+  "case_id": "case_113",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "24e4aa3096acf2574612c9d4": {
+  "case_id": "case_65",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   5
+  ]
+ },
+ "ce48320451c00ab566064446": {
+  "case_id": "case_67",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "cb9760861e61be2b395acd0b": {
+  "case_id": "case_135",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "744b46fe3a7b53198d638245": {
+  "case_id": "case_155",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   5
+  ]
+ },
+ "6b31afd6c5a5681eee4629ea": {
+  "case_id": "case_82",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "f7bdbf44b10aa1e0bbc1a35e": {
+  "case_id": "case_143",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "67be8d7e520bd76adfaf5319": {
+  "case_id": "case_165",
+  "source": "gemini-3.5-flash-lite",
+  "call": 582,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "318d0777c69ceb2d0884336f": {
+  "case_id": "case_207",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "0656c15f91f6908b10532766": {
+  "case_id": "case_164",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "bd4d37911d45a71e4369dbb3": {
+  "case_id": "case_323",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   2,
+   4
+  ]
+ },
+ "90af61ce9cd469316f0b7161": {
+  "case_id": "case_36",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "a300a5ca33408658aad68c4e": {
+  "case_id": "case_44",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "c3392d159dec1d9e2743c290": {
+  "case_id": "case_158",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "f063962c8a3c7b2245e23b4e": {
+  "case_id": "case_296",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "b89ee6a4490a00bb5ed88c91": {
+  "case_id": "case_41",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   1,
+   4,
+   5
+  ]
+ },
+ "e7e930548a160ee9eb6297b0": {
+  "case_id": "case_47",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   1,
+   4,
+   5
+  ]
+ },
+ "722e33619fcce10d300b5b1e": {
+  "case_id": "case_48",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   1,
+   4,
+   5
+  ]
+ },
+ "a0e740374c83678dcc5d503d": {
+  "case_id": "case_77",
+  "source": "gemini-3.5-flash-lite",
+  "call": 583,
+  "attempt": 1,
+  "keep": [
+   1,
+   4,
+   5
+  ]
+ },
+ "4c4fcd70bd9d1e5aebfa0b26": {
+  "case_id": "case_75",
+  "source": "gemini-3.5-flash-lite",
+  "call": 600,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "9f13d130d507320c88910c95": {
+  "case_id": "case_101",
+  "source": "gemini-3.5-flash-lite",
+  "call": 600,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "6fbc018f600be5007449a042": {
+  "case_id": "case_162",
+  "source": "gemini-3.5-flash-lite",
+  "call": 600,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "dc517400adfa46836fb35a80": {
+  "case_id": "case_78",
+  "source": "gemini-3.5-flash-lite",
+  "call": 659,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   6,
+   7
+  ]
+ },
+ "5905c0427362a9c9f0a71360": {
+  "case_id": "case_86",
+  "source": "gemini-3.5-flash-lite",
+  "call": 659,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   6,
+   7
+  ]
+ },
+ "98846651a063faea8149e7eb": {
+  "case_id": "case_93",
+  "source": "gemini-3.5-flash-lite",
+  "call": 659,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   6,
+   7
+  ]
+ },
+ "af412ec94c1a237932ca378f": {
+  "case_id": "case_126",
+  "source": "gemini-3.5-flash-lite",
+  "call": 659,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   6,
+   7
+  ]
+ },
+ "82927dc6a46e8f0e0991df2e": {
+  "case_id": "case_127",
+  "source": "gemini-3.5-flash-lite",
+  "call": 659,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   6,
+   7
+  ]
+ },
+ "f4a72130b7abceccfb452b10": {
+  "case_id": "case_89",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "4a85f60daf7125b8a3233086": {
+  "case_id": "case_58",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "f3ac6da01e5ab212e665e2ef": {
+  "case_id": "case_107",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   1
+  ]
+ },
+ "ac964fbde8a26d17fe2e499e": {
+  "case_id": "case_161",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   1,
+   5,
+   6
+  ]
+ },
+ "9a9895731f4c2dee943e5744": {
+  "case_id": "case_189",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "850e2b4a12898ee599d086f2": {
+  "case_id": "case_642",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "95d42ff0032c43f387e686da": {
+  "case_id": "case_643",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "8f8f28b6fd696d5e6bb651b6": {
+  "case_id": "case_49",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   2,
+   4
+  ]
+ },
+ "87564701e8e13c9b865216f3": {
+  "case_id": "case_90",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   2,
+   4
+  ]
+ },
+ "ccf8df16206a44d459b9cf96": {
+  "case_id": "case_117",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   2,
+   4
+  ]
+ },
+ "5cc19586f24bc4126d1bb7c1": {
+  "case_id": "case_148",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "935d3366183b6e9e8f2c5f79": {
+  "case_id": "case_191",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "47abd869376e69ace9751adb": {
+  "case_id": "case_100",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "9ea18b126b9563061ffb4bce": {
+  "case_id": "case_195",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   4,
+   6
+  ]
+ },
+ "3b9539d5d28ee90f9275f1f0": {
+  "case_id": "case_224",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   4,
+   6
+  ]
+ },
+ "e607f852141878d92232d0f6": {
+  "case_id": "case_63",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "fd070cb01875cefb9f28d1fc": {
+  "case_id": "case_145",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "a429e9aebdf6aa36d89fc773": {
+  "case_id": "case_293",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "391bf4aee380b93ba3b93d45": {
+  "case_id": "case_442",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4
+  ]
+ },
+ "f912f159cb7b90d52f8b925c": {
+  "case_id": "case_60",
+  "source": "gemini-3.5-flash-lite",
+  "call": 691,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "cc7874621dbf2368b2c3b2e4": {
+  "case_id": "case_640",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "24e9e218812ee669fcee6c4f": {
+  "case_id": "case_641",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "55b786ff74632f0d17951fbe": {
+  "case_id": "case_55",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "6b8bcf9c254a156ec0fc38a9": {
+  "case_id": "case_83",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "5bc8f7ab90936c4ef66fcc46": {
+  "case_id": "case_119",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   2,
+   3
+  ]
+ },
+ "7bd4e9f6dd165af145935eea": {
+  "case_id": "case_74",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "a7bcd56f1037e2d6adf9e76e": {
+  "case_id": "case_81",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   3,
+   4
+  ]
+ },
+ "80ffa166887f27970d3db273": {
+  "case_id": "case_275",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   2,
+   4,
+   5,
+   6
+  ]
+ },
+ "32bdf572c5cb8cb2f8237ade": {
+  "case_id": "case_46",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "a2a55ce736ac389590a796da": {
+  "case_id": "case_73",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "661ce0d00dc75b2662a2cfa1": {
+  "case_id": "case_72",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "54b3fe9d29e8e7005837bf2c": {
+  "case_id": "case_106",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "4d75c9952e10af0b172a7785": {
+  "case_id": "case_131",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   1,
+   4
+  ]
+ },
+ "f45c14e6492fb70c781be5ff": {
+  "case_id": "case_61",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "cfbcb655a8aac54418d83150": {
+  "case_id": "case_132",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   2,
+   3,
+   4
+  ]
+ },
+ "c9103e52e94a600416391574": {
+  "case_id": "case_75",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "9f21b847f9e393f592e111a1": {
+  "case_id": "case_86",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "dc670b2dbd94b9233e233d28": {
+  "case_id": "case_37",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "888098e02dc340d93f20a882": {
+  "case_id": "case_156",
+  "source": "gemini-3.5-flash-lite",
+  "call": 692,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "5f34d7dbad1025b7839151dc": {
+  "case_id": "case_88",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "d7b473705daf99fe01179ea0": {
+  "case_id": "case_91",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "10ea7f109be5623dd1895cd3": {
+  "case_id": "case_113",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "fd18f234f2063102d11810c4": {
+  "case_id": "case_65",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   1,
+   2
+  ]
+ },
+ "94275a52ecebdac20677fa14": {
+  "case_id": "case_135",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   3
+  ]
+ },
+ "6b7ca1e013e513b0c217bd36": {
+  "case_id": "case_143",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   4,
+   5
+  ]
+ },
+ "9b9a9668c0ba410178a844a1": {
+  "case_id": "case_165",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   5,
+   6,
+   7
+  ]
+ },
+ "52e0975be3e7baff3cb63225": {
+  "case_id": "case_207",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   5,
+   7,
+   8
+  ]
+ },
+ "491219c2ec36ddbc0dbb6f9c": {
+  "case_id": "case_164",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   3
+  ]
+ },
+ "ac8276b4431a2592a57bb342": {
+  "case_id": "case_36",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": []
+ },
+ "3e7200396d2ca64282b64fd2": {
+  "case_id": "case_296",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": []
+ },
+ "a6719eef17b6f148fbdfb642": {
+  "case_id": "case_41",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "e93d257d0e6b584d065276b7": {
+  "case_id": "case_47",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "84570ecfe558c42ef12162bd": {
+  "case_id": "case_48",
+  "source": "gemini-3.5-flash-lite",
+  "call": 693,
+  "attempt": 1,
+  "keep": [
+   5
+  ]
+ },
+ "0747edea72e7d17e0e56583d": {
+  "case_id": "case_78",
+  "source": "gemini-3.5-flash-lite",
+  "call": 694,
+  "attempt": 2,
+  "keep": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   8
+  ]
+ },
+ "a3b0f97195aa985ea9bb0dc6": {
+  "case_id": "case_71",
+  "source": "gemini-3.5-flash-lite",
+  "call": 739,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   7
+  ]
+ },
+ "9f45c1ef45d5a0fa0951cb8b": {
+  "case_id": "case_192",
+  "source": "gemini-3.5-flash-lite",
+  "call": 739,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   7
+  ]
+ },
+ "ecaa7e54cea9c40729c2cb31": {
+  "case_id": "case_88",
+  "source": "gemini-3.5-flash-lite",
+  "call": 947,
+  "attempt": 1,
+  "keep": [
+   7
+  ]
+ },
+ "56ff18dadc75317d5a8ac41b": {
+  "case_id": "case_161",
+  "source": "gemini-3.5-flash-lite",
+  "call": 947,
+  "attempt": 1,
+  "keep": [
+   1,
+   6,
+   7
+  ]
+ },
+ "6f358741b605a351e1c55354": {
+  "case_id": "case_275",
+  "source": "gemini-3.5-flash-lite",
+  "call": 947,
+  "attempt": 1,
+  "keep": [
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "84d138ec6f572bbe064ebb89": {
+  "case_id": "case_388",
+  "source": "gemini-3.5-flash-lite",
+  "call": 947,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   6,
+   8
+  ]
+ },
+ "cffe6029239705fe1f32e046": {
+  "case_id": "case_595",
+  "source": "gemini-3.5-flash-lite",
+  "call": 947,
+  "attempt": 1,
+  "keep": [
+   2,
+   4
+  ]
+ },
+ "fe6639ec1498a21819b084bc": {
+  "case_id": "case_638",
+  "source": "gemini-3.5-flash-lite",
+  "call": 947,
+  "attempt": 1,
+  "keep": [
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ "66a8342f2b264a5c0081a3c3": {
+  "case_id": "case_639",
+  "source": "gemini-3.5-flash-lite",
+  "call": 947,
+  "attempt": 1,
+  "keep": [
+   2
+  ]
+ },
+ "2aaa0d05437621f91a08a782": {
+  "case_id": "case_643",
+  "source": "gemini-3.5-flash-lite",
+  "call": 947,
+  "attempt": 1,
+  "keep": [
+   1,
+   2,
+   4,
+   5
+  ]
+ }
+}
