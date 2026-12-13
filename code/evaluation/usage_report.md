@@ -1,25 +1,22 @@
 # Token Usage and Cost Report
 
-## Summary (Final Full-Dataset Run)
+## Summary (Final 500-Case Hybrid Submission)
 
-- **Requests Processed**: 500
-- **Model Provider**: `deterministic-local`
-- **Model Name**: `evidence-engine-v1`
-- **Model Calls**: 0
-- **Input Tokens**: 0
-- **Output Tokens**: 0
-- **Total Tokens**: 0
-- **Average Tokens per Request**: 0.0
-- **Estimated Total Cost (USD)**: $0.0000
-- **Estimated Cost per Request (USD)**: $0.000000
+- **Requests Processed**: 500 (50 passing LLM decisions + 450 deterministic baseline decisions)
+- **Total Model API Calls**: 456 (245 succeeded, 211 failed, 171 retries)
+- **Total Tool Calls**: 220
+- **Total Input Tokens**: 533683
+- **Total Output Tokens**: 53037
+- **Total Tokens**: 586720
+- **Average Tokens per Request (500-case avg)**: 1173.44
+- **Estimated Total Cost (USD)**: $0.054491
+- **Estimated Cost per Request (USD)**: $0.000109
 
-## Per-Model Breakdown
+## Per-Provider & Per-Model Breakdown
 
-| Provider | Model | Requests | Calls | Input Tokens | Output Tokens | Total Tokens | Est. Cost (USD) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| deterministic-local | evidence-engine-v1 | 500 | 0 | 0 | 0 | 0 | $0.0000 |
-
-## Notes
-
-- No external LLM API keys (`GEMINI_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`) were configured in the execution environment.
-- All 500 scored requests were processed by the deterministic, evidence-grounded engine (`evidence-engine-v1`), resulting in 0 external API calls, 0 external tokens, and $0.0000 API cost.
+| Provider | Model | Cases | API Calls | Success | Failed | Retries | Tool Calls | Input Tokens | Output Tokens | Est. Cost (USD) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| deterministic-local | evidence-engine-v1 | 450 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | $0.000000 |
+| google-gemini | gemini-3.5-flash | 1 | 9 | 4 | 5 | 4 | 2 | 7976 | 471 | $0.001312 |
+| google-gemini | gemini-3.5-flash-lite | 37 | 421 | 220 | 201 | 163 | 207 | 497187 | 47086 | $0.053179 |
+| groq | openai/gpt-oss-120b | 12 | 26 | 21 | 5 | 4 | 11 | 28520 | 5480 | $0.000000 |
