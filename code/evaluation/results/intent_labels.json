@@ -1,0 +1,102 @@
+{
+ "case_68": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_106": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_160": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_170": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_176": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_190": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_229": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_283": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_300": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_331": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_377": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_78": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_126": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_192": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_216": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_228": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_241": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_268": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_391": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_456": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_536": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_627": {
+  "wants_creative": true,
+  "wants_test": true
+ },
+ "case_275": {
+  "wants_creative": true,
+  "wants_test": false
+ },
+ "case_449": {
+  "wants_creative": true,
+  "wants_test": null
+ },
+ "case_515": {
+  "wants_creative": null,
+  "wants_test": true
+ }
+}

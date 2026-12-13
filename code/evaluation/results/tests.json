@@ -1,0 +1,482 @@
+[
+ {
+  "test": "test_agentic.DecisionLayer.test_decision_changes_the_route_and_is_cached",
+  "status": "pass",
+  "seconds": 0.315,
+  "cases": 500
+ },
+ {
+  "test": "test_agentic.DecisionLayer.test_errors_fall_back_to_the_advisor",
+  "status": "pass",
+  "seconds": 0.002,
+  "cases": 500
+ },
+ {
+  "test": "test_agentic.DecisionLayer.test_incomplete_reply_is_not_used_or_cached",
+  "status": "pass",
+  "seconds": 0.005,
+  "cases": 500
+ },
+ {
+  "test": "test_agentic.DecisionLayer.test_token_rate_limit_waits_for_the_next_minute",
+  "status": "pass",
+  "seconds": 0.036,
+  "cases": 500
+ },
+ {
+  "test": "test_analysis.Certificates.test_certificate_matches_a_solved_request_and_follows_its_budget",
+  "status": "pass",
+  "seconds": 0.118,
+  "cases": 500
+ },
+ {
+  "test": "test_analysis.Certificates.test_claims_are_labelled_by_what_resolves",
+  "status": "pass",
+  "seconds": 0.093,
+  "cases": 500
+ },
+ {
+  "test": "test_analysis.Intervals.test_extreme_rates_stay_inside_0_and_100",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_analysis.Intervals.test_intervals_narrow_as_evidence_grows_and_unsettled_counts_get_none",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_analysis.Intervals.test_no_outcomes_has_no_upper_cost_bound_and_is_flagged",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_analysis.Intervals.test_small_samples_are_flagged_and_use_exact_bounds",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.DraftReferenceRules.test_adding_a_portion_that_already_plays_is_rejected",
+  "status": "pass",
+  "seconds": 0.003,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.DraftReferenceRules.test_proposing_what_already_plays_is_rejected",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.DraftReferenceRules.test_report_numbers_are_rejected",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.DraftValidator.test_clean_draft",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.DraftValidator.test_record_ids_are_not_figures_and_peer_offers_are_refused",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.DraftValidator.test_still_image_has_no_video_and_copy_is_not_new",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.EvaluatorCatchesFabrication.test_invented_figure",
+  "status": "pass",
+  "seconds": 0.02,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.EvaluatorCatchesFabrication.test_published_answer_is_clean",
+  "status": "pass",
+  "seconds": 0.018,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.EvaluatorCatchesFabrication.test_rationale_contradicts_allocation",
+  "status": "pass",
+  "seconds": 0.012,
+  "cases": 500
+ },
+ {
+  "test": "test_claims.EvaluatorCatchesFabrication.test_timestamp_outside_the_served_video",
+  "status": "pass",
+  "seconds": 0.023,
+  "cases": 500
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_a_funded_ad_that_misses_the_limit_is_dropped",
+  "status": "pass",
+  "seconds": 0.215,
+  "cases": 394
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_a_looser_secondary_limit_excludes_no_more",
+  "status": "pass",
+  "seconds": 0.173,
+  "cases": 500
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_an_ineligible_ad_changes_nothing",
+  "status": "pass",
+  "seconds": 0.261,
+  "cases": 500
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_dropping_or_worsening_an_unfunded_ad_changes_nothing",
+  "status": "pass",
+  "seconds": 0.202,
+  "cases": 398
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_input_order_does_not_matter",
+  "status": "pass",
+  "seconds": 0.177,
+  "cases": 500
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_more_budget_never_funds_less",
+  "status": "pass",
+  "seconds": 0.191,
+  "cases": 500
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_no_budget_funds_nothing",
+  "status": "pass",
+  "seconds": 0.09,
+  "cases": 500
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_records_after_the_cutoff_change_nothing",
+  "status": "pass",
+  "seconds": 0.165,
+  "cases": 50
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_reports_and_notes_after_the_cutoff_change_nothing",
+  "status": "pass",
+  "seconds": 0.085,
+  "cases": 100
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_solving_and_building_twice_agree",
+  "status": "pass",
+  "seconds": 0.489,
+  "cases": 500
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_spend_respects_budget_and_caps",
+  "status": "pass",
+  "seconds": 0.089,
+  "cases": 500
+ },
+ {
+  "test": "test_metamorphic.Metamorphic.test_the_whole_run_is_reproducible_offline",
+  "status": "pass",
+  "seconds": 0.73,
+  "cases": 10
+ },
+ {
+  "test": "test_reproducibility.Advice.test_fallback_never_counts_as_an_answer",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_reproducibility.Advice.test_invented_wording_offers_and_emoji_are_rejected",
+  "status": "pass",
+  "seconds": 0.07,
+  "cases": 500
+ },
+ {
+  "test": "test_reproducibility.Advice.test_locked_caption_is_rejected",
+  "status": "pass",
+  "seconds": 0.019,
+  "cases": 500
+ },
+ {
+  "test": "test_reproducibility.Advice.test_short_or_unserved_cut_is_rejected",
+  "status": "pass",
+  "seconds": 0.044,
+  "cases": 500
+ },
+ {
+  "test": "test_reproducibility.Advice.test_sound_draft_passes",
+  "status": "pass",
+  "seconds": 0.019,
+  "cases": 500
+ },
+ {
+  "test": "test_reproducibility.Advice.test_unsupplied_source_is_rejected",
+  "status": "pass",
+  "seconds": 0.014,
+  "cases": 500
+ },
+ {
+  "test": "test_reproducibility.Packaged.test_cases_without_model_replies_are_rebuilt_exactly",
+  "status": "pass",
+  "seconds": 6.757,
+  "cases": 500
+ },
+ {
+  "test": "test_reproducibility.Packaged.test_every_scored_case_has_a_complete_trace",
+  "status": "pass",
+  "seconds": 0.001,
+  "cases": 500
+ },
+ {
+  "test": "test_reproducibility.Packaged.test_packaged_rows_pass_the_checker",
+  "status": "pass",
+  "seconds": 4.827,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.AccountNotes.test_note_kinds",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.AccountNotes.test_signed_test_slot_timing",
+  "status": "pass",
+  "seconds": 0.002,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.CreativeRules.test_gate_reply_needs_one_verdict_per_ad",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.CreativeRules.test_request_rule_and_crop_approval",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Greedy.test_cheapest_passing_first_then_next_within_caps",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Greedy.test_failed_creative_gate_blocks_funding",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Greedy.test_lower_bound_operator",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Greedy.test_max_outcomes_and_net_value_objectives",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Greedy.test_minimum_outcomes",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Greedy.test_pending_and_missed_limits_are_not_funded_but_boundary_passes",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Greedy.test_scope_cap_is_shared_by_ads_in_that_scope",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Greedy.test_zero_capacity_zero_scope_cap_and_zero_outcomes",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.RequestRules.test_block_takes_one_quote_with_most_projected_outcomes",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.RequestRules.test_bundle_picks_most_orders_within_limit",
+  "status": "pass",
+  "seconds": 0.001,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.RequestRules.test_full_budget_reservation_needs_positive_net",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.RequestRules.test_shared_cap_uses_latest_effective_value_only",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.RequestRules.test_signed_values_after_cutoff_are_ignored",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.RequestRules.test_test_floor_wordings",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.RequestRules.test_unresolved_checks_are_counted_as_failures",
+  "status": "pass",
+  "seconds": 0.001,
+  "cases": 500
+ },
+ {
+  "test": "test_rules.Temporal.test_later_and_unsettled_definitions_are_ignored",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Client.test_daily_quota_moves_to_the_other_project_and_is_remembered",
+  "status": "pass",
+  "seconds": 0.013,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Client.test_exhausted_everywhere_raises_and_nothing_is_cached",
+  "status": "pass",
+  "seconds": 0.016,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Client.test_identical_concurrent_requests_call_once_and_keys_stay_per_thread",
+  "status": "pass",
+  "seconds": 0.024,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Client.test_network_errors_and_invalid_replies_are_retried",
+  "status": "pass",
+  "seconds": 0.004,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Client.test_reservations_in_flight_count_against_the_ceiling",
+  "status": "pass",
+  "seconds": 0.002,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Selection.test_agent_failure_and_direct_route_fall_back",
+  "status": "pass",
+  "seconds": 0.002,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Selection.test_clean_draft_is_kept_without_calling_the_agent",
+  "status": "pass",
+  "seconds": 0.001,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Selection.test_weak_or_missing_draft_goes_to_the_agent_when_routed",
+  "status": "pass",
+  "seconds": 0.001,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Selection.test_weak_or_missing_draft_is_replaced_only_by_new_wording",
+  "status": "pass",
+  "seconds": 0.001,
+  "cases": 500
+ },
+ {
+  "test": "test_runtime.Selection.test_wording_that_repeats_what_is_on_screen_is_recognised",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.AgainstFootage.test_recorded_intervals_and_submitted_rows_agree_with_the_videos",
+  "status": "pass",
+  "seconds": 9.923,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.Reconcile.test_a_cue_citing_the_whole_clip_is_narrowed_to_when_the_label_shows",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.Reconcile.test_an_early_start_is_narrowed_in_every_field",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.Reconcile.test_both_ends_of_a_title_are_narrowed",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.Reconcile.test_clock_rounding_carries_into_minutes",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.Reconcile.test_it_is_stable",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.Reconcile.test_other_ads_and_other_elements_are_untouched",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.Reconcile.test_ranges_inside_apart_or_far_off_are_untouched",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ },
+ {
+  "test": "test_timestamps.Reconcile.test_record_figures_are_not_rewritten",
+  "status": "pass",
+  "seconds": 0.0,
+  "cases": 500
+ }
+]
