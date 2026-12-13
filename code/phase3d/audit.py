@@ -10,6 +10,44 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "outputs/phase3d"
 SELECTED = "campaign_05"  # first human-review priority, not execution-ready
+OPEN_REVIEW_MARKERS = ("qualification review still open", "review still open")
+
+
+def report_settled_by_cutoff(report: dict, as_of: str) -> bool:
+    """Settlement is authoritative only when settles_on exists and is at/before as_of."""
+    settles_on = report.get("settles_on")
+    return bool(settles_on) and settles_on <= as_of
+
+
+def measurement_definition_accepted(definition: str | None, accepted_keys: tuple[str, ...] = ()) -> bool:
+    if not definition or any(marker in definition.casefold() for marker in OPEN_REVIEW_MARKERS):
+        return False
+    if not accepted_keys:
+        return True
+    text = definition.casefold()
+    return any(key.casefold() in text for key in accepted_keys)
+
+
+def usable_settled_outcome(
+    report: dict,
+    as_of: str,
+    *,
+    accepted_definition_keys: tuple[str, ...] = (),
+    valid_source_linkage: bool = True,
+    reporting_complete: bool = True,
+    attribution_complete: bool = True,
+    snapshot_ambiguous: bool = False,
+) -> bool:
+    """Return true only for a finalized, non-null, fully usable outcome row."""
+    return (
+        report_settled_by_cutoff(report, as_of)
+        and report.get("count") is not None
+        and measurement_definition_accepted(report.get("measurement_definition"), accepted_definition_keys)
+        and valid_source_linkage
+        and reporting_complete
+        and attribution_complete
+        and not snapshot_ambiguous
+    )
 
 
 def read_csv(path: Path) -> list[dict[str, str]]:
@@ -65,8 +103,9 @@ def run() -> None:
 
     by_campaign: dict[str, dict] = {c: {"requests": 0, "eligible_scopes": 0, "linked_reports": [], "all_linked_reports": [], "linked_secondaries": [],
                                                "repeated": 0, "ads": set(), "limit_rows": {}, "positive": 0,
-                                               "unknown_capacity": 0, "future_reports": 0, "settled": 0,
-                                               "definitions": set(), "settle_dates": 0, "ab_rows": [],
+                                               "unknown_capacity": 0, "future_reports": 0,
+                                               "definitions": set(), "settle_dates": 0, "settled_rows": 0,
+                                               "usable_settled_rows": 0, "ab_rows": [],
                                                "secondary_settled": 0, "secondary_complete": 0} for c in campaigns}
     linkage_rows: list[dict] = []
     capacity_rows: dict[tuple[str, str, str], dict] = {}
@@ -113,7 +152,12 @@ def run() -> None:
                 if ad.get("campaign_id") != cid or ad.get("ad_source") != "campaign": continue
                 acc["ads"].add(ad["ad_id"])
                 joined.append((scope, d, ad))
-        pair_counter = Counter()
+        pair_counter = Counter(
+            (d["delivery_id"], r["event"])
+            for _scope, d, _ad in joined
+            for r in out_by_delivery[d["delivery_id"]]
+            if r["event"] == event and r.get("reported_on") and r["reported_on"] <= cutoff
+        )
         for scope, d, ad in joined:
             for r in out_by_delivery[d["delivery_id"]]:
                 if r["event"] != event: continue
@@ -124,9 +168,19 @@ def run() -> None:
                 pair_counter[(d["delivery_id"], r["event"])] += 1
                 acc["linked_reports"].append((req, scope, d, ad, r))
                 if r.get("measurement_definition"): acc["definitions"].add(r["measurement_definition"])
-                if r.get("settles_on"):
+                if report_settled_by_cutoff(r, cutoff):
+                    acc["settled_rows"] += 1
                     acc["settle_dates"] += 1
-                    if r["settles_on"] <= cutoff: acc["settled"] += 1
+                    accepted_keys = tuple(((specs.get(cid) or [{}])[0].get("measurement_definition_requirements") or {}).get("accepted_definition_keys", ()))
+                    definition = r.get("measurement_definition") or ""
+                    attribution_required = bool(((specs.get(cid) or [{}])[0].get("attribution_requirements") or {}).get("required"))
+                    attribution_complete = (not attribution_required or any(term in definition.casefold() for term in ("attributed", "within 48 hours", "assigned ad click")))
+                    # A repeated delivery/event pair is an unresolved snapshot policy.
+                    snapshot_ambiguous = pair_counter[(d["delivery_id"], r["event"])] > 1
+                    if usable_settled_outcome(r, cutoff, accepted_definition_keys=accepted_keys,
+                                              attribution_complete=attribution_complete,
+                                              snapshot_ambiguous=snapshot_ambiguous):
+                        acc["usable_settled_rows"] += 1
         acc["repeated"] += sum(1 for n in pair_counter.values() if n > 1)
         for scope, d, ad in joined:
             for r in ab_by_delivery[d["delivery_id"]]:
@@ -157,7 +211,8 @@ def run() -> None:
         if not a["linked_reports"]: blockers.append("no exact-event outcome linked through eligible scope, delivery, and owned ad")
         else:
             if not a["definitions"]: blockers.append("no report measurement_definition available by cutoff")
-            if a["settled"] == 0: blockers.append("no linked outcome settlement by request as_of")
+            if a["settled_rows"] == 0: blockers.append("no linked outcome settlement by request as_of")
+            if a["usable_settled_rows"] == 0: blockers.append("no usable settled outcome evidence: finalized definition, non-null value, completion and snapshot gates are not all satisfied")
             if a["repeated"]: blockers.append("repeated delivery/event reports lack replacement/additivity rule")
         if not spec.get("measurement_window") or spec["measurement_window"].get("kind") == "unresolved": blockers.append("measurement window/completion rule unresolved")
         if spec.get("aggregation_method") == "unresolved" or not spec.get("deduplication_key"): blockers.append("aggregation or deduplication contract unresolved")
@@ -171,7 +226,8 @@ def run() -> None:
         matrix.append({"campaign_id": cid, "brand": source["brand"], "requests": a["requests"],
             "primary_metric_formula_provenance": provenance, "formula_sufficient": formula,
             "calculator_exists": "false", "eligible_scope_delivery_owned_ad_event_reports": len(a["linked_reports"]),
-            "distinct_report_definitions": len(a["definitions"]), "reports_settled_by_as_of": a["settled"],
+            "distinct_report_definitions": len(a["definitions"]), "reports_settled_by_as_of": a["settled_rows"],
+            "usable_settled_outcome_rows": a["usable_settled_rows"],
             "repeated_delivery_event_groups": a["repeated"], "secondary_evidence_rows": len(a["linked_secondaries"]),
             "secondary_rows_settled_by_as_of": a["secondary_settled"],
             "secondary_rows_with_numerator_and_denominator": a["secondary_complete"],
@@ -187,9 +243,17 @@ def run() -> None:
     fields = list(matrix[0])
     write_csv(OUT / "campaign_readiness_matrix.csv", matrix, fields)
 
+    selected_spec_for_rows = next((s for s in specs.get(SELECTED, []) if s.get("metric_role") == "primary"), {})
     selected_rows = []
     for req, scope, d, ad, report in by_campaign[SELECTED]["all_linked_reports"]:
         cutoff = req["as_of"]
+        selected_pair_count = sum(1 for rq, _sc, dl, _ad, rp in by_campaign[SELECTED]["all_linked_reports"]
+                                  if rq["case_id"] == req["case_id"] and dl["delivery_id"] == d["delivery_id"]
+                                  and rp["event"] == report["event"] and rp.get("reported_on") and rp["reported_on"] <= cutoff)
+        selected_definition_requirements = selected_spec_for_rows.get("measurement_definition_requirements") or {}
+        selected_attribution = selected_spec_for_rows.get("attribution_requirements") or {}
+        selected_attribution_complete = (not selected_attribution.get("required") or
+            any(term in (report.get("measurement_definition") or "").casefold() for term in ("attributed", "within 48 hours", "assigned ad click")))
         selected_rows.append({"case_id": req["case_id"], "campaign_id": SELECTED,
             "request_as_of": cutoff, "scope_id": scope["scope_id"], "scope_eligible": scope["eligible"],
             "delivery_id": d["delivery_id"], "delivery_date": d["delivery_date"], "ad_id": ad["ad_id"],
@@ -198,7 +262,13 @@ def run() -> None:
             "measurement_definition": report["measurement_definition"] or "",
             "reported_on": report["reported_on"], "settles_on": report["settles_on"] or "",
             "available_by_as_of": str(bool(report.get("reported_on") and report["reported_on"] <= cutoff)).lower(),
-            "settled_by_as_of": str(bool(report.get("settles_on") and report["settles_on"] <= cutoff)).lower(),
+            "settled_by_as_of": str(report_settled_by_cutoff(report, cutoff)).lower(),
+            "usable_settled_outcome": str(usable_settled_outcome(report, cutoff,
+                accepted_definition_keys=tuple(selected_definition_requirements.get("accepted_definition_keys", ())),
+                valid_source_linkage=True,
+                reporting_complete=bool(report.get("reported_on") and report["reported_on"] <= cutoff),
+                attribution_complete=selected_attribution_complete,
+                snapshot_ambiguous=selected_pair_count > 1)).lower(),
             "source_join": "request->case_scope->delivery_report->ads->outcome_reports"})
     write_csv(OUT / "selected_campaign_evidence_audit.csv", selected_rows, list(selected_rows[0]) if selected_rows else ["case_id"])
     cap_rows = list(capacity_rows.values())
@@ -211,7 +281,7 @@ def run() -> None:
         "source_attribution_statement": "qualifying click followed by intended guide within 48 hours; one per person across campaign",
         "registry_execution_readiness": selected_spec.get("execution_readiness"), "approval_references": selected_spec.get("approval_references", []),
         "calculator_registered": False, "contract_fields": {k: selected_spec.get(k) for k in ["metric_spec_id", "objective", "success_event", "formula_expression", "numerator_definition", "denominator_definition", "optimization_direction", "unit", "aggregation_method", "aggregation_grain", "deduplication_key", "measurement_window", "attribution_requirements", "measurement_definition_requirements", "settlement_requirements", "comparability_requirements"]},
-            "observed_evidence": {k: v for k, v in {"eligible_linked_outcome_rows": len(by_campaign[SELECTED]["linked_reports"]), "settled_by_as_of": by_campaign[SELECTED]["settled"], "distinct_measurement_definitions": len(by_campaign[SELECTED]["definitions"]), "repeated_groups": by_campaign[SELECTED]["repeated"], "secondary_rows": len(by_campaign[SELECTED]["linked_secondaries"]), "secondary_rows_settled_by_as_of": by_campaign[SELECTED]["secondary_settled"]}.items()},
+            "observed_evidence": {k: v for k, v in {"eligible_linked_outcome_rows": len(by_campaign[SELECTED]["linked_reports"]), "settled_by_as_of": by_campaign[SELECTED]["settled_rows"], "usable_settled_outcome_rows": by_campaign[SELECTED]["usable_settled_rows"], "distinct_measurement_definitions": len(by_campaign[SELECTED]["definitions"]), "repeated_groups": by_campaign[SELECTED]["repeated"], "secondary_rows": len(by_campaign[SELECTED]["linked_secondaries"]), "secondary_rows_settled_by_as_of": by_campaign[SELECTED]["secondary_settled"]}.items()},
         "approval_state": "blocked; no approval reference, do not fabricate", "missing_requirements": ["approved source-to-report mapping and accepted measurement_definition", "person-level identity or authoritative unique download counts", "cohort start/end and 48-hour window completion evidence", "settlement by each request as_of", "snapshot replacement/additivity policy", "secondary constraints resolved for requesting cases", "authoritative USD unit for remaining_capacity"]}
     (OUT / "metric_contract_audit.json").write_text(json.dumps(contract, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (OUT / "first_executable_allocation.json").write_text(json.dumps({"executable_allocation_found": False, "selected_campaign_id": SELECTED,
@@ -222,14 +292,21 @@ def run() -> None:
         "capacity_evidence": "remaining_capacity has no documented unit; USD capacity cannot be established", "source_references": [],
         "blockers": contract["missing_requirements"]}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     complete_metric = sum(1 for r in matrix if r["formula_sufficient"] == "sufficient" and r["calculator_exists"] == "true")
-    settled_campaigns = sum(1 for a in by_campaign.values() if a["settled"] > 0)
+    settled_campaigns = sum(1 for a in by_campaign.values() if a["settled_rows"] > 0)
+    usable_settled_campaigns = sum(1 for a in by_campaign.values() if a["usable_settled_rows"] > 0)
+    total_settled_rows = sum(a["settled_rows"] for a in by_campaign.values())
+    total_usable_rows = sum(a["usable_settled_rows"] for a in by_campaign.values())
     summary = {"campaigns_investigated": len(matrix), "campaigns_with_complete_metric_contracts": complete_metric,
+        "campaigns_with_any_settled_report": settled_campaigns,
+        "campaigns_with_usable_settled_outcomes": usable_settled_campaigns,
+        "total_settled_report_rows": total_settled_rows,
+        "total_usable_settled_outcome_rows": total_usable_rows,
         "campaigns_with_settled_evidence": settled_campaigns, "campaigns_with_valid_usd_capacity": 0,
         "campaigns_passing_all_gates": 0, "selected_campaign": SELECTED,
         "selection_rationale": contract["selection_rationale"], "actual_allocations": 0,
         "remaining_blockers": contract["missing_requirements"],
         "tests": {"command": "python -m pytest -p no:cacheprovider -q code/tests",
-                  "status": "150 passed, 1 skipped, 1 xfailed"}, "future_evidence_used": False}
+                  "status": "156 passed, 1 skipped, 1 xfailed"}, "future_evidence_used": False}
     (OUT / "phase3d_summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 

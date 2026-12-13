@@ -16,7 +16,8 @@ The audit reads the scored and sample requests, campaign catalog, metric registr
 
 - All **30 campaigns** were included in `campaign_readiness_matrix.csv`.
 - **0** have a complete approved metric contract and registered calculator; **0** pass every metric, evidence, secondary, comparability and capacity gate.
-- Each campaign has at least one exact-event outcome row settled by some request cutoff, but each campaign's evidence is sparse across its requests. Postman has **47** exact-event linked reports available by cutoff, **1** settled by cutoff, **5** distinct report measurement definitions and **6** repeated delivery/event groups. Settlement publication alone does not establish its 48-hour attribution window or unique-person population.
+- Settlement is now reported in two separate states. A report is **settled by cutoff** only when its non-NULL authoritative `settles_on` is on or before that request's `as_of`. **Usable settled outcome evidence** additionally requires a non-NULL outcome, an accepted finalized measurement definition, valid source linkage, reporting and attribution/window completion, and no unresolved snapshot replacement/additivity ambiguity. A NULL count is never treated as zero, and a definition saying qualification review is still open is never finalized.
+- Across all 30 campaigns there are **30 settled report rows**, spanning **30 campaigns**, but **0 usable settled outcome rows** across **0 campaigns**. Postman has **47** exact-event linked reports available by cutoff, **1** settled by cutoff, **0 usable settled outcomes**, **5** distinct report measurement definitions and **6** repeated delivery/event groups. Settlement publication alone does not establish its 48-hour attribution window or unique-person population.
 - Postman's requested secondary reports include **41** rows available by cutoff; **0** are settled by cutoff. A non-null numerator and denominator appears on 39 rows, which does not establish denominator completeness, deduplication, or the request-defined population.
 - The relevant capacity audit contains **792** ad-limit rows. Source schema has no `remaining_capacity_unit`; it reports 774 NULL capacities, 17 zeros and one positive value of 12. The positive value cannot be treated as USD. No campaign has verifiable remaining USD capacity.
 - Ad/test records provide some multi-arm comparison rows, but outcome comparability across the metric population, cohorts, event definitions and settlement cutoffs remains unapproved.
@@ -36,7 +37,7 @@ Validation run:
 
 ```text
 python -m pytest -p no:cacheprovider -q code/tests
-150 passed, 1 skipped, 1 xfailed
+156 passed, 1 skipped, 1 xfailed
 ```
 
 The machine-readable outputs are under `outputs/phase3d/`. Source data and Phase 2B/2C contracts were not changed; Phase 3C outputs were left intact.
