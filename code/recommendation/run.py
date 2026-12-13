@@ -63,11 +63,17 @@ def main() -> None:
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("--source", choices=("sample", "scored"), required=True)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--summary", type=Path,
+                        help="Optional machine-readable JSON execution summary path.")
     args = parser.parse_args()
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(message)s")
     default_name = "sample_output.csv" if args.source == "sample" else "output.csv"
     output = args.output or args.root / "outputs" / "phase3_mvp" / default_name
-    print(json.dumps(run(args.root, args.source, output), indent=2))
+    summary = run(args.root, args.source, output)
+    if args.summary:
+        args.summary.parent.mkdir(parents=True, exist_ok=True)
+        args.summary.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(summary, indent=2))
 
 
 if __name__ == "__main__":

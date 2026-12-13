@@ -85,7 +85,7 @@ def test_postman_synthetic_unique_48h_secondary_and_allocation_pipeline(tmp_path
         metric_role="secondary_constraint", secondary_metric="synthetic_failure_rate",
         execution_readiness=ExecutionReadiness.APPROVED_FOR_CALCULATION, approval_references=("TEST-ONLY",),
         measurement_definition_requirements=SimpleNamespace(required=False),
-        aggregation_method=AggregationMethod.RATIO_OF_SUMS, aggregation_grain="delivery")
+        aggregation_method=AggregationMethod.RATIO_OF_SUMS, aggregation_grain="delivery", unit="percent")
     registry = SimpleNamespace(specifications=(spec, secondary_spec))
     def secondary_calculator(row, package):
         value = secondary_rate_from_sqlite(root / "dataset/secondary_reports.sqlite", "synthetic_failure_rate", ["delivery_p"], as_of="2026-12-01")
@@ -127,7 +127,7 @@ def test_secondary_validated_result_is_confirmed():
     spec = SimpleNamespace(metric_spec_id="secondary-v1", campaign_id="campaign_05", metric_role="secondary_constraint",
                            secondary_metric="failure_rate", execution_readiness=ExecutionReadiness.APPROVED_FOR_CALCULATION,
                            approval_references=("approved",), measurement_definition_requirements=SimpleNamespace(required=False),
-                           aggregation_method=AggregationMethod.RATIO_OF_SUMS, aggregation_grain="delivery")
+                           aggregation_method=AggregationMethod.RATIO_OF_SUMS, aggregation_grain="delivery", unit="percent")
     executor = MetricExecutor(SimpleNamespace(specifications=(spec,)), secondary_calculators={
         "failure_rate": lambda _request, _package: SecondaryCalculation(
             value=Decimal("0"), source_refs=("secondary-1",), settled=True,
@@ -137,11 +137,16 @@ def test_secondary_validated_result_is_confirmed():
     package = SimpleNamespace(secondary_reports=[EvidenceRecord(
         source_database="secondary_reports.sqlite", source_table="secondary_reports", source_id="secondary-1",
         raw={"metric": "failure_rate", "reported_on": "2026-11-20", "settles_on": "2026-11-21",
-             "numerator": 1, "denominator": 2}, metric_name="failure_rate", delivery_id="delivery-1",
-        status=EvidenceStatus.CONFIRMED)])
+             "numerator": 0, "denominator": 2}, metric_name="failure_rate", delivery_id="delivery-1",
+        case_id="case-1", status=EvidenceStatus.CONFIRMED)],
+        deliveries=[EvidenceRecord("delivery_report.sqlite", "delivery_report", "delivery-1",
+                                   {"delivery_date": "2026-11-01"}, case_id="case-1",
+                                   delivery_id="delivery-1", scope_id="scope-1", ad_id="ad-1")],
+        advertisements=[EvidenceRecord("ads.sqlite", "ads", "ad-1",
+                                        {"ad_id": "ad-1", "campaign_id": "campaign_05", "ad_source": "campaign"})])
     result = executor.evaluate_secondary({"secondary_metric": "failure_rate", "secondary_operator": "<=",
                                           "secondary_limit_pct": "10", "campaign_id": "campaign_05",
-                                          "as_of": "2026-12-01"}, package=package)
+                                          "case_id": "case-1", "as_of": "2026-12-01"}, package=package)
     assert result.calculable and result.settled and result.meets_limit is True
 
 
@@ -149,7 +154,7 @@ def test_secondary_reported_before_cutoff_but_settled_after_cutoff_is_blocked():
     spec = SimpleNamespace(metric_spec_id="secondary-v1", campaign_id="campaign_05", metric_role="secondary_constraint",
                            secondary_metric="failure_rate", execution_readiness=ExecutionReadiness.APPROVED_FOR_CALCULATION,
                            approval_references=("approved",), measurement_definition_requirements=SimpleNamespace(required=False),
-                           aggregation_method=AggregationMethod.RATIO_OF_SUMS, aggregation_grain="delivery")
+                           aggregation_method=AggregationMethod.RATIO_OF_SUMS, aggregation_grain="delivery", unit="percent")
     executor = MetricExecutor(SimpleNamespace(specifications=(spec,)), secondary_calculators={
         "failure_rate": lambda _request, _package: SecondaryCalculation(
             value=Decimal("0"), source_refs=("secondary-1",), settled=True,
@@ -160,11 +165,65 @@ def test_secondary_reported_before_cutoff_but_settled_after_cutoff_is_blocked():
         source_database="secondary_reports.sqlite", source_table="secondary_reports", source_id="secondary-1",
         raw={"metric": "failure_rate", "reported_on": "2026-11-20", "settles_on": "2026-12-02",
              "numerator": 1, "denominator": 2}, metric_name="failure_rate", delivery_id="delivery-1",
-        status=EvidenceStatus.CONFIRMED)])
+        case_id="case-1", status=EvidenceStatus.CONFIRMED)],
+        deliveries=[EvidenceRecord("delivery_report.sqlite", "delivery_report", "delivery-1",
+                                   {"delivery_date": "2026-11-01"}, case_id="case-1",
+                                   delivery_id="delivery-1", scope_id="scope-1", ad_id="ad-1")],
+        advertisements=[EvidenceRecord("ads.sqlite", "ads", "ad-1",
+                                        {"ad_id": "ad-1", "campaign_id": "campaign_05", "ad_source": "campaign"})])
     result = executor.evaluate_secondary({"secondary_metric": "failure_rate", "secondary_operator": "<=",
                                           "secondary_limit_pct": "10", "campaign_id": "campaign_05",
-                                          "as_of": "2026-12-01"}, package=package)
+             "case_id": "case-1", "as_of": "2026-12-01"}, package=package)
     assert not result.calculable and "not settled by as_of" in result.reason
+
+
+def test_secondary_incomplete_source_refs_and_aggregate_mismatch_are_rejected():
+    spec = SimpleNamespace(metric_spec_id="secondary-v1", campaign_id="campaign_05", metric_role="secondary_constraint",
+                           secondary_metric="failure_rate", execution_readiness=ExecutionReadiness.APPROVED_FOR_CALCULATION,
+                           approval_references=("approved",), measurement_definition_requirements=SimpleNamespace(required=False),
+                           aggregation_method=AggregationMethod.RATIO_OF_SUMS, aggregation_grain="delivery", unit="percent")
+    rows = [EvidenceRecord("secondary_reports.sqlite", "secondary_reports", rid,
+                           {"metric": "failure_rate", "reported_on": "2026-11-20", "settles_on": "2026-11-21",
+                            "numerator": n, "denominator": 2}, metric_name="failure_rate", delivery_id=rid,
+                           case_id="case-1", status=EvidenceStatus.CONFIRMED)
+            for rid, n in (("secondary-1", 1), ("secondary-2", 1))]
+    common = dict(deliveries=[EvidenceRecord("delivery_report.sqlite", "delivery_report", rid,
+                                             {"delivery_date": "2026-11-01"}, case_id="case-1",
+                                             delivery_id=rid, scope_id="scope-1", ad_id="ad-1")
+                             for rid in ("secondary-1", "secondary-2")],
+                  advertisements=[EvidenceRecord("ads.sqlite", "ads", "ad-1",
+                                                  {"ad_id": "ad-1", "campaign_id": "campaign_05", "ad_source": "campaign"})])
+    def calc(_request, _package):
+        return SecondaryCalculation(value=Decimal("50"), source_refs=("secondary-1",), settled=True,
+                                    definition_accepted=True, reporting_complete=True, attribution_complete=True,
+                                    reason="claimed", measurement_definition_valid=True,
+                                    denominator_valid=True, aggregation_valid=True)
+    executor = MetricExecutor(SimpleNamespace(specifications=(spec,)), secondary_calculators={"failure_rate": calc})
+    package = SimpleNamespace(secondary_reports=rows, **common)
+    result = executor.evaluate_secondary({"secondary_metric": "failure_rate", "campaign_id": "campaign_05",
+                                          "case_id": "case-1", "as_of": "2026-12-01"}, package=package)
+    assert not result.calculable and "incomplete" in result.reason
+
+    def calc_all(_request, _package):
+        return SecondaryCalculation(value=Decimal("40"), source_refs=("secondary-1", "secondary-2"), settled=True,
+                                    definition_accepted=True, reporting_complete=True, attribution_complete=True,
+                                    reason="claimed", measurement_definition_valid=True,
+                                    denominator_valid=True, aggregation_valid=True)
+    executor = MetricExecutor(SimpleNamespace(specifications=(spec,)), secondary_calculators={"failure_rate": calc_all})
+    result = executor.evaluate_secondary({"secondary_metric": "failure_rate", "campaign_id": "campaign_05",
+                                          "case_id": "case-1", "as_of": "2026-12-01"}, package=package)
+    assert not result.calculable and "does not match" in result.reason
+
+    rows[1].delivery_id = "secondary-1"
+    result = executor.evaluate_secondary({"secondary_metric": "failure_rate", "campaign_id": "campaign_05",
+                                          "case_id": "case-1", "as_of": "2026-12-01"}, package=package)
+    assert not result.calculable and "Repeated secondary snapshots" in result.reason
+
+    rows[1].delivery_id = "secondary-2"
+    rows[0].case_id = "other-case"
+    result = executor.evaluate_secondary({"secondary_metric": "failure_rate", "campaign_id": "campaign_05",
+                                          "case_id": "case-1", "as_of": "2026-12-01"}, package=package)
+    assert not result.calculable and "different request" in result.reason
 
 
 def test_real_schema_inventory_covers_all_eight_databases_without_inventing_identity():
