@@ -1,0 +1,18 @@
+{
+  "requests": 5,
+  "reviewed": 5,
+  "changed": [
+    "case_52",
+    "case_64",
+    "case_71"
+  ],
+  "usage": {
+    "calls": 5,
+    "cache_hits": 0,
+    "input_tokens": 25352,
+    "output_tokens": 978,
+    "errors": 2,
+    "rate_limits": 0,
+    "unknown_usage": 0
+  }
+}

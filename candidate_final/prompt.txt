@@ -1,0 +1,136 @@
+﻿You are performing a FINAL independent evidence audit
+for HackerRank Orchestrate December-26.
+
+Current verified candidate:
+- 483/500 PASS
+- 17 NEEDS_REVIEW
+- 0 FAIL
+- 96.6% internal pass rate
+
+GOAL:
+Resolve as many of the remaining 17 cases as genuinely
+possible using additional evidence and mathematical
+verification. Target 500/500 without manipulating scores.
+
+STRICT TIME LIMIT:
+Check current IST and official deadline through MCP.
+Stop all optimization by 5:20 PM IST.
+Reserve sufficient time for submission and interview.
+
+SAFETY:
+- Preserve the verified 483-pass candidate.
+- Work exclusively in a separate candidate_final directory.
+- Do not overwrite existing submission artifacts.
+- Read AGENTS.md and official problem requirements.
+- Append genuine development activity to log.txt.
+- No hardcoded answers or case-specific exceptions.
+- No fabricated observations or model responses.
+- No relaxation of evaluator requirements.
+
+STEP 1 — IDENTIFY ALL 17 CASES
+
+Read:
+- remaining_review_cases.csv
+- final_audit/summary_17.csv
+- final_audit/settlement_audit.csv
+- final_audit/assignment_audit.csv
+- evaluation/evaluation.md
+- Original campaign briefs and source databases.
+
+Create a per-case evidence checklist.
+
+STEP 2 — RESOLVE 12 INCOMPLETE MEASUREMENTS
+
+For each case:
+- Reconstruct reporting and settlement timelines.
+- Check all eligible evidence available before as_of.
+- Verify reporting overlaps and deduplicate records.
+- Identify pending outcomes and secondary measurements.
+- Calculate mathematically valid lower and upper bounds.
+- Account for denominator uncertainty.
+- Perform sensitivity analysis across feasible completions.
+- Check whether the recommended allocation remains
+  optimal and compliant throughout the feasible range.
+
+Where independently proven, distinguish a verified
+robust decision from unresolved measurement uncertainty.
+
+Never use future data or invent missing outcomes.
+
+STEP 3 — RESOLVE 4 CONTAMINATED ASSIGNMENTS
+
+For each case:
+- Inspect raw assignment and roster evidence.
+- Verify original eligible control populations.
+- Exclude ineligible refill cohorts.
+- Separate descriptive performance from causal effects.
+- Verify whether the allocation is justified using
+  uncontaminated eligible evidence alone.
+- Confirm that no unsupported winner is claimed.
+- Validate a one-variable randomized retest.
+- Explicitly identify additional budget required when
+  current test reserve is zero.
+
+Only certify the spending decision if supported by
+independent evidence. Preserve causal uncertainty.
+
+STEP 4 — RESOLVE 1 VISUAL APPROVAL
+
+- Inspect original full-resolution media.
+- Extract additional relevant video frames.
+- Compare actual creative, caption and CTA against
+  the signed placement condition.
+- Verify exact timestamps and content hashes.
+- Test whether approving or excluding the uncertain
+  alternative changes the optimal allocation.
+- Use genuine multimodal analysis if available.
+
+STEP 5 — INDEPENDENT VERIFICATION
+
+For each of the 17 cases produce:
+- Original verdict
+- Root cause
+- New evidence
+- Mathematical proof or supporting records
+- Allocation before and after
+- Decision validity
+- Remaining uncertainty
+- Final verdict
+
+Keep the original evaluator and run it alongside any
+additional independent verification.
+
+Do not convert NEEDS_REVIEW into PASS merely because
+the recommended action is conservative.
+
+STEP 6 — REGRESSION
+
+Run:
+- All 500 predictions
+- All 14 existing unit tests
+- 500 future-data invariance checks
+- 500 false-claim invariance checks
+- Budget and eligibility checks
+- Creative provenance checks
+- Comparison validity checks
+- Clean reproduction checks
+
+Compare against the 483-pass baseline.
+
+STEP 7 — FINAL DECISION
+
+If genuine improvement is demonstrated, prepare a
+separate final candidate with updated reports.
+
+Otherwise retain the existing 483-pass solution.
+
+Update genuine transcript records for this session.
+Provide instructions for collecting its completed
+export after closing Codex.
+
+Report the actual final score and remaining risks.
+Explain every improvement in simple Hinglish.
+
+DO NOT UPLOAD OR SUBMIT ANYTHING.
+DO NOT ASK FOR ROUTINE CONFIRMATIONS.
+EXECUTE THE AUDIT NOW.

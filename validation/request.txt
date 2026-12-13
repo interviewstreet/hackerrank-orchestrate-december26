@@ -1,0 +1,298 @@
+﻿You are my senior AI/ML engineer, agent architect,
+statistician and independent evaluator for HackerRank
+Orchestrate December-26.
+
+GOAL:
+Build the strongest possible hackathon submission.
+Target 500/500 genuinely validated cases without
+manipulating the evaluator or hardcoding answers.
+
+Repository:
+[local profile]\hackerrank-orchestrate-december26
+
+Use hackerrank-orchestrate-mcp.
+
+CURRENT BASELINE — independently verify:
+- 500 predictions
+- 465 PASS
+- 35 NEEDS_REVIEW
+- 0 FAIL
+- 37/37 sample allocations
+- 7/7 sample creative recommendations
+- 9/9 sample comparisons
+- 98.5% sample evidence recall
+
+PHASE 1 — SAFETY AND AUDIT
+
+1. Read AGENTS.md, problem_statement.md, SUBMISSION.md,
+   agent_trace_instructions.md, README.md and all code.
+2. Check official deadline and remaining time through MCP.
+3. Append genuine development activity to log.txt.
+4. Back up the complete current solution in baseline_465.
+5. Work in a separate directory.
+6. Run the existing agent, evaluator and all tests.
+7. Identify the exact reasons behind every remaining
+   NEEDS_REVIEW case.
+8. Generate review_analysis.csv containing case ID,
+   evidence, uncertainty, root cause and proposed fix.
+
+PHASE 2 — RESOLVE ALL 35 REVIEW CASES
+
+Investigate every flagged case individually using
+original campaign briefs, SQLite records, supplied
+images, actual video frames and placement conditions.
+
+Group failures into generalizable categories.
+Implement reusable solutions rather than case-specific
+exceptions.
+
+For every unresolved case determine:
+- What evidence is missing?
+- Is the evidence available before as_of?
+- Is the creative actually eligible?
+- Are outcomes settled?
+- Is the correct secondary denominator used?
+- Are assignment cohorts independent?
+- Can the uncertainty be resolved objectively?
+- Is withholding spending the correct decision?
+
+Never treat zero allocation as automatically incorrect.
+Never approve unsupported spending.
+
+PHASE 3 — GENUINE MULTIMODAL AI
+
+Inspect code/agent/clearance.py.
+
+Remove campaign-specific keyword-to-answer mappings,
+hardcoded product conditions, location-specific rules,
+language-specific answer mappings and fixed creative
+approval patterns.
+
+Replace them with general multimodal reasoning.
+
+Implement the following workflow:
+
+1. Extract placement requirements from the brief,
+   question and applicable approval records.
+2. Retrieve actual media, captions and CTA.
+3. Inspect images and frames within served windows.
+4. Use OCR as supporting evidence.
+5. Use a vision-language model for semantic verification
+   when available.
+6. Return schema-validated structured observations.
+7. Independently verify the cited image, timestamp,
+   caption and supporting evidence.
+8. Resolve disagreements conservatively.
+9. Cache genuine model responses using content hashes.
+10. Reject fabricated descriptions and unsupported claims.
+
+Use LLM_API_KEY, LLM_BASE_URL and LLM_MODEL from .env.
+Never display or commit credentials.
+
+First run a five-case pilot.
+Measure improvement, latency, tokens and estimated cost.
+Respect rate limits and implement bounded retries.
+
+If the API is unavailable, report this honestly.
+Do not simulate API calls or fabricate model responses.
+
+The model may interpret evidence and explain decisions.
+Python must compute every metric and monetary amount.
+
+PHASE 4 — IMPROVE BUDGET OPTIMIZATION
+
+Preserve the existing statistical improvements.
+
+Investigate whether a constrained optimization solver
+can improve decisions over the current greedy planner.
+
+Consider:
+- Client objective
+- Available budget
+- Eligible markets and audiences
+- Channel and placement limits
+- Ad-level spending caps
+- Minimum booking requirements
+- Shared caps
+- Fixed booking options
+- Secondary metric constraints
+- Settled outcome availability
+- Creative eligibility
+- Remaining capacity
+
+Use exact enumeration or linear/mixed-integer
+optimization where appropriate.
+
+Compare the optimized solution with the existing
+planner on all 500 requests.
+
+Retain changes only when supported by the evidence
+and client requirements.
+
+PHASE 5 — STRENGTHEN CAUSAL REASONING
+
+Verify every completed A/B comparison.
+
+Check:
+- Randomization evidence
+- Treatment contamination
+- Duplicate exposure
+- Audience overlap
+- Assignment independence
+- Replenishment or expansion batches
+- Different measurement windows
+- Unsettled outcomes
+- Multiple simultaneous creative changes
+- Statistical uncertainty
+- Correct denominators
+
+Never claim causal superiority from insufficient evidence.
+
+When a valid conclusion cannot be reached, propose
+a clean one-variable experiment with:
+- Control and treatment
+- Randomized disjoint assignment
+- Variables held constant
+- Primary success metric
+- Secondary guardrail
+- Decision rule
+- Budget feasibility
+- Measurement maturity
+- Decision-deadline feasibility
+
+Specifically investigate the previously identified
+deadline feasibility problems in case_50, case_88
+and case_459, without hardcoding their answers.
+
+PHASE 6 — INDEPENDENT EVALUATOR
+
+Build an evaluator that independently verifies the
+agent's decisions against original source records.
+
+Do not simply reuse the planner's approval functions
+as proof that its decisions are correct.
+
+Validate:
+- Complete schema
+- Exactly 500 unique predictions
+- Correct case ordering
+- JSON structure
+- Historical evidence cutoff
+- Evidence completeness and attribution
+- Financial arithmetic
+- Secondary metric compliance
+- Placement eligibility
+- Creative claims
+- Comparison validity
+- Proposed experiment feasibility
+- Unsupported causal statements
+- Trace-to-output consistency
+- Rationale under 70 words
+
+Add adversarial and mutation tests:
+- Future data injection
+- False performance claims in questions
+- Changed creative assets
+- Changed CTA
+- False visual evidence
+- Invalid timestamps
+- Forged comparison results
+- Missing citations
+- Altered budget limits
+- Incorrect denominators
+- Prompt injection in data and media
+- API failures and malformed model responses
+
+Run these checks across all applicable requests.
+
+Never:
+- Delete legitimate review checks.
+- Convert NEEDS_REVIEW into PASS without evidence.
+- Change thresholds merely to increase scores.
+- Hardcode case IDs or expected answers.
+- Read sample answers while generating scored plans.
+- Edit output.csv manually.
+- Fabricate observations, costs, logs or transcripts.
+
+If an unresolved case genuinely requires human review,
+retain NEEDS_REVIEW and explain why.
+
+PHASE 7 — REGRESSION AND MODEL COMPARISON
+
+Compare:
+
+A. Original 465-pass baseline
+B. Improved deterministic planner
+C. Improved model-assisted agent
+
+Report after every major change:
+- PASS, NEEDS_REVIEW and FAIL
+- Sample allocation accuracy
+- Comparison precision and recall
+- Creative precision and recall
+- Evidence precision and recall
+- Unsupported claim count
+- Constraint violations
+- Number of changed allocations
+- Token usage and cost
+- Runtime
+- Reproducibility
+
+Treat the 37 public examples as development examples,
+not an independent accuracy estimate.
+
+Investigate every regression before retaining a change.
+
+PHASE 8 — FINAL SUBMISSION QUALITY
+
+Generate:
+- output.csv
+- code.zip
+- chat_transcript.zip
+- evaluation/evaluation.md
+- evaluation/usage_report.md
+- README.md
+- allocation_changes.csv
+- remaining_review_cases.csv
+- interview_preparation.md
+
+Include 20 likely AI interview questions with concise,
+honest answers in simple Hinglish about the actual
+implementation and its limitations.
+
+Collect genuine completed coding-agent session exports
+according to agent_trace_instructions.md.
+
+Never fabricate missing raw transcripts.
+Document unavailable history honestly.
+
+Verify archive integrity, dependencies, clean extraction,
+offline reproduction and all 500 predictions.
+
+Exclude credentials, private .env files, virtual
+environments, caches, dataset and build artifacts.
+
+FINAL REPORT:
+
+Show a comparison table between the original baseline
+and final candidate.
+
+Explain:
+1. Which solution is strongest and why?
+2. How many cases genuinely improved?
+3. Which uncertainties remain?
+4. What scoring risks remain?
+5. Can the solution be defended in the AI interview?
+6. Is it ready for submission?
+
+Work autonomously through all phases.
+Do not stop after producing a plan.
+Implement, execute, test and verify.
+
+Respect the deadline of 13 December 2026, 6 PM IST,
+subject to official MCP verification.
+Stop new features at 3 PM IST and prioritize final
+validation, packaging and interview preparation.
+
+DO NOT UPLOAD OR SUBMIT ANYTHING UNTIL I EXPLICITLY
+CONFIRM.

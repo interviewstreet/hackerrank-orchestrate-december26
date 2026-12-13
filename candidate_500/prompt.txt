@@ -1,0 +1,154 @@
+﻿I authorize an exception to my earlier feature freeze
+for targeted improvements to the remaining 35 cases
+and critical evaluator weaknesses.
+
+Use hackerrank-orchestrate-mcp.
+
+GOAL:
+Achieve 500/500 genuinely validated cases wherever
+supported by evidence. Maximize official assessment
+quality, correctness and interview defensibility.
+
+Preserve baseline_465 completely.
+Work in a separate candidate_500 directory.
+
+Check the official deadline first. Reserve at least
+45 minutes for packaging, submission and interview
+preparation.
+
+PHASE 1 — RESOLVE 19 VISUAL APPROVAL CASES
+
+- Inspect every relevant original image and video.
+- Extract additional frames within served intervals.
+- Inspect exact timestamps, body copy and CTA.
+- Verify placement requirements independently.
+- Use multimodal reasoning where available.
+- Corroborate observations with OCR and source records.
+- Resolve conflicting visual evidence.
+- Never approve an unsupported creative.
+- Verify whether withholding is the correct decision.
+- Remove campaign-specific approval mappings where
+  a verified general replacement is available.
+
+PHASE 2 — RESOLVE 12 INCOMPLETE MEASUREMENT CASES
+
+- Reconstruct reporting and settlement timelines.
+- Retrieve all relevant evidence available by as_of.
+- Verify numerators, denominators and reporting windows.
+- Distinguish confirmed zero from missing information.
+- Calculate mathematically valid best-case and
+  worst-case bounds wherever possible.
+- Determine whether the decision remains valid
+  across all feasible unresolved outcomes.
+- If evidence remains insufficient, withhold spending
+  and specify exactly what evidence would release it.
+
+PHASE 3 — RESOLVE 4 CONTAMINATED ASSIGNMENT CASES
+
+- Audit audience assignment and roster reconciliation.
+- Identify overlapping, replenished and repeated users.
+- Separate incompatible cohorts.
+- Never claim causal superiority without support.
+- Verify whether independent eligible cohorts support
+  a descriptive spending decision.
+- Propose a clean randomized one-variable experiment
+  with cost, timing and decision thresholds.
+
+PHASE 4 — FIX KNOWN EVALUATOR WEAKNESSES
+
+Investigate and fix:
+- 61 missing-media evaluator exceptions.
+- 34 CTA mutations that previously received PASS.
+- Shared planner and evaluator approval logic.
+- OCR variation across 288 traces.
+- Unsupported creative and comparison claims.
+
+Validate mandatory CTA conditions independently.
+Distinguish harmless CTA changes from violations.
+
+Missing required media must produce an explicit
+verdict rather than an exception.
+
+PHASE 5 — INDEPENDENT ASSESSMENT
+
+Evaluate each of all 500 cases on:
+
+1. Evidence retrieval and completeness.
+2. Historical cutoff compliance.
+3. Allocation correctness.
+4. Budget reconciliation.
+5. Secondary metric compliance.
+6. Market and audience eligibility.
+7. Creative approval and provenance.
+8. Comparison validity.
+9. Experiment feasibility.
+10. Rationale factual correctness.
+11. Uncertainty handling.
+12. Reproducibility.
+
+Generate assessment_500.csv containing the result
+and evidence for each applicable dimension.
+
+Distinguish between:
+- Verified correct allocation.
+- Verified justified abstention.
+- Unresolved evidence.
+- Actual decision failure.
+
+A justified abstention can pass the decision check
+when independently demonstrated to be correct.
+Preserve unresolved evidence flags separately.
+
+Do not redefine the original PASS criteria merely
+to obtain a higher score.
+
+PHASE 6 — FULL REGRESSION
+
+Run all existing and new tests across all applicable
+cases.
+
+Required targets:
+- 500/500 schema compliance.
+- 500/500 budget compliance.
+- 500/500 future-data invariance.
+- 500/500 false-claim invariance.
+- Zero evaluator crashes.
+- Zero unsupported approvals.
+- Zero fabricated evidence.
+- 100% detection of genuine constraint violations.
+- 37/37 sample allocations.
+- 7/7 sample creative recommendations.
+- 9/9 sample comparisons.
+
+Report evidence precision and recall independently.
+
+PHASE 7 — FINAL COMPARISON
+
+Compare baseline_465 and candidate_500.
+
+Report:
+- Original evaluator PASS count.
+- Independent evaluator PASS count.
+- Unresolved cases.
+- Changed allocations and supporting evidence.
+- Regression results.
+- Model usage and cost.
+- Remaining scoring risks.
+- Estimated reproducibility limitations.
+
+Never hardcode answers, case IDs or sample labels.
+Never invent evidence or model responses.
+Never modify scored CSV rows manually.
+Never hide remaining uncertainty.
+Never fabricate transcripts.
+
+Keep the original baseline if improvements cannot
+be demonstrated.
+
+Prepare final submission artifacts only after
+validation.
+
+DO NOT UPLOAD OR SUBMIT WITHOUT MY EXPLICIT APPROVAL.
+
+Execute the complete workflow now.
+Explain progress in simple Hinglish.

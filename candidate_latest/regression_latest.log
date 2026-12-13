@@ -1,0 +1,28 @@
+code/evaluation/test_safety.py 0
+code/evaluation/test_evidence.py 0
+code/evaluation/test_buttons.py 0
+code/evaluation/probes.py 1
+Traceback (most recent call last):
+  File "C:\Users\nanda\hackerrank-orchestrate-december26\candidate_latest\code\evaluation\probes.py", line 74, in <module>
+    if __name__=='__main__':run()
+                            ~~~^^
+  File "C:\Users\nanda\hackerrank-orchestrate-december26\candidate_latest\code\evaluation\probes.py", line 41, in run
+    baseline=[plan_case(c)[0] for c in cases]
+              ~~~~~~~~~^^^
+  File "C:\Users\nanda\hackerrank-orchestrate-december26\candidate_latest\code\agent\run.py", line 16, in plan_case
+    allowed,review=vision.screen(records,case,terms)
+                   ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nanda\hackerrank-orchestrate-december26\candidate_latest\code\agent\vision.py", line 116, in screen
+    log=inspect(r,case,rule)
+  File "C:\Users\nanda\hackerrank-orchestrate-december26\candidate_latest\code\agent\vision.py", line 63, in inspect
+    cues={k:observe(*v) for k,v in samples.items()}
+            ~~~~~~~^^^^
+  File "C:\Users\nanda\hackerrank-orchestrate-december26\candidate_latest\code\agent\vision.py", line 33, in observe
+    import tesserocr,io
+ModuleNotFoundError: No module named 'tesserocr'
+code/evaluation/stress.py 0
+code/evaluation/mutations.py 0
+code/evaluation/swaps.py 0
+code/evaluation/score.py 0
+main.py --sample 2
+C:\Users\nanda\AppData\Local\Programs\Python\Python313\python.exe: can't open file 'C:\\Users\\nanda\\hackerrank-orchestrate-december26\\candidate_latest\\main.py': [Errno 2] No such file or directory

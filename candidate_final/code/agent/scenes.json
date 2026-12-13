@@ -1,0 +1,422 @@
+{
+  "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d": [
+    {
+      "start": null,
+      "end": null,
+      "frames": [
+        null
+      ],
+      "summary": "Dollar chart is grouped by model. Team, project and key are named in the subtitle only.",
+      "not_visible_in_samples": [
+        "ownership breakdown"
+      ],
+      "ocr": {
+        "None": "ramp2 Alcosts. Clearer ownership. ons '$884K spent this week - ae eum"
+      }
+    }
+  ],
+  "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669": [
+    {
+      "start": 6300,
+      "end": 11500,
+      "frames": [
+        6416,
+        7131,
+        7863,
+        8104,
+        8977,
+        9869,
+        10096,
+        10745,
+        11409
+      ],
+      "summary": "Weekly schedule grid and team schedule title throughout sampled frames.",
+      "not_visible_in_samples": [
+        "group-chat problem"
+      ],
+      "ocr": {
+        "7131": "e This week o=: oo 7\" ce 2 ® a 2 es ox o= c= [J",
+        "8977": "snen This week o=: a see = =",
+        "10745": "One schedule the whole team can see == enen This week ou ne sm 6 on > = an aa net"
+      }
+    },
+    {
+      "start": 0,
+      "end": 5200,
+      "frames": [
+        116,
+        831,
+        1563,
+        1804,
+        2677,
+        3569,
+        3796,
+        4445,
+        5109
+      ],
+      "summary": "Chat bubbles switch to a typed request. The grid is not yet displayed.",
+      "not_visible_in_samples": [
+        "populated weekly shift schedule"
+      ],
+      "ocr": {
+        "831": "Still sorting shifts in the group chat? a= DA 1 take my Thu clos",
+        "2677": "Still sorting shifts in the group chat? Create a shared shift sched s °°",
+        "4445": "Still sorting shifts in the group chat? Create a shared shift schedule with attendance and leave : a)"
+      }
+    }
+  ],
+  "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da": [
+    {
+      "start": 7800,
+      "end": 12000,
+      "frames": [
+        7894,
+        8473,
+        9066,
+        9261,
+        9968,
+        10690,
+        10873,
+        11394,
+        11927
+      ],
+      "summary": "Folded phone, sharing interface and close-up of a speaker.",
+      "not_visible_in_samples": [
+        "Samsung presents"
+      ],
+      "ocr": {
+        "8473": "Ie mie",
+        "9968": "ca) = .y ;",
+        "11394": ""
+      }
+    },
+    {
+      "start": 0,
+      "end": 5200,
+      "frames": [
+        116,
+        833,
+        1566,
+        1809,
+        2683,
+        3578,
+        3805,
+        4450,
+        5110
+      ],
+      "summary": "Cast introduction, title and conversation shots.",
+      "not_visible_in_samples": [
+        "quick share"
+      ],
+      "ocr": {
+        "833": "ai ( SUNE™ ee",
+        "2683": "€&",
+        "4450": "i"
+      }
+    }
+  ],
+  "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0": [
+    {
+      "start": 8700,
+      "end": 11600,
+      "frames": [
+        8764,
+        9163,
+        9571,
+        9706,
+        10192,
+        10690,
+        10816,
+        11179,
+        11549
+      ],
+      "summary": "Editor and generated release notes with section headings.",
+      "not_visible_in_samples": [
+        "automation setup dialog"
+      ],
+      "ocr": {
+        "9163": "Grr coptLor apm Put repetitive work on auto-repeat. ——— rats —",
+        "10192": "rte conrLor apm Put repetitive work on auto-repeat. es Silane Ss —",
+        "11179": "rte conrLor apm Put repetitive work on auto-repeat. = —- ar se"
+      }
+    },
+    {
+      "start": 2700,
+      "end": 6200,
+      "frames": [
+        2778,
+        3259,
+        3751,
+        3914,
+        4501,
+        5102,
+        5255,
+        5692,
+        6139
+      ],
+      "summary": "Automation dialog with trigger fields, followed by editor transition.",
+      "not_visible_in_samples": [
+        "generated draft"
+      ],
+      "ocr": {
+        "3259": ". Put repetitive work on auto-repeat.",
+        "4501": ". Put repetitive work on auto-repeat.",
+        "5692": ". Put repetitive work on auto-repeat."
+      }
+    }
+  ],
+  "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378": [
+    {
+      "start": 20700,
+      "end": 24500,
+      "frames": [
+        20785,
+        21307,
+        21842,
+        22018,
+        22656,
+        23308,
+        23474,
+        23948,
+        24433
+      ],
+      "summary": "Purple title card with white payment links lettering.",
+      "not_visible_in_samples": [
+        "example checkout",
+        "payment-method list"
+      ],
+      "ocr": {
+        "21307": "es",
+        "22656": "es",
+        "23948": "inmnutes th"
+      }
+    }
+  ],
+  "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971": [
+    {
+      "start": 0,
+      "end": 2900,
+      "frames": [
+        65,
+        466,
+        877,
+        1012,
+        1502,
+        2002,
+        2129,
+        2485,
+        2850
+      ],
+      "summary": "Green sweater, discussion at an empty wooden table in the opening shot.",
+      "not_visible_in_samples": [
+        "open laptop"
+      ],
+      "ocr": {
+        "466": "",
+        "1502": "",
+        "2485": ""
+      }
+    }
+  ],
+  "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d": [
+    {
+      "start": 4900,
+      "end": 10500,
+      "frames": [
+        5026,
+        5800,
+        6592,
+        6853,
+        7797,
+        8763,
+        9007,
+        9697,
+        10403
+      ],
+      "summary": "Individual kitchen shots with a mug, then another adult, then mug again.",
+      "not_visible_in_samples": [
+        "shared meal table"
+      ],
+      "ocr": {
+        "5800": "me il} il =) |",
+        "7797": "",
+        "9697": "a"
+      }
+    }
+  ],
+  "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23": [
+    {
+      "start": 0,
+      "end": 3900,
+      "frames": [
+        87,
+        623,
+        1172,
+        1353,
+        2007,
+        2676,
+        2847,
+        3334,
+        3832
+      ],
+      "summary": "Person in car, then order-ahead title over a phone, without a time menu.",
+      "not_visible_in_samples": [
+        "pickup-time selector"
+      ],
+      "ocr": {
+        "623": "STARBUCKS REWARDS po~=no Coffee break? We've got",
+        "2007": ". SS yl",
+        "3334": "Y SS & y|"
+      }
+    }
+  ],
+  "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299": [
+    {
+      "start": 0,
+      "end": 3100,
+      "frames": [
+        70,
+        500,
+        940,
+        1085,
+        1609,
+        2145,
+        2280,
+        2659,
+        3047
+      ],
+      "summary": "Lifestyle shot. Brand is legible but small flavor lettering is indistinct in the opening second.",
+      "not_visible_in_samples": [
+        "legible salted caramel creme wrapper"
+      ],
+      "ocr": {
+        "500": "\\, | 7a i & eZ . i | v",
+        "1609": "a",
+        "2659": "a"
+      }
+    }
+  ],
+  "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86": [
+    {
+      "start": null,
+      "end": null,
+      "frames": [
+        null
+      ],
+      "summary": "Safety headline with adult and child. No visible furniture demonstration.",
+      "not_visible_in_samples": [
+        "tilted dresser",
+        "open drawers"
+      ],
+      "ocr": {
+        "None": "A 2 Le"
+      }
+    }
+  ],
+  "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df": [
+    {
+      "start": 21000,
+      "end": 25800,
+      "frames": [
+        21108,
+        21773,
+        22454,
+        22679,
+        23490,
+        24319,
+        24528,
+        25116,
+        25717
+      ],
+      "summary": "White checkout interface with payment types and black text bubbles.",
+      "not_visible_in_samples": [
+        "purple payment links title card"
+      ],
+      "ocr": {
+        "21773": "Payment method OB ow om a =i",
+        "23490": "Pe ] Payment metro ont ry 1 Avasesovecrona © © wont . or) & Sze",
+        "25116": "Payment method cos ome 1 aveece abet oot © ecm ° 4 sony —"
+      }
+    }
+  ],
+  "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0": [
+    {
+      "start": 1700,
+      "end": 5400,
+      "frames": [
+        1782,
+        2291,
+        2812,
+        2984,
+        3604,
+        4239,
+        4401,
+        4863,
+        5335
+      ],
+      "summary": "Same phones title followed by a hand holding phones.",
+      "not_visible_in_samples": [
+        "starting monthly price",
+        "four-line qualifier"
+      ],
+      "ocr": {
+        "2291": "Same phones. New plan.",
+        "3604": "Same phones. New plan.",
+        "4863": "e"
+      }
+    }
+  ],
+  "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824": [
+    {
+      "start": 0,
+      "end": 10005,
+      "frames": [
+        84,
+        600,
+        1128,
+        1396,
+        2600,
+        3832,
+        4420,
+        7002,
+        9644
+      ],
+      "summary": "Animated Santa and gift lettering on purple.",
+      "not_visible_in_samples": [
+        "physical postal service sign",
+        "purple gift message board"
+      ],
+      "ocr": {
+        "600": ". e ° Send a free gift secretly to someone special. : Cadbry °",
+        "2600": "e . ° Send a free gift secretly t someone special. 7 Cadbury sane Sear Cadbrg Secret Sant =e",
+        "7002": ". ° Senda free gift Someone special. Cadbury, . Sala Search Cadbrg Secret Santa neater ee."
+      }
+    }
+  ],
+  "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5": [
+    {
+      "start": 31700,
+      "end": 35800,
+      "frames": [
+        31791,
+        32355,
+        32932,
+        33122,
+        33810,
+        34514,
+        34693,
+        35205,
+        35728
+      ],
+      "summary": "Road race, side profile and blue ear clip. No on-screen training story in the reviewed cut.",
+      "not_visible_in_samples": [
+        "training caption"
+      ],
+      "ocr": {
+        "32355": "a heh —",
+        "33810": "od ay",
+        "35205": "—_"
+      }
+    }
+  ]
+}

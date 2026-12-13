@@ -1,0 +1,48 @@
+{
+  "calls": 14,
+  "cache_hits": 6,
+  "input_tokens": 82952,
+  "output_tokens": 2342,
+  "errors": 12,
+  "rate_limits": 11,
+  "unknown_usage": 0,
+  "requests": 500,
+  "model": "gemini-3.8-flash",
+  "provider": "Google",
+  "reported_total": 104504,
+  "pilot": {
+    "calls": 5,
+    "cache_hits": 0,
+    "input_tokens": 25352,
+    "output_tokens": 978,
+    "errors": 2,
+    "rate_limits": 0,
+    "unknown_usage": 0
+  },
+  "retry": {
+    "reported_total": 0,
+    "calls": 0,
+    "cache_hits": 20,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "errors": 1,
+    "rate_limits": 1,
+    "unknown_usage": 0,
+    "model": "gemini-3.8-flash",
+    "provider": "Google",
+    "requests": 500
+  },
+  "replay": {
+    "reported_total": 0,
+    "calls": 0,
+    "cache_hits": 20,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "errors": 0,
+    "rate_limits": 0,
+    "unknown_usage": 0,
+    "model": "gemini-3.8-flash",
+    "provider": "Google",
+    "requests": 500
+  }
+}
