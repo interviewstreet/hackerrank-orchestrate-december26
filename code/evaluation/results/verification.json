@@ -1,0 +1,19 @@
+{
+ "checked": {
+  "certificates": 500,
+  "evidence": 5706,
+  "thresholds": 577,
+  "budget_points": 1984,
+  "intervals": 1087,
+  "poisson": 1066
+ },
+ "problems": {
+  "certificate": [],
+  "sensitivity": [],
+  "uncertainty": []
+ },
+ "byar_vs_exact_worst_pct": {
+  "counts_0_4": 0.0,
+  "counts_5_up": 0.8
+ }
+}

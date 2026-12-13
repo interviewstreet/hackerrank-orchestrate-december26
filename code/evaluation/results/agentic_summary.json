@@ -1,0 +1,102 @@
+{
+ "cases": 25,
+ "routes": {
+  "deep_agent": 24,
+  "advisor": 1
+ },
+ "planned": 25,
+ "inspected_media": 25,
+ "accepted_gates": 17,
+ "delegations": 2,
+ "v1_weak": [
+  "case_160"
+ ],
+ "v1_review": {
+  "drafts": 25,
+  "factual": 22,
+  "useful": 24,
+  "accepted": 21
+ },
+ "agent_review": {
+  "drafts": 17,
+  "factual": 7,
+  "useful": 7,
+  "accepted": 6
+ },
+ "advisor": {
+  "calls": {
+   "mean": 6.92,
+   "median": 7,
+   "max": 11,
+   "total": 173
+  },
+  "input_tokens": {
+   "mean": 12995.96,
+   "median": 13428,
+   "max": 27385,
+   "total": 324899
+  },
+  "output_tokens": {
+   "mean": 1415.92,
+   "median": 1440,
+   "max": 2989,
+   "total": 35398
+  },
+  "cost_usd": {
+   "mean": 0.0136,
+   "median": 0.0104,
+   "max": 0.0344,
+   "total": 0.3389
+  },
+  "seconds": {
+   "mean": 63.608,
+   "median": 54.3,
+   "max": 189.2,
+   "total": 1590.2
+  },
+  "calls_without_timing": 2
+ },
+ "agent": {
+  "calls": {
+   "mean": 9.64,
+   "median": 10,
+   "max": 13,
+   "total": 241
+  },
+  "input_tokens": {
+   "mean": 35842.2,
+   "median": 35074,
+   "max": 43157,
+   "total": 896055
+  },
+  "output_tokens": {
+   "mean": 1163.16,
+   "median": 1106,
+   "max": 2039,
+   "total": 29079
+  },
+  "cost_usd": {
+   "mean": 0.0107,
+   "median": 0.0107,
+   "max": 0.0135,
+   "total": 0.2676
+  },
+  "seconds": {
+   "mean": 26.264,
+   "median": 25.1,
+   "max": 50.2,
+   "total": 656.6
+  },
+  "calls_without_timing": 0
+ },
+ "intent": {
+  "parser": [
+   36,
+   37
+  ],
+  "decision_1": [
+   30,
+   37
+  ]
+ }
+}

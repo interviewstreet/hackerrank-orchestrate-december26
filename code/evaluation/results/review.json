@@ -1,0 +1,274 @@
+{
+ "case_68": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": true,
+   "useful": false,
+   "note": "restates the caption's size message"
+  }
+ },
+ "case_78": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "cites a peer ad that does not exist"
+  }
+ },
+ "case_106": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_126": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": false,
+   "useful": true,
+   "note": "'highest engagement' is by raw clicks; rate ties the next segment"
+  }
+ },
+ "case_160": {
+  "v1": {
+   "factual": true,
+   "useful": false,
+   "note": "only prepends emoji"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "says curtain closes at 0-1s; it closes at 4s"
+  }
+ },
+ "case_170": {
+  "v1": {
+   "factual": false,
+   "useful": true,
+   "note": "end card starts 45.1s, not 44.2s"
+  },
+  "agent": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_176": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_190": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "labels the Da Hong Pao tea photo 'Matcha'"
+  }
+ },
+ "case_192": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_216": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "'switchers' shows 1.0-1.8s, not 1.7-3.7s"
+  }
+ },
+ "case_228": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_229": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "says curtain closes before the presenter appears"
+  }
+ },
+ "case_241": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok; caption names US and Canada for a US slot"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "invents a violation of the cover rule"
+  }
+ },
+ "case_268": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_275": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "adds an industry award no record supports"
+  }
+ },
+ "case_283": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_300": {
+  "v1": {
+   "factual": false,
+   "useful": true,
+   "note": "end card starts 45.1s, not 44.0s"
+  },
+  "agent": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_331": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_377": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_391": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_449": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "cites a peer ad that does not exist"
+  }
+ },
+ "case_456": {
+  "v1": {
+   "factual": false,
+   "useful": true,
+   "note": "title leaves at 11.3s, not 12.0s"
+  }
+ },
+ "case_515": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_536": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  }
+ },
+ "case_627": {
+  "v1": {
+   "factual": true,
+   "useful": true,
+   "note": "ok"
+  },
+  "agent": {
+   "factual": false,
+   "useful": false,
+   "note": "cites a limit record as a peer ad"
+  }
+ },
+ "unified_calls": "183 (+ 1 routing call per case)",
+ "unified_cost": 0.3502,
+ "routing_note": "Routing is not selective: 24 of 25 requests were sent to the agent, while V1 needed help on one (case_160). Correct against that need: 2 of 25 (case_160 and the one request kept on the advisor).",
+ "decision_1": {
+  "evidence": "sends 24 of 25 requests to the agent; V1 was weak on 1; no output change",
+  "decision": "Reject as a router"
+ },
+ "deep_agents": {
+  "evidence": "17/25 pass gates, 6/25 factual and useful, against 21/25 for V1; changed no output",
+  "decision": "Reject as a quality improvement; off by default"
+ },
+ "failures": "No accepted draft (8 cases): the model misread the time unit and cited times outside the served window (192, 228, 456), repeated on-screen text or could not pass the media check after three tries (176, 268, 283, 536), or reached the per-case cost cap (377). Accepted but wrong (10 of 17): timing that contradicts the footage, a label on the wrong object, peer ads that do not exist, an invented rule violation and an unsupported award. The gates check that quoted text and figures exist, not that each statement about timing or provenance is true. The same gap let V1 through with end-card or title times about 0.7 to 1 s off in cases 170, 300 and 456; those three rows were corrected afterwards (section 6)."
+}
