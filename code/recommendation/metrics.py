@@ -183,11 +183,37 @@ def secondary_evidence_blocker(spec: Any, request: dict[str, Any], package: Case
                                result: SecondaryCalculation) -> str | None:
     """Re-check calculator claims against the retrieved, cutoff-bounded source rows."""
     cutoff = request.get("as_of")
-    rows = [r for r in package.secondary_reports if r.source_id in set(result.source_refs)]
-    if not rows or len(rows) != len(result.source_refs):
+    selected = tuple(result.source_refs)
+    if len(selected) != len(set(selected)):
+        return "Secondary source references contain duplicate report IDs."
+    all_metric_rows = [r for r in package.secondary_reports if r.metric_name == spec.secondary_metric]
+    if not all_metric_rows:
+        return "No secondary evidence rows match the approved metric contract."
+    if any(r.raw.get("reported_on") is None for r in all_metric_rows):
+        return "Secondary evidence contains a report with no reporting date."
+    available_ids = {r.source_id for r in all_metric_rows
+                     if r.raw.get("reported_on") is not None and r.raw["reported_on"] <= cutoff}
+    selected_ids = set(selected)
+    if selected_ids != available_ids:
+        return "Secondary source references are incomplete or include rows outside the reporting cutoff."
+    rows = [r for r in all_metric_rows if r.source_id in selected_ids]
+    if len(rows) != len(selected):
         return "Secondary source references do not resolve exactly to retrieved evidence rows."
+    delivery_by_id = {d.source_id: d for d in package.deliveries}
+    ads_by_id = {a.raw.get("ad_id"): a.raw for a in package.advertisements}
     if any(r.metric_name != spec.secondary_metric for r in rows):
         return "Secondary source linkage does not match the approved metric contract."
+    for row in rows:
+        if row.case_id != request.get("case_id"):
+            return "Secondary evidence is linked to a different request."
+        delivery = delivery_by_id.get(row.delivery_id)
+        if delivery is None or delivery.case_id != request.get("case_id"):
+            return "Secondary evidence has no verified delivery linkage for this request."
+        if delivery.raw.get("delivery_date") is None or delivery.raw["delivery_date"] > cutoff:
+            return "Secondary evidence is outside the request reporting window."
+        ad = ads_by_id.get(delivery.ad_id)
+        if ad is None or ad.get("campaign_id") != spec.campaign_id or ad.get("ad_source") != "campaign":
+            return "Secondary evidence does not resolve to a campaign-owned ad."
     if any(r.status != EvidenceStatus.CONFIRMED for r in rows):
         return "Secondary evidence is not confirmed."
     if any(r.raw.get("reported_on") is None or r.raw["reported_on"] > cutoff for r in rows):
@@ -211,6 +237,14 @@ def secondary_evidence_blocker(spec: Any, request: dict[str, Any], package: Case
         return "Secondary evidence lacks the required measurement definition."
     if spec.aggregation_method.value == "unresolved" or not spec.aggregation_grain:
         return "Secondary aggregation policy is unresolved."
+    numerator = sum((Decimal(str(r.raw["numerator"])) for r in rows), Decimal("0"))
+    denominator = sum((Decimal(str(r.raw["denominator"])) for r in rows), Decimal("0"))
+    expected = numerator / denominator
+    if spec.unit == "percent":
+        expected *= Decimal("100")
+    return_value = Decimal(str(result.value))
+    if return_value != expected:
+        return "Secondary calculator value does not match the approved aggregation of all source rows."
     return None
 
 
