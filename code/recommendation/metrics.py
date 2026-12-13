@@ -50,6 +50,9 @@ class SecondaryCalculation:
     reporting_complete: bool
     attribution_complete: bool
     reason: str
+    measurement_definition_valid: bool
+    denominator_valid: bool
+    aggregation_valid: bool
 
 
 class MetricExecutor:
@@ -58,6 +61,8 @@ class MetricExecutor:
     def __init__(self, registry, calculators: dict[str, Callable[[Any, CaseEvidencePackage], Any]] | None = None,
                  secondary_calculators: dict[str, Callable[[dict[str, Any], CaseEvidencePackage], Any]] | None = None):
         self.specs = {spec.campaign_id: spec for spec in registry.specifications if spec.metric_role == "primary"}
+        self.secondary_specs = {(spec.campaign_id, spec.secondary_metric): spec
+                                for spec in registry.specifications if spec.metric_role == "secondary_constraint"}
         self.calculators = dict(calculators or {})
         self.secondary_calculators = dict(secondary_calculators or {})
 
@@ -119,6 +124,17 @@ class MetricExecutor:
         limit = Decimal(str(request["secondary_limit_pct"])) if request.get("secondary_limit_pct") not in (None, "") else None
         calculator = self.secondary_calculators.get(metric)
         if calculator is not None and package is not None:
+            spec = self.secondary_specs.get((request.get("campaign_id"), metric))
+            if spec is None:
+                return MetricEvaluation(metric, None, unit, "unavailable", False,
+                                        "No approved secondary metric contract matches this campaign and metric.",
+                                        operator=request.get("secondary_operator") or None, limit=limit)
+            if (spec.execution_readiness != ExecutionReadiness.APPROVED_FOR_CALCULATION
+                    or not spec.approval_references):
+                return MetricEvaluation(metric, None, unit, "unavailable", False,
+                                        "Secondary metric contract is not approved for calculation.",
+                                        metric_spec_id=spec.metric_spec_id,
+                                        operator=request.get("secondary_operator") or None, limit=limit)
             try:
                 result = calculator(request, package)
             except (ArithmeticError, InvalidOperation, TypeError, ValueError) as exc:
@@ -136,13 +152,21 @@ class MetricExecutor:
                                         operator=request.get("secondary_operator") or None, limit=limit)
             if (not value.is_finite() or not result.source_refs or not result.settled
                     or not result.definition_accepted or not result.reporting_complete
-                    or not result.attribution_complete):
+                    or not result.attribution_complete or not result.measurement_definition_valid
+                    or not result.denominator_valid or not result.aggregation_valid):
                 return MetricEvaluation(metric, None, unit, "unavailable", False,
                                         "Secondary calculator result did not pass source, settlement, definition, reporting, and attribution gates.",
+                                        metric_spec_id=spec.metric_spec_id,
+                                        operator=request.get("secondary_operator") or None, limit=limit)
+            blocker = secondary_evidence_blocker(spec, request, package, result)
+            if blocker:
+                return MetricEvaluation(metric, None, unit, "unavailable", False, blocker,
+                                        metric_spec_id=spec.metric_spec_id,
                                         operator=request.get("secondary_operator") or None, limit=limit)
             meets = _compare(value, request.get("secondary_operator"), limit)
             return MetricEvaluation(metric, value, unit, "confirmed", True,
                                     result.reason or "Validated secondary calculator passed source gates.",
+                                    metric_spec_id=spec.metric_spec_id,
                                     operator=request.get("secondary_operator") or None, limit=limit,
                                     meets_limit=meets, settled=True)
         if metric in REQUEST_EXPLICIT_SECONDARY_FORMULAS:
@@ -154,6 +178,40 @@ class MetricExecutor:
         return MetricEvaluation(metric, None, unit, "unavailable", False,
                                 reason,
                                 operator=request.get("secondary_operator") or None, limit=limit)
+
+def secondary_evidence_blocker(spec: Any, request: dict[str, Any], package: CaseEvidencePackage,
+                               result: SecondaryCalculation) -> str | None:
+    """Re-check calculator claims against the retrieved, cutoff-bounded source rows."""
+    cutoff = request.get("as_of")
+    rows = [r for r in package.secondary_reports if r.source_id in set(result.source_refs)]
+    if not rows or len(rows) != len(result.source_refs):
+        return "Secondary source references do not resolve exactly to retrieved evidence rows."
+    if any(r.metric_name != spec.secondary_metric for r in rows):
+        return "Secondary source linkage does not match the approved metric contract."
+    if any(r.status != EvidenceStatus.CONFIRMED for r in rows):
+        return "Secondary evidence is not confirmed."
+    if any(r.raw.get("reported_on") is None or r.raw["reported_on"] > cutoff for r in rows):
+        return "Secondary evidence was not reported by as_of."
+    if any(r.raw.get("settles_on") is None or r.raw["settles_on"] > cutoff for r in rows):
+        return "Secondary evidence is not settled by as_of."
+    for row in rows:
+        if row.raw.get("numerator") is None or row.raw.get("denominator") is None:
+            return "Secondary evidence has a missing or non-positive denominator."
+        try:
+            denominator = Decimal(str(row.raw["denominator"]))
+        except (ArithmeticError, InvalidOperation, TypeError, ValueError):
+            return "Secondary evidence has an invalid denominator."
+        if not denominator.is_finite() or denominator <= 0:
+            return "Secondary evidence has a missing or non-positive denominator."
+    pairs = [(r.delivery_id, r.metric_name) for r in rows]
+    if len(pairs) != len(set(pairs)):
+        return "Repeated secondary snapshots lack an approved replacement or additivity rule."
+    if spec.measurement_definition_requirements.required and any(
+            not r.raw.get("measurement_definition") for r in rows):
+        return "Secondary evidence lacks the required measurement definition."
+    if spec.aggregation_method.value == "unresolved" or not spec.aggregation_grain:
+        return "Secondary aggregation policy is unresolved."
+    return None
 
 
 def _compare(value: Decimal, operator: str | None, limit: Decimal | None) -> bool | None:
