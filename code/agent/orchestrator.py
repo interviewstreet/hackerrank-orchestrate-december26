@@ -67,6 +67,7 @@ class CampaignOrchestrator:
         used_llm = False
         llm_status = "deterministic_only"
         model_used = "evidence-engine-v1"
+        provider_used = "deterministic-local"
 
         if self.llm_reasoner is not None:
             agent_res = self.llm_reasoner.run_agent(
@@ -75,6 +76,7 @@ class CampaignOrchestrator:
             trajectory = agent_res["trajectory"]
             llm_status = agent_res["status_tag"]
             model_used = agent_res["model_used"]
+            provider_used = agent_res.get("provider_used", "google-gemini")
             dec = agent_res["decision"]
             if dec is not None:
                 used_llm = True
@@ -124,5 +126,6 @@ class CampaignOrchestrator:
             "rationale": final_rationale,
             "_llm_status": llm_status,
             "_model_used": model_used,
+            "_provider_used": provider_used if used_llm else "deterministic-local",
             "_trajectory": trajectory,
         }

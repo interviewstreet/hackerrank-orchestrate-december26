@@ -24,15 +24,15 @@ class AllocationItem(BaseModel):
 
 class CreativeRecItem(BaseModel):
     ad_variant_id: Optional[str] = None
-    element: str
-    proposed_change: str
+    element: str = "creative"
+    proposed_change: str = ""
     reference: Optional[str] = None
     source_id: Optional[str] = None
     reason: Optional[str] = None
 
 
 class ComparisonItem(BaseModel):
-    status: str
+    status: str = "proposed"
     comparison_id: Optional[str] = None
     arms: List[str] = Field(default_factory=list)
     varied: List[str] = Field(default_factory=list)
@@ -47,7 +47,7 @@ class ComparisonItem(BaseModel):
 
 class EvidenceRefItem(BaseModel):
     source_id: str
-    detail: str
+    detail: str = ""
 
 
 class AgentDecisionOutput(BaseModel):

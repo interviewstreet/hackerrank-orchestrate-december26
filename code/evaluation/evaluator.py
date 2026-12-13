@@ -222,6 +222,22 @@ def evaluate_case_independently(
             p_status, q_out = "confirmed", out_sum
             if objective == "cost_per_outcome" and out_sum <= 0:
                 p_status = "unavailable"
+            elif objective == "net_value":
+                raw_ov = request.get("outcome_value_usd")
+                ov_chk = float(raw_ov) if raw_ov not in (None, "") else None
+                if ov_chk is None:
+                    lim_chk = oracle.get_effective_ad_limit(sid, aid, as_of)
+                    if lim_chk and lim_chk.get("reason") and "not approved" not in lim_chk["reason"].lower():
+                        m_c = re.search(r"contribution\s+(?:is\s+)?\$(\d+(?:\.\d+)?)", lim_chk["reason"], re.I)
+                        if m_c:
+                            ov_chk = float(m_c.group(1))
+                if ov_chk is None:
+                    q_txt = request.get("question", "")
+                    for val_str, matched_aid in re.findall(r"\$(\d+(?:\.\d+)?)\s*(?:per\s+[\w\s]+?)?\s+for\s+(ad_\d+)", q_txt, re.I):
+                        if matched_aid == aid:
+                            ov_chk = float(val_str)
+                if ov_chk is None:
+                    p_status = "unavailable"
 
         sec_num, sec_den, any_sec, any_sec_pend = 0, 0, False, False
         for d in ds:
@@ -310,6 +326,10 @@ def evaluate_case_independently(
                     failures.append(
                         f"Incorrect net_value calculation for ({aid}, {sid}): got {prim.get('value')}, expected {exp_nv}"
                     )
+            else:
+                # No outcome_value_usd / signed contribution terms for this scope -> net_value is unavailable
+                expected_metrics[(aid, sid)]["primary_status"] = "unavailable"
+                exp["primary_status"] = "unavailable"
         if sec.get("status") != exp["secondary_status"]:
             failures.append(
                 f"Secondary status mismatch for ({aid}, {sid}): got {sec.get('status')}, expected {exp['secondary_status']}"

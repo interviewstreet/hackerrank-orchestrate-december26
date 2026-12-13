@@ -133,14 +133,20 @@ class LLMReasoner:
                     errs.append("Proposed comparison must have comparison_id=null")
             return errs
 
-        decision, trajectory, status_tag, model_used = self.llm_client.run_agent_loop(
+        res = self.llm_client.run_agent_loop(
             request_summary,
             tools.get_callable_map(),
             validator_fn=validator_fn,
         )
+        if len(res) == 5:
+            decision, trajectory, status_tag, model_used, provider_used = res
+        else:
+            decision, trajectory, status_tag, model_used = res
+            provider_used = getattr(self.llm_client, "PROVIDER_NAME", "google-gemini")
         return {
             "decision": decision,
             "trajectory": trajectory,
             "status_tag": status_tag,
             "model_used": model_used,
+            "provider_used": provider_used,
         }

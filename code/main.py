@@ -15,6 +15,8 @@ from tools.brief_retriever import BriefRetriever
 from tools.evidence_retriever import EvidenceRetriever
 from agent.usage_tracker import UsageTracker
 from agent.llm_client import GeminiLLMClient
+from agent.groq_client import GroqLLMClient
+from agent.multi_provider_client import MultiProviderLLMClient
 from agent.multimodal_inspector import MultimodalCreativeInspector
 from agent.llm_reasoner import LLMReasoner
 from agent.orchestrator import CampaignOrchestrator
@@ -29,15 +31,25 @@ def run_pipeline(
     limit: Optional[int] = None,
     model_name: str = "gemini-3.5-flash",
     workers: int = 1,
+    provider: Optional[str] = None,
 ) -> dict:
     brief_ret = BriefRetriever()
     ev_ret = EvidenceRetriever()
-    tracker = UsageTracker(provider="google-gemini", model=model_name)
+    chosen_provider = provider or config.LLM_PRIMARY_PROVIDER
+    primary_model = config.GROQ_MODEL if chosen_provider == "groq" else model_name
+    tracker = UsageTracker(provider=chosen_provider, model=primary_model)
 
-    enable_llm = (config.LLM_ENABLED and bool(config.GEMINI_API_KEY)) if use_llm is None else use_llm
+    enable_llm = (config.LLM_ENABLED and (bool(config.GEMINI_API_KEY) or bool(config.GROQ_API_KEY))) if use_llm is None else use_llm
     reasoner = None
     if enable_llm:
-        client = GeminiLLMClient(model=model_name, timeout_seconds=30.0, usage_tracker=tracker)
+        gemini_client = GeminiLLMClient(model=model_name, timeout_seconds=30.0, usage_tracker=tracker) if config.GEMINI_API_KEY else None
+        groq_client = GroqLLMClient(usage_tracker=tracker) if config.GROQ_API_KEY else None
+        if chosen_provider == "groq" and groq_client is not None:
+            client = MultiProviderLLMClient(groq_client, gemini_client, "groq", "google-gemini")
+        elif gemini_client is not None:
+            client = MultiProviderLLMClient(gemini_client, groq_client, "google-gemini", "groq")
+        else:
+            client = groq_client
         mm_inspector = MultimodalCreativeInspector(model=model_name, usage_tracker=tracker)
         reasoner = LLMReasoner(client, multimodal_inspector=mm_inspector)
 
@@ -61,8 +73,9 @@ def run_pipeline(
     for req, full_row in zip(requests, raw_results):
         llm_status = full_row.pop("_llm_status", "deterministic_only")
         model_used = full_row.pop("_model_used", "evidence-engine-v1")
+        provider_used = full_row.pop("_provider_used", "deterministic-local")
         trajectory = full_row.pop("_trajectory", [])
-        trace_meta.append((llm_status, model_used, trajectory))
+        trace_meta.append((llm_status, model_used, provider_used, trajectory))
 
         errs = validate_case_output(ev_ret, req, full_row)
         if errs:
@@ -78,13 +91,14 @@ def run_pipeline(
     if trace_jsonl is not None:
         trace_jsonl.parent.mkdir(parents=True, exist_ok=True)
         with open(trace_jsonl, "w", encoding="utf-8", newline="\n") as tf:
-            for req, row, (st, mu, traj) in zip(requests, rows, trace_meta):
+            for req, row, (st, mu, pu, traj) in zip(requests, rows, trace_meta):
                 rec = {
                     "case_id": req["case_id"],
                     "campaign_id": req["campaign_id"],
                     "as_of": req["as_of"],
                     "objective": req["objective"],
                     "llm_status": st,
+                    "provider_used": pu,
                     "model_used": mu,
                     "tool_trajectory": traj,
                     "allocations": json.loads(row["allocations_json"]),
@@ -111,6 +125,7 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=None, help="Limit number of requests processed")
     parser.add_argument("--model", type=str, default="gemini-3.5-flash", help="Primary Gemini model name")
     parser.add_argument("--workers", type=int, default=1, help="Concurrent workers for LLM requests (default 1)")
+    parser.add_argument("--provider", type=str, default=None, help="Primary LLM provider (groq or google-gemini)")
     args = parser.parse_args()
 
     in_path = config.SAMPLE_MARKETING_REQUESTS_CSV if args.sample else args.input
@@ -125,6 +140,7 @@ def main() -> None:
         limit=args.limit,
         model_name=args.model,
         workers=args.workers,
+        provider=args.provider,
     )
     print(json.dumps(summary, indent=2))
 
